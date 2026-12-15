@@ -396,7 +396,16 @@ def _check_video(c: _Checker, v: Any, w: str, skills: set[str]) -> None:
 
 def check_topic(c: _Checker, s: dict, w: str) -> None:
     c.only(s, {"id", "version", "format", "subject", "grade", "title", "intro", "source", "for", "skills", "learn",
-               "study", "tasks", "challenge", "parent", "oral", "terms", "lab", "video"}, w)
+               "study", "tasks", "challenge", "parent", "oral", "terms", "lab", "video", "adventure"}, w)
+    if "adventure" in s:
+        from .adventure import Adventure
+        from pydantic import ValidationError
+        if "lab" in s:
+            c.bad(w, "Choose one learning bank per topic")
+        try:
+            Adventure.model_validate(s["adventure"])
+        except ValidationError as exc:
+            c.bad(w, f"invalid adventure: {exc}")
     if "lab" in s:
         from .lab import Lab
         from pydantic import ValidationError
@@ -502,7 +511,7 @@ def check_topic(c: _Checker, s: dict, w: str) -> None:
         _check_video(c, s["video"], f"{w}.video", skills)
 
     # Kid-facing Slovene addresses the child without gendered forms.
-    kid_parts = {k: s[k] for k in ("intro", "learn", "study", "tasks", "challenge", "oral", "lab", "video") if k in s}
+    kid_parts = {k: s[k] for k in ("intro", "learn", "study", "tasks", "challenge", "oral", "lab", "video", "adventure") if k in s}
     for text in _kid_texts(kid_parts):
         if m := _GENDERED_YOU.search(text):
             c.bad(w, f"gendered \"you\" ({m.group(0)!r}): use the imperative or present tense instead")

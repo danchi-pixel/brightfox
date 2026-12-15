@@ -54,11 +54,12 @@ export default function LearnerHome() {
           </div>
         )}
         <Heading home={h} />
+        {h.topics.filter(t => t.has_adventure).map(t => <StudyHubEntry key={t.id} to={`/l/${lid}/geography/${t.id}`} title={t.title} description={isAdmin ? "Napredek, poskusni testi in datum preizkusa" : "Začni učenje · zemljevidi, vaje in poskusni testi"} icon="🌍" />)}
         {h.topics.filter(topic => topic.has_lab && topic.subject !== "english").map(topic => <StudyHubEntry key={topic.id} to={`/l/${lid}/science/${topic.id}`} title={topic.title} description="Raziskuj teme, vadi ustno in se uči s slikami." icon="🌿" />)}
         {hasEnglish && <StudyHubEntry to={englishPath(lid)} title="Angleščina" description="Vse učne teme, kartice, vaje in testi na enem mestu." icon="💬" />}
         <TestsCard lid={lid} include={e => !englishExam(e, englishIds)} />
         <ReviewCard lid={lid} />
-        <TopicList lid={lid} topics={h.topics.filter(t => t.subject !== "english" && !t.has_lab)} preview={!h.owner} oralOk={h.owner && h.tutor.configured && h.tutor.enabled} />
+        <TopicList lid={lid} topics={h.topics.filter(t => t.subject !== "english" && !t.has_lab && !t.has_adventure)} preview={!h.owner} oralOk={h.owner && h.tutor.configured && h.tutor.enabled} />
         <MocksCard lid={lid} include={m => !englishMock(m, englishIds)} />
         <TutorCard lid={lid} home={h} />
         <WeekCard lid={lid} />

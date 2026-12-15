@@ -77,6 +77,7 @@ export interface Video {
 }
 
 export interface Topic {
+  adventure?: import("../geography/engine").Adventure;
   id: string;
   version: number;
   format?: 1 | 2;
@@ -97,6 +98,7 @@ export interface Topic {
 }
 
 export interface TopicCard {
+  has_adventure?: boolean;
   has_lab?: boolean;
   id: string;
   version: number;

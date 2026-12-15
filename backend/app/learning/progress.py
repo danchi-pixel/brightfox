@@ -25,6 +25,7 @@ def topic_card(t: dict[str, Any]) -> dict[str, Any]:
             "cards": len(st.get("cards", [])), "goals": len(goal_list(st)), "skills": len(t.get("skills", [])),
             "for": t.get("for", []), "has_parent_card": bool(t.get("parent")), "oral": len(t.get("oral", [])),
             "has_lab": bool(t.get("lab")),
+            "has_adventure": bool(t.get("adventure")),
             "video": len((t.get("video") or {}).get("scenes", []))}
 
 

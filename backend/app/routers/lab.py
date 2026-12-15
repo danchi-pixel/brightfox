@@ -123,10 +123,15 @@ def save(tid: TopicId, body: SaveIn, db: Session = Depends(get_db), ctx: Learner
         state["answers"][key] = {"rating": body.rating, "attempts": old.get("attempts", 0) + 1,
             "interval": interval, "due": (datetime.now(timezone.utc) + timedelta(days=interval)).isoformat(),
             "updated": datetime.now(timezone.utc).isoformat()}
+    return save_state(db, ctx, tid, row, body.revision, state)
+
+
+def save_state(db, ctx, tid, row, revision, state):
+    """Atomic compare-and-swap shared by both types of learning bank."""
     if row:
         result = db.execute(update(LabProgress).where(LabProgress.learner_id == ctx.learner.id,
             LabProgress.topic_id == tid, LabProgress.family_id == ctx.family_id,
-            LabProgress.revision == body.revision).values(state=state, revision=body.revision + 1))
+            LabProgress.revision == revision).values(state=state, revision=revision + 1))
         if result.rowcount != 1:
             db.rollback()
             raise HTTPException(409, "Osveži napredek in poskusi znova.")
@@ -137,4 +142,4 @@ def save(tid: TopicId, body: SaveIn, db: Session = Depends(get_db), ctx: Learner
     except IntegrityError:
         db.rollback()
         raise HTTPException(409, "Osveži napredek in poskusi znova.")
-    return {"revision": body.revision + 1, **state}
+    return {"revision": revision + 1, **state}

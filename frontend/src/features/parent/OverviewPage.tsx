@@ -52,6 +52,9 @@ export default function OverviewPage() {
                 <Button variant="primary" size="sm" onClick={() => navigate(`/l/${lr.id}`)}>
                   Open {lr.name}'s classroom <ArrowRight />
                 </Button>
+                {topics.data?.topics.filter(t => t.has_adventure && (t.learner_ids.includes(lr.id)
+                  || (o.local_auto_assignment && t.for.includes(lr.name)))).map(t =>
+                  <Button key={t.id} size="sm" onClick={() => navigate(`/l/${lr.id}/geography/${t.id}`)}>🌍 Geography progress</Button>)}
                 <Button variant="secondary" size="sm" onClick={() => navigate(`/tests?learner=${lr.id}`)}>
                   <CalendarDays /> Tests and gaps
                 </Button>
