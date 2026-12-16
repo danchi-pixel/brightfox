@@ -17,9 +17,11 @@ const SECTIONS: Section[] = [
     title: { sl: "Geografska pustolovščina", en: "Geography adventure" },
     body: {
       sl: ["V pregledu otroka odprite **Geography progress**. Tu spremenite datum testa, preverite poskuse in poiščite vprašanja za skupno vajo. Otrok v učilnici odpre **Erikova geografska pustolovščina** in izbere **Začni učenje**. Za uvodnim preizkusom sledijo štirje prilagodljivi dnevi.",
-        "Obravnavan pojem še ni osvojen. Za najvišjo stopnjo sta potrebni različni nalogi, vsaj ena zahtevnejša, in samostojni uspehi na različnih dnevih. Kartice in lastne razlage so samoocena. Čas je približen. Geografija ima svoj pregled, ločen od splošnih testov. Foxy uporablja vnaprej pripravljene namige brez klicev umetne inteligence."],
+        "Po napaki so na voljo **Poskusi znova**, **Pokaži pravilen odgovor** in **Nadaljuj**. Z **Preskoči za zdaj** lahko otrok nadaljuje tudi brez odgovora. Po prvem krogu se samodejno ponovijo naloge z napako, pomočjo ali preskokom. Med ponovitvijo lahko otrok kadar koli izbere **Zaključi vajo**. Na preizkusu so rešitve vidne šele po oddaji.",
+        "Prvi krog šteje vsako nalogo enkrat. Uspeh ob ponovitvi je prikazan posebej. Za najvišjo stopnjo znanja pojma sta potrebni različni nalogi, vsaj ena zahtevnejša, in samostojni uspehi na različnih dnevih. Kartice in lastne razlage so samoocena. Čas je približen. Geografija ima svoj pregled, ločen od splošnih testov. Foxy uporablja vnaprej pripravljene namige brez klicev umetne inteligence."],
       en: ["Open **Geography progress** on the overview to set the test date, review results and find questions to practice together. From the classroom choose **Erikova geografska pustolovščina** and **Začni učenje**. A diagnostic leads into four adaptive study days.",
-        "Mastery requires independent success on different days and different questions, including a harder one. Cards and explanations are self-assessed. Study time is approximate. This adventure keeps its own report, separate from general Tests. Foxy uses prepared hints without AI calls."],
+        "After a mistake the learner can retry, reveal the solution or continue. Skipping is always available. Missed, skipped and assisted questions return automatically after the first pass. The learner can finish review at any time. Tests reveal solutions only after submission.",
+        "First-pass scores count each question once. Review successes are reported separately. Concept mastery requires independent success on different days and different questions, including a harder one. Cards and explanations are self-assessed. Study time is approximate. This adventure keeps its own report, separate from general Tests. Foxy uses prepared hints without AI calls."],
     },
   },
   {

@@ -15,13 +15,14 @@ from sqlalchemy.orm import Session
 
 from ..access import LearnerCtx, learner_in_scope
 from ..db import get_db
+from ..learning.adventure import (EXAMS, attempt, close_run, commit_attempt,
+                                  current_question, start_round, upgrade_run)
 from ..models import LabProgress
 from ..timeutil import local_today
 from .lab import save_state
 from .learner import TopicId, visible_topic
 
 router = APIRouter(prefix="/api/learners/{lid}/topics/{tid}/adventure", tags=["learning-bank"])
-EXAMS = {"diagnostic", "trial", "mock"}
 Mode = Literal["diagnostic", "trial", "mock", "practice", "atlas", "explain", "cards", "review", "summit", "finish"]
 
 
@@ -33,17 +34,14 @@ def load_state(db, ctx, tid):
     state = deepcopy(row.state) if row else {
         "test_date": topic["adventure"]["test_date"], "history": [], "current": None, "seconds": {},
     }
+    for run in state["history"]:
+        upgrade_run(run)
+    if state["current"]:
+        upgrade_run(state["current"])
     # Keep completed evidence by stable question ID. Never mix versions in a test.
     if state["current"] and state["current"]["version"] != topic["version"]:
-        close_run(state, False)
+        close_run(state)
     return topic, row, state
-
-
-def close_run(state, complete):
-    run = state["current"]
-    if complete or (run["mode"] not in EXAMS and run["answers"]):
-        state["history"].append({**run, "complete": complete})
-    state["current"] = None
 
 
 @router.get("")
@@ -55,7 +53,8 @@ def progress(tid: TopicId, db: Session = Depends(get_db), ctx: LearnerCtx = Depe
 class Change(BaseModel):
     revision: int = Field(ge=0)
     version: int = Field(ge=1)
-    action: Literal["start", "answer", "hint", "pause", "discard", "date", "read"]
+    action: Literal["start", "answer", "hint", "pause", "discard", "date", "read",
+                    "retry", "reveal", "skip", "next", "round", "finish"]
     test_date: date | None = None
     today: str | None = None
     mode: Mode | None = None
@@ -106,7 +105,7 @@ def require(condition):
 
 def start(body, state, questions, day):
     if body.replace and state["current"]:
-        close_run(state, False)
+        close_run(state)
     require(not state["current"] and body.mode and body.queue and set(body.queue) <= questions.keys())
     require(len(set(body.queue)) == len(body.queue))
     selected = [questions[i] for i in body.queue]
@@ -120,37 +119,65 @@ def start(body, state, questions, day):
                             answers=[], hints=0, seconds=0, day=day, version=body.version)
 
 
+def exam_answer(body, state, questions, day):
+    run = state["current"]
+    skip = body.action == "skip"
+    require(skip or body.action == "answer" and body.self_mark is None and
+            body.values and all(v.strip() for v in body.values))
+    run["answers"].append(dict(id=body.question, values=[] if skip else body.values, hints=0,
+                               day=day, self_check=False, skipped=skip, tries=int(not skip)))
+    if len(run["answers"]) == len(run["queue"]):
+        for entry in run["answers"]:
+            entry["ok"] = not entry["skipped"] and check(questions[entry["id"]], entry["values"])
+        if not start_round(run, body.question):
+            close_run(state)
+
+
 def advance(body, state, questions, day):
     run = state["current"]
     require(run)
-    index = len(run["answers"])
-    queue = run["queue"]
-    require(body.question == queue[index])
-    q = questions[body.question]
-    exam = run["mode"] in EXAMS
-    if body.action == "hint":
-        require(not exam and run["hints"] < len(q["hints"]))
-        run["hints"] += 1
+    review = run.get("review")
+    testing = run["mode"] in EXAMS and not review
+    if body.action == "finish":
+        require(not testing)
+        close_run(state)
         return
-    self_check = q["kind"] == "oral" or run["mode"] == "cards"
-    require(self_check == (body.self_mark is not None))
-    if not self_check:
-        require(body.values and all(v.strip() for v in body.values))
-    answer = dict(id=q["id"], values=body.values, hints=run["hints"], day=day, self_check=self_check)
-    run["answers"].append(answer)
-    run["hints"] = 0
-    if exam:
-        if index + 1 == len(queue):
-            for entry in run["answers"]:
-                entry["ok"] = check(questions[entry["id"]], entry["values"])
+    key = current_question(run)
+    if body.action == "round":
+        require(review and key is None)
+        require(start_round(run, review["queue"][-1]))
+        return
+    require(key and body.question == key)
+    if testing:
+        exam_answer(body, state, questions, day)
+        return
+
+    q = questions[key]
+    pending = run.get("pending")
+    feedback = pending and not pending.get("retrying")
+    if body.action == "retry":
+        require(feedback and not pending["ok"])
+        pending["retrying"] = True
+    elif body.action == "hint":
+        require(not feedback and run["hints"] < len(q["hints"]))
+        run["hints"] += 1
+    elif body.action == "answer":
+        require(not feedback)
+        self_check = q["kind"] == "oral" or run["mode"] == "cards"
+        require(self_check == (body.self_mark is not None))
+        require(self_check or body.values and all(v.strip() for v in body.values))
+        attempt(run, q, day, body.values, body.self_mark if self_check else check(q, body.values))
+    elif body.action == "reveal":
+        require(not feedback or not pending["ok"])
+        attempt(run, q, day, [], False, reveal=True)
     else:
-        answer["ok"] = body.self_mark if self_check else check(q, body.values)
-        # Allow three intervening exercises. Late misses lead the next review.
-        if (not answer["ok"] and index + 4 <= len(queue) and queue.count(q["id"]) == 1
-                and len(queue) < 20):
-            queue.insert(index + 4, q["id"])
-    if index + 1 == len(queue):
-        close_run(state, True)
+        if body.action == "skip":
+            require(not feedback)
+            attempt(run, q, day, [], False, skip=True)
+        else:
+            require(body.action == "next" and feedback)
+        if commit_attempt(run):
+            close_run(state)
 
 
 @router.put("")
@@ -170,13 +197,14 @@ def change(tid: TopicId, body: Change, db: Session = Depends(get_db), ctx: Learn
     else:
         if body.seconds:
             state["seconds"][day] = state["seconds"].get(day, 0) + body.seconds
-            if state["current"] and body.action not in ("read", "start"):
-                state["current"]["seconds"] += body.seconds
+            run = state["current"]
+            if run and body.action not in ("read", "start") and not (run["mode"] in EXAMS and run.get("review")):
+                run["seconds"] += body.seconds
         if body.action == "start":
             start(body, state, questions, day)
         elif body.action == "discard":
             require(state["current"])
-            close_run(state, False)
-        elif body.action in ("answer", "hint"):
+            close_run(state)
+        elif body.action not in ("read", "pause"):
             advance(body, state, questions, day)
     return save_state(db, ctx, tid, row, body.revision, state)

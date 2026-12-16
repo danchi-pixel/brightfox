@@ -2,16 +2,18 @@ import { useState } from "react";
 import { Link } from "react-router";
 import { Button } from "@/components/ui/button";
 import { Records, StatsRow } from "./Dashboard";
-import { levels, score, shortDate, timeText, type Adventure, type Run, type Stats, type Progress, type Unit } from "./engine";
+import { levels, score, shortDate, summary, timeText, type Adventure, type Run, type Stats, type Progress, type Unit } from "./engine";
 
 export function Parent({ name, bank, stats: s, state, setDate, show, open }: {
   name: string; bank: Adventure; stats: Stats; state: Progress; setDate: (date: string) => void; show: (run: Run) => void; open: (u: Unit) => void;
 }) {
   const [date, edit] = useState(state.test_date);
   const daily = [...new Set([...Object.keys(state.seconds), ...s.attempts.map(a => a.day)])].sort().reverse();
-  const errors = s.concepts.map(c => ({ ...c, missed: c.evidence.filter(a => !a.ok) }))
+  const counts = summary(s.graded);
+  const errors = s.concepts.map(c => ({ ...c, missed: c.evidence.filter(a => a.first_wrong || (!a.ok && a.tries !== 0)) }))
     .filter(c => c.missed.length).sort((a, b) => b.missed.length - a.missed.length);
-  const focus = [...s.weak, ...s.concepts.filter(c => !c.level), ...s.concepts.filter(c => c.due)].slice(0, 3);
+  const focus = [...new Set([...s.weak, ...s.concepts.filter(c => !c.level || c.due)])].slice(0, 3);
+  const pending = s.outstanding.map(a => s.byId[a.id]);
   return <>
     <div className="geo-line"><h1>{name} · Geografija</h1><Link className="geo-link" to="/">Pregled družine →</Link></div>
     <section className="geo-box space-y-3">
@@ -29,20 +31,22 @@ export function Parent({ name, bank, stats: s, state, setDate, show, open }: {
         <p>Največ uspeha · {s.ranked.at(-1)?.title ?? "Še ni odgovorov"}</p>
         <p>Osvojeno {s.mastered}/{s.concepts.length} · Še brez vaje {s.concepts.length - s.seen}</p>
         {focus.map(c => <details key={c.id}><summary>{c.title} · {levels[c.level]}</summary>
-          <p>{s.byId[c.last?.id ?? ""]?.prompt ?? bank.questions.find(q => q.concept === c.id)?.prompt}</p>
+          <p>{pending.find(q => q.concept === c.id)?.prompt ?? s.byId[c.last?.id ?? ""]?.prompt ?? bank.questions.find(q => q.concept === c.id)?.prompt}</p>
           <button className="geo-link" onClick={() => open(s.lessons.find(l => l.id === c.lesson)!)}>Skupaj preberite razlago →</button></details>)}
       </section>
       <section className="geo-box space-y-3">
         <h2>Čas in dejavnost</h2>
         <p>Približno {timeText(Object.values(state.seconds).reduce((a,b) => a+b, 0))} · {s.finished.length} zaključenih vaj</p>
-        <p>Samostojno pravilno · {s.graded.filter(a => a.ok && !a.hints).length} / {s.graded.length}</p>
+        <p>Samostojno pravilno v prvo · {counts.first} / {s.graded.length}</p>
+        <p>Po novem poskusu · {counts.retried} · Pravilno s pomočjo · {counts.helped}</p>
+        <p>Preskočeno · {counts.skipped} · Osvojeno ob ponovitvi · {counts.recovered}</p>
         <p>Samoocene · {s.attempts.length - s.graded.length}</p>
         {daily.map(d => {
           const answers = s.graded.filter(a => a.day === d);
           return <div key={d} className="geo-line"><span>{shortDate(d)} · {timeText(state.seconds[d] ?? 0)}</span>
             <b>{answers.length} nalog · {answers.length ? score(answers) + " %" : "—"}</b></div>;
         })}
-        <p className="geo-small">Čas vključuje dejavne razlage in vaje do zadnjega shranjevanja. Točnost vključuje pravilne odgovore z namigi. Kartice in lastne razlage štejejo ločeno.</p>
+        <p className="geo-small">Čas vključuje dejavne razlage in vaje do zadnjega shranjevanja. Odstotki kažejo samostojne uspehe v prvo. Ponovitve ne dodajo novih točk ali nalog. Kartice in lastne razlage štejejo ločeno.</p>
       </section>
     </div>
     <section className="geo-box space-y-4">
@@ -57,7 +61,7 @@ export function Parent({ name, bank, stats: s, state, setDate, show, open }: {
       <h2>Najpogostejše napake</h2>
       {errors.length === 0 && <p>Še ni zabeleženih napak.</p>}
       {errors.map(c => <details key={c.id}><summary>{c.title} · {c.missed.length}× · {levels[c.level]}</summary>
-        {c.missed.slice(-3).map((a,i) => <div key={i} className="my-3 break-words"><b>{s.byId[a.id].prompt}</b><p>{a.values.join(" · ")}</p><p>{s.byId[a.id].answer}</p></div>)}
+        {c.missed.slice(-3).map((a,i) => <div key={i} className="my-3 break-words"><b>{s.byId[a.id].prompt}</b><p>{(a.first_wrong ?? a.values).join(" · ")}</p><p>{s.byId[a.id].answer}</p></div>)}
       </details>)}
     </section>
     <Records stats={s} name={name} show={show}/>

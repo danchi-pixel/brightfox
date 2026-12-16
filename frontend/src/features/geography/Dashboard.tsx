@@ -3,7 +3,7 @@ import { ArrowRight, BookOpen, CalendarDays, ChevronRight, Flag, Medal, Target }
 import { Button } from "@/components/ui/button";
 import { FoxAvatar } from "../learning/ui";
 import { Expedition, Illustration } from "./Figures";
-import { exam, levels, modes, score, shortDate, timeText, type Adventure, type Mode, type Progress, type Run, type Stats, type Unit } from "./engine";
+import { exam, independent, levels, modes, score, shortDate, timeText, type Adventure, type Mode, type Progress, type Run, type Stats, type Unit } from "./engine";
 
 type Start = (m: Mode, lesson?: string, timed?: boolean) => void;
 export type View = "home" | "learn" | "practice" | "results" | "parent";
@@ -12,8 +12,8 @@ const days = ["Odkrij in razumi", "Vadi in si zapomni", "Utrdi težje pojme", "P
 export function StatsRow({ stats: s }: { stats: Stats }) {
   return <section className="geo-stats">
     <div><b>{s.seen}/{s.concepts.length}</b>Obravnavani pojmi<progress value={s.seen} max={s.concepts.length}/></div>
-    <div><b>{s.graded.length}</b>Preverjeni odgovori</div>
-    <div><b>{s.graded.length ? score(s.graded) + " %" : "—"}</b>Točnost</div>
+    <div><b>{s.graded.length}</b>Naloge v prvem krogu</div>
+    <div><b>{s.graded.length ? score(s.graded) + " %" : "—"}</b>Pravilno v prvo</div>
     <div><b>{s.readiness} %</b>Pripravljenost<progress value={s.readiness} max={100}/></div>
   </section>;
 }
@@ -37,7 +37,9 @@ export function Overview({ name, stats: s, state, start, resume, openLesson, vie
         <span className="geo-count"><CalendarDays size={16}/> {s.remaining > 0 ? "Do testa še " + s.remaining + (s.remaining === 1 ? " dan" : s.remaining === 2 ? " dneva" : s.remaining < 5 ? " dni" : " dni") : s.remaining === 0 ? "Dan testa" : "Ponovitev"} · {shortDate(state.test_date)}</span>
         <h1>{name === "Erik" ? "Erikova geografska pustolovščina" : "Geografska pustolovščina"}</h1>
         <p>Živjo, {name}! {active ? "Nadaljujeva tam, kjer se pot ustavi." : "Danes naju čaka nova odprava."}</p>
-        <p className="geo-task"><Flag size={17}/> {modes[mission]} {active && " · " + active.answers.length + "/" + active.queue.length}</p>
+        <p className="geo-task"><Flag size={17}/> {active?.review
+          ? `Ponovitev ${active.review.number} · ${active.review.index}/${active.review.queue.length}`
+          : modes[mission] + (active ? " · " + active.answers.length + "/" + active.queue.length : "")}</p>
         <Button size="lg" variant="primary" onClick={() => active ? resume() : start(mission)}>{active || s.attempts.length ? "Nadaljuj učenje" : "Začni učenje"}<ArrowRight/></Button>
       </div>
       <Expedition/>
@@ -133,7 +135,7 @@ export function Records({ stats: s, name, show }: { stats: Stats; name: string; 
   const tests = s.finished.filter(exam).reverse();
   const badges: [string,boolean][] = [
     ["Prvi koraki",s.concepts.some(c => c.peak >= 2)], ["Vztrajnost",s.concepts.some(c => c.corrected)],
-    ["Kartografija",new Set(s.graded.filter(a => a.ok && !a.hints && s.byId[a.id].tag).map(a => a.id)).size >= 5],
+    ["Kartografija",new Set(s.graded.filter(a => independent(a) && s.byId[a.id].tag).map(a => a.id)).size >= 5],
     ["Na vrhu",s.finished.some(r => r.mode === "summit" && score(r.answers.filter(a => !a.hints)) >= 80 && r.answers.every(a => !a.hints))],
   ];
   return <>

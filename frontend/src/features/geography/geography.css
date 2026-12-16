@@ -58,6 +58,14 @@
 .geo-drag span {background:#164f50;padding:8px 18px;border-radius:14px;color:#fff;font-size:1rem;font-weight:700;cursor:grab;touch-action:none;user-select:none;}
 .geo-ghost {pointer-events:none;position:fixed;z-index:10;transform:translate(-50%,-115%);opacity:.85;}
 .geo-player h1 {text-wrap:balance;}
+.geo-actions {display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+.geo-solution {display:block;border-radius:14px;padding:12px 16px;background:var(--foam);color:var(--forest);}
+.geo-totals {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.geo-totals div {padding:14px;border:1px solid var(--border);border-radius:16px;background:var(--card-2);}
+.geo-totals dt {font-size:.92rem;}
+.geo-totals dd {font:900 1.65rem var(--font-display);color:var(--forest);}
+.geo .geo-body .geo-pin[data-correct] {outline:4px solid #ffc14c;background:#066044;z-index:1;box-shadow:0 0 0 7px #144d4770;}
+.geo-tick {position:absolute;left:72%;bottom:65%;border-radius:50%;background:#fff;color:#065743;font-weight:900;padding:3px;border:2px solid #065743;}
 .geo-board {position:relative;background:#e8f6f7;border-radius:15px;max-width:650px;margin:auto;}
 .geo-board svg {width:100%;display:block;border-radius:inherit;}
 .geo .geo-body .geo-pin {position:absolute;display:grid;place-items:center;transform:translate(-50%,-50%);background:#173f51;border:2px solid white;color:white;width:clamp(24px,5vw,36px);height:auto;aspect-ratio:1;border-radius:50%;min-height:0;font:750 clamp(.75rem,2.8vw,1rem)/1 var(--font-sans);padding:0;box-shadow:0 2px 6px #091c3a45;}

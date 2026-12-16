@@ -127,7 +127,9 @@ function Diagram({ scene }: { scene: string }) {
   }
 }
 
-export function Illustration({ figure, tag, value, choose }: { figure: Figure; tag?: string; value?: string; choose?: (x: string) => void }) {
+export function Illustration({ figure, tag, value, choose, correct }: {
+  figure: Figure; tag?: string; value?: string; choose?: (x: string) => void; correct?: string;
+}) {
   const [drag, setDrag] = useState<{x: number; y: number}>();
   return <div className="geo-visual">
     {tag && choose && <div className="geo-drag">
@@ -152,7 +154,9 @@ export function Illustration({ figure, tag, value, choose }: { figure: Figure; t
         const style = { left: x / 6 + "%", top: y / 3 + "%" };
         return choose ? <button type="button" className="geo-pin" key={label} style={style} aria-pressed={value === label}
           value={label} onClick={() => choose(label)}>{label}</button>
-          : <span className="geo-pin" key={label} style={style}>{label}</span>;
+          : <span className="geo-pin" key={label} style={style} data-correct={label === correct || undefined}>
+            {label}{label === correct && <span className="geo-tick" aria-label="Prava točka">✓</span>}
+          </span>;
       })}
     </div>
   </div>;

@@ -65,7 +65,6 @@ function Session({ path, name, owner, version, bank, state }: {
   const [elapsed, reset] = useClock(owner && (!!lesson || playing));
   const stats = analyse(bank, state, todayISO());
   const current = state.current;
-  const last = state.history.at(-1);
   function top() { window.scrollTo(0,0); }
   async function save(change: Change) {
     if (locked.current) return;
@@ -106,12 +105,12 @@ function Session({ path, name, owner, version, bank, state }: {
   async function pause() { if (await save({ action:"pause" })) { play(false); setTab("home"); top(); } }
   return <div className="geo-body">
     {issue && <aside role="alert" className="geo-box sticky top-2 z-20">{issue} <Button onClick={() => location.reload()}>Osveži stran</Button></aside>}
-    {playing && (current || last) ? <Player bank={bank} stats={stats} run={(current ?? last)!} elapsed={elapsed} busy={busy} save={save} pause={pause} done={show}/>
+    {playing && current ? <Player bank={bank} stats={stats} run={current} elapsed={elapsed} busy={busy} save={save} pause={pause} done={show} home={() => void view("home")}/>
     : <>
       {owner && <StudyHubNav label="Geografija" items={nav} current={tab} onSelect={v => void view(v as View)}/>}
       {pending ? <div className="geo-box space-y-4">
         <h2>Vaja že poteka</h2>
-        <p>Trenutna vaja · {current && modes[current.mode]}. Če začneš novo, se nedokončan preizkus izbriše. Preverjeni odgovori pri navadni vaji ostanejo shranjeni.</p>
+        <p>Trenutna vaja · {current && modes[current.mode]}. {current?.review ? "Če začneš novo vajo, se ponovitev konča. Rezultat prvega kroga ostane shranjen." : "Če začneš novo, se nedokončan preizkus izbriše. Preverjeni odgovori pri navadni vaji ostanejo shranjeni."}</p>
         <div className="flex flex-wrap gap-3"><Button size="lg" variant="primary" onClick={resume}>Nadaljuj trenutno</Button>
           <Button size="lg" disabled={busy} onClick={replace}>Začni novo</Button><Button size="lg" onClick={() => confirm(undefined)}>Prekliči</Button></div>
       </div> : result ? <Results run={result} stats={stats} bank={bank} home={() => void view(owner ? "home" : "parent")} start={owner ? start : undefined}/>
