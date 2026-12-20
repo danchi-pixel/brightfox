@@ -1,0 +1,1843 @@
+{
+  "id": "2026-12-20-erik-slo-pridevnik-zaimek",
+  "version": 1,
+  "format": 2,
+  "subject": "slovene",
+  "grade": 6,
+  "title": "Slovenščina 2: pridevnik in osebni zaimek 🚲",
+  "intro": "Drugi del za test iz slovenščine 22. 12.: vrste pridevnikov, tvorjenje iz imen in krajev, sklanjanje, stopnjevanje ter osebni zaimek in njegove pasti. Najprej Uči se in kartice, potem Vaja in Liga prvakov.",
+  "source": "Erikov delovni zvezek Slovenščina 6 (iRokus), str. 32–49, fotografije v mapi Slovenscina December 20 (20. 12. 2026), z učiteljičinimi popravki.",
+  "for": [
+    "Erik"
+  ],
+  "skills": [
+    {
+      "id": "pr-vrste",
+      "title": "Vrste pridevnikov in vprašalnice"
+    },
+    {
+      "id": "pr-tvorjenje",
+      "title": "Tvorjenje pridevnikov iz imen in krajev"
+    },
+    {
+      "id": "pr-sklanjanje",
+      "title": "Sklanjanje pridevnika in ujemanje"
+    },
+    {
+      "id": "pr-stopnje",
+      "title": "Stopnjevanje pridevnika"
+    },
+    {
+      "id": "za-osebe",
+      "title": "Osebni zaimek: oseba in število"
+    },
+    {
+      "id": "za-sklanjanje",
+      "title": "Sklanjanje osebnih zaimkov, dolga in kratka oblika"
+    },
+    {
+      "id": "za-raba",
+      "title": "Pravilna raba zaimkov (njiju, njem, zanj, zanikanje)"
+    },
+    {
+      "id": "za-nanasanje",
+      "title": "Na kaj se zaimek nanaša"
+    }
+  ],
+  "learn": [
+    {
+      "title": "Kaj bo na testu",
+      "text": "To je DRUGI del jezika za test (delovni zvezek str. 32–49): pridevnik (vrste, vprašalnice, tvorjenje iz imen in krajev, sklanjanje in ujemanje s samostalnikom, stopnjevanje) in osebni zaimek (oseba, število, sklanjanje, dolga in kratka oblika, pravilna raba).",
+      "example": "Janovo (čigavo?) mestno (katero?) udobno (kakšno?) kolo"
+    },
+    {
+      "title": "Tri vrste pridevnikov",
+      "text": "Pridevnik poimenuje lastnost, vrsto ali svojino samostalnika, ob katerem stoji. Lastnostni: KAKŠEN? (hiter, udoben). Vrstni: KATERI? (mestni, športni, kolesarski). Svojilni: ČIGAV? (Janov, mamin, sošolčev). Moj, tvoj, njen, naš ... NISO svojilni pridevniki, ampak svojilni zaimki.",
+      "example": "hiter avto (lastnostni) · športni avto (vrstni) · očetov avto (svojilni)"
+    },
+    {
+      "title": "Stopnjevanje",
+      "text": "Stopnjujemo samo LASTNOSTNE pridevnike. Tri stopnje: osnovnik (hiter), primernik (hitrejši), presežnik (najhitrejši). Dva vzorca: lep – lepši – najlepši ali bolj/najbolj (bolj zdrav, najbolj zdrav) in manj/najmanj. Nepravilni: dober – boljši – najboljši, velik – večji – največji, majhen – manjši – najmanjši.",
+      "example": "Nikoli ne »bolj hitrejši«: bolj + -ejši sta dvojno stopnjevanje."
+    },
+    {
+      "title": "Osebni zaimek",
+      "text": "Osebni zaimek nadomesti samostalnik, da se ne ponavljamo. Izraža osebo (1. govorec, 2. ogovorjeni, 3. tisti, o katerem govorimo) in število (ednina, dvojina, množina). Sklanjamo ga; v nekaterih sklonih ima dolgo (poudarjeno) in kratko obliko: To MENE ne zanima. / To ME ne zanima.",
+      "example": "jaz · midva/medve · mi/me · ti · vidva/vedve · vi/ve · on, ona, ono · onadva/onidve · oni, one, ona"
+    },
+    {
+      "title": "Pasti pri zaimkih",
+      "text": "1) Pri zanikanju je zaimek v rodilniku: Ne bom JE več poslušal (ne: jo). 2) O dveh osebah: o NJIJU (ne o njih). 3) Mestnik: pri NJEM (ne pri njemu). 4) Za njega = ZANJ, po njega = PONJ, v njega = VANJ.",
+      "example": "Jon in Jan sta nas prepričala, o njiju bomo še slišali."
+    },
+    {
+      "title": "Kako do petice",
+      "text": "Vsak dan: 📖 Uči se → kartice → ✏️ Vaja → 🏆 Liga prvakov. Za 5 moraš pridevnik in zaimek ne samo prepoznati, ampak tudi postaviti v pravo obliko v povedi. Največ napak je bilo v zvezku pri stopnjevanju (Olimpijske igre, maraton), pri dajalniku in mestniku (našemu/našem trenerju) in pri zaimkih v rodilniku.",
+      "example": "Na (visoka) stopničko stopi … → Na NAJVIŠJO stopničko"
+    }
+  ],
+  "study": {
+    "goals": [
+      {
+        "id": "g-vrste",
+        "skill": "pr-vrste",
+        "text": "Pridevniku določim vrsto z vprašalnico kakšen, kateri ali čigav."
+      },
+      {
+        "id": "g-tvorjenje",
+        "skill": "pr-tvorjenje",
+        "text": "Iz imen in krajev tvorim svojilne in vrstne pridevnike z malo začetnico."
+      },
+      {
+        "id": "g-sklanjanje",
+        "skill": "pr-sklanjanje",
+        "text": "Pridevnik postavim v pravo obliko in ločim dajalnik (-emu) od mestnika (-em)."
+      },
+      {
+        "id": "g-stopnje",
+        "skill": "pr-stopnje",
+        "text": "Stopnjujem pridevnike, tudi nepravilne, in ne naredim »bolj hitrejši«."
+      },
+      {
+        "id": "g-osebe",
+        "skill": "za-osebe",
+        "text": "Osebnemu zaimku določim osebo in število ter z njim nadomestim samostalnik."
+      },
+      {
+        "id": "g-za-sklanjanje",
+        "skill": "za-sklanjanje",
+        "text": "Sklanjam osebne zaimke in vem, kdaj rabim dolgo in kdaj kratko obliko."
+      },
+      {
+        "id": "g-raba",
+        "skill": "za-raba",
+        "text": "Pravilno rabim zaimke pri zanikanju, v dvojini, v mestniku in v zanj, ponj, vanj."
+      },
+      {
+        "id": "g-nanasanje",
+        "skill": "za-nanasanje",
+        "text": "Pokažem, na kaj se zaimek nanaša, in popravim besedilo, ki se ponavlja."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Vrste pridevnikov",
+        "skill": "pr-vrste",
+        "text": "Pridevnik je besedna vrsta, ki poimenuje lastnost, vrsto ali svojino samostalnika, ob katerem stoji. Po pridevniku se vprašamo tako, da vprašalnico postavimo v isti spol, število in sklon: Janovo (čigavo?) mestno (katero?) kolo omogoča udobno (kakšno?) vožnjo. Isti pridevnik je lahko v različnih povedih druge vrste: Na hitri (kateri? – vrsta ceste) cesti so vsa vozila hitra (kakšna? – lastnost).",
+        "table": {
+          "head": [
+            "vrsta",
+            "vprašalnica",
+            "primer"
+          ],
+          "rows": [
+            [
+              "lastnostni",
+              "KAKŠEN?",
+              "udoben, zdrav, aktiven, star, dober"
+            ],
+            [
+              "vrstni",
+              "KATERI?",
+              "mestni, kolesarski, asfaltni, javni, medicinski"
+            ],
+            [
+              "svojilni",
+              "ČIGAV?",
+              "Janov, mamin, Evin, učiteljičin, Larin"
+            ]
+          ]
+        },
+        "watch_out": [
+          {
+            "wrong": "moj, tvoj, njen = svojilni pridevniki",
+            "right": "moj, tvoj, njen = svojilni zaimki",
+            "why": "Tako piše v rumenem okvirčku v zvezku (str. 34)."
+          },
+          {
+            "wrong": "aktivno ukvarjanje: vrstni",
+            "right": "aktivno: lastnostni (kakšno?)",
+            "why": "Vprašaj se: kakšno ukvarjanje? → aktivno."
+          }
+        ]
+      },
+      {
+        "title": "Svojilni pridevniki iz imen",
+        "skill": "pr-tvorjenje",
+        "text": "Svojilne pridevnike tvorimo iz imen oseb in živali. Iz moških imen s -ov/-ev (Aleš → Alešev, Niko → Nikov, Nik → Nikov, sošolec → sošolčev, pisec → piščev, oče → očetov), iz ženskih z -in (mama → mamin, učiteljica → učiteljičin, babica → babičin, Lara → Larin, Eva → Evin). Pišemo jih z MALO začetnico, čeprav so iz imena: Nikov spis, Evin oče.",
+        "examples": [
+          "vabilo: Aleševo, učiteljičino, sošolčevo, Nikovo, piščevo",
+          "Ogledovala sva si babičine fotografije (ne: fotografije od babice).",
+          "Učiteljica je prebrala Nikov spis (ne: Nikotov)."
+        ]
+      },
+      {
+        "title": "Vrstni pridevniki iz krajev",
+        "skill": "pr-tvorjenje",
+        "text": "Iz krajevnih imen tvorimo vrstne pridevnike in jih pišemo z MALO začetnico: Ljubljana → ljubljanski (zrezek), Postojna → postojnski, Gorenjska → gorenjski, Koper → koprski, Trst → tržaški, Kras → kraški, Italija → italijanski, Kranj → kranjski, Murska Sobota → murskosoboški. Iz besednih zvez: novo leto → novoletni, srednji vek → srednjeveški, nova doba → novodoben, modre oči → modrook, dobra volja → dobrovoljen.",
+        "table": {
+          "head": [
+            "kraj",
+            "pridevnik",
+            "jed"
+          ],
+          "rows": [
+            [
+              "Trojane",
+              "trojanski",
+              "trojanske krofe"
+            ],
+            [
+              "Kobarid",
+              "kobariški",
+              "kobariške štruklje"
+            ],
+            [
+              "Bled",
+              "blejski",
+              "blejske rezine"
+            ],
+            [
+              "Idrija",
+              "idrijski",
+              "idrijske žlikrofe"
+            ],
+            [
+              "Prekmurje",
+              "prekmurski",
+              "prekmursko gibanico"
+            ]
+          ]
+        },
+        "watch_out": [
+          {
+            "wrong": "Slovenskega avtorja, Med novo letnimi počitnicami",
+            "right": "slovenskega avtorja, med novoletnimi počitnicami",
+            "why": "Mala začetnica in skupaj."
+          }
+        ]
+      },
+      {
+        "title": "Sklanjanje pridevnika",
+        "skill": "pr-sklanjanje",
+        "text": "Pridevnik zelo pogosto stoji pred samostalnikom in se z njim UJEMA v spolu, številu in sklonu. Če je samostalnik ženskega spola, ednine, v imenovalniku, je tudi pridevnik ženskega spola, ednine, v imenovalniku: današnja tekma, današnje tekme, današnji tekmi, današnjo tekmo, o današnji tekmi, z današnjo tekmo.",
+        "table": {
+          "head": [
+            "sklon",
+            "prednja luč (ed)",
+            "rdeča čelada (dv)",
+            "strm vzpon (mn)"
+          ],
+          "rows": [
+            [
+              "I",
+              "prednja luč",
+              "rdeči čeladi",
+              "strmi vzponi"
+            ],
+            [
+              "R",
+              "prednje luči",
+              "rdečih čelad",
+              "strmih vzponov"
+            ],
+            [
+              "D",
+              "prednji luči",
+              "rdečima čeladama",
+              "strmim vzponom"
+            ],
+            [
+              "T",
+              "prednjo luč",
+              "rdeči čeladi",
+              "strme vzpone"
+            ],
+            [
+              "M",
+              "o prednji luči",
+              "o rdečih čeladah",
+              "o strmih vzponih"
+            ],
+            [
+              "O",
+              "s prednjo lučjo",
+              "z rdečima čeladama",
+              "s strmimi vzponi"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Dajalnik ali mestnik",
+        "skill": "pr-sklanjanje",
+        "text": "Pri moškem in srednjem spolu ednine se dajalnik in mestnik pridevnika razlikujeta: DAJALNIK ima -EMU (komu? čemu?), MESTNIK ima -EM (o kom? o čem?, pri, v, na, po, ob). Dajalnik: Pomagal sem našemu trenerju. Sledimo novemu pravilu. Mestnik: Govorili smo o našem trenerju. V lanskem letu, v prvem poskusu, na dogovorjenem mestu.",
+        "table": {
+          "head": [
+            "dajalnik (-emu)",
+            "mestnik (-em)"
+          ],
+          "rows": [
+            [
+              "našemu trenerju",
+              "o našem trenerju"
+            ],
+            [
+              "nepremišljenemu nakupu",
+              "o nepremišljenem nakupu"
+            ],
+            [
+              "novemu članu zbora",
+              "o novem članu zbora"
+            ],
+            [
+              "uspešnemu trgovcu, odličnemu vratarju",
+              "v lanskem letu, v prvem poskusu"
+            ],
+            [
+              "prijaznemu sprejemu, k našemu trenerju",
+              "na dogovorjenem mestu, v velikem mestu"
+            ]
+          ]
+        },
+        "watch_out": [
+          {
+            "wrong": "Živijo v velikemu mestu.",
+            "right": "Živijo v velikem mestu.",
+            "why": "V čem? → mestnik → -em."
+          }
+        ]
+      },
+      {
+        "title": "Stopnjevanje pridevnika",
+        "skill": "pr-stopnje",
+        "text": "Lastnostne pridevnike stopnjujemo, s tem izražamo postopno večanje ali manjšanje lastnosti. Osnovnik (hiter, uspešen, dober, zdrav), primernik (hitrejši, uspešnejši, boljši, bolj zdrav), presežnik (najhitrejši, najuspešnejši, najboljši, najbolj zdrav). Vrstnih in svojilnih pridevnikov ne stopnjujemo (višja šola je vrsta šole, ne bolj visoka šola).",
+        "table": {
+          "head": [
+            "osnovnik",
+            "primernik",
+            "presežnik"
+          ],
+          "rows": [
+            [
+              "redek",
+              "redkejši",
+              "najredkejši"
+            ],
+            [
+              "nov",
+              "novejši",
+              "najnovejši"
+            ],
+            [
+              "glasen",
+              "glasnejši",
+              "najglasnejši"
+            ],
+            [
+              "natančen",
+              "natančnejši",
+              "najnatančnejši"
+            ],
+            [
+              "skromen",
+              "skromnejši",
+              "najskromnejši"
+            ],
+            [
+              "zdrav",
+              "bolj zdrav",
+              "najbolj zdrav"
+            ],
+            [
+              "zaspan",
+              "bolj zaspan",
+              "najbolj zaspan"
+            ],
+            [
+              "dober / velik / majhen",
+              "boljši / večji / manjši",
+              "najboljši / največji / najmanjši"
+            ]
+          ]
+        },
+        "watch_out": [
+          {
+            "wrong": "bolj hitrejšo povratno informacijo",
+            "right": "hitrejšo povratno informacijo",
+            "why": "bolj + -ejši je dvojno stopnjevanje."
+          },
+          {
+            "wrong": "največjo motivacijo za … bolj hitrejšo",
+            "right": "največjo … hitrejšo",
+            "why": "Iz zvezka, str. 41, naloga 7."
+          }
+        ]
+      },
+      {
+        "title": "Pazi pri stopnjevanju",
+        "skill": "pr-stopnje",
+        "text": "Primernik, ki ne primerja (brez »kot«), včasih pomeni MANJ kot osnovnik: starejši gospod je mlajši od starega, novejše stanovanje ni povsem novo. Zato je pri hišah vrstni red od najstarejše: babičina (najstarejša) → očetova (stara) → stričeva (starejša) → tetino (novejše) → mamina sanjska (nova). Prislovi niso pridevniki: najvišje (kje?) je prislov, največji (kakšen?) je pridevnik.",
+        "examples": [
+          "Maraton poteka najvišje na severu (prislov). Največji izziv (pridevnik: velik – večji – največji).",
+          "Sosed ima bogato zbirko → bogatejšo → najbogatejšo."
+        ]
+      },
+      {
+        "title": "Osebni zaimek: oseba in število",
+        "skill": "za-osebe",
+        "text": "Osebni zaimek je besedna vrsta, s katero nadomestimo samostalnik. Primer: Govorili smo o zasvojenosti od zaslonov in kako JO odpraviti (jo = zasvojenost). Osebni zaimki izražajo osebo (1., 2., 3.) in število (ednina, dvojina, množina).",
+        "table": {
+          "head": [
+            "oseba",
+            "ednina",
+            "dvojina",
+            "množina"
+          ],
+          "rows": [
+            [
+              "1.",
+              "jaz",
+              "midva, midve/medve",
+              "mi, me"
+            ],
+            [
+              "2.",
+              "ti",
+              "vidva, vidve/vedve",
+              "vi, ve"
+            ],
+            [
+              "3.",
+              "on, ona, ono",
+              "onadva, onidve",
+              "oni, one, ona"
+            ]
+          ]
+        },
+        "examples": [
+          "Moja soseda → ona (3. os., ed.)",
+          "Ti in tvoj brat → vidva (2. os., dv.)",
+          "Ti in tvoji prijatelji → vi (2. os., mn.)",
+          "Z mano in mojimi starši → z nami (1. os., mn.)"
+        ]
+      },
+      {
+        "title": "Sklanjanje zaimkov v ednini",
+        "skill": "za-sklanjanje",
+        "text": "V nekaterih sklonih lahko uporabimo dolgo ali kratko obliko. Dolgo izberemo, kadar želimo osebo poudariti (To MENE ne zanima.), kratko, kadar je ne (To ME ne zanima.). Za predlogom je vedno dolga oblika: brez njega, o meni.",
+        "table": {
+          "head": [
+            "sklon",
+            "jaz / ti",
+            "on, ono",
+            "ona"
+          ],
+          "rows": [
+            [
+              "I",
+              "jaz / ti",
+              "on, ono",
+              "ona"
+            ],
+            [
+              "R",
+              "mene, me / tebe, te",
+              "njega, ga",
+              "nje, je"
+            ],
+            [
+              "D",
+              "meni, mi / tebi, ti",
+              "njemu, mu",
+              "njej, ji"
+            ],
+            [
+              "T",
+              "mene, me / tebe, te",
+              "njega, ga",
+              "njo, jo"
+            ],
+            [
+              "M",
+              "o meni / o tebi",
+              "o njem",
+              "o njej"
+            ],
+            [
+              "O",
+              "z mano / s tabo",
+              "z njim",
+              "z njo"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Sklanjanje v dvojini in množini",
+        "skill": "za-sklanjanje",
+        "text": "Dvojina in množina imata svoje oblike. Za dve osebi uporabljamo dvojino: o njiju, z njima, pri vaju, nama.",
+        "table": {
+          "head": [
+            "sklon",
+            "midva / vidva",
+            "onadva",
+            "mi / vi / oni"
+          ],
+          "rows": [
+            [
+              "I",
+              "midva / vidva",
+              "onadva, onidve",
+              "mi / vi / oni"
+            ],
+            [
+              "R",
+              "naju / vaju",
+              "njiju, ju",
+              "nas / vas / njih, jih"
+            ],
+            [
+              "D",
+              "nama / vama",
+              "njima, jima",
+              "nam / vam / njim, jim"
+            ],
+            [
+              "T",
+              "naju / vaju",
+              "njiju, ju",
+              "nas / vas / njih, jih"
+            ],
+            [
+              "M",
+              "o naju, o nama / o vaju, o vama",
+              "o njiju, o njima",
+              "o nas / o vas / o njih"
+            ],
+            [
+              "O",
+              "z nama / z vama",
+              "z njima",
+              "z nami / z vami / z njimi"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Pravilna raba zaimkov",
+        "skill": "za-raba",
+        "text": "1) Zanikanje: predmet je v rodilniku. Poslušam jo → NE poslušam JE. Ga vidim → ga ne vidim (pri on je R = T). Zakaj je niste obvestili? 2) Za dve osebi: o njiju (ne o njih). 3) Mestnik: pri njem, o njem (ne pri njemu). 4) Predlog + zaimek se lahko zlije: za njega → ZANJ, po njega → PONJ, v njega → VANJ, na njega → NANJ, pred mene → PREDME.",
+        "watch_out": [
+          {
+            "wrong": "Ne bom jo več poslušal.",
+            "right": "Ne bom je več poslušal.",
+            "why": "Zanikanje → rodilnik (koga ne bom poslušal? nje/je)."
+          },
+          {
+            "wrong": "Jon in Jan …, o njih bomo še slišali.",
+            "right": "… o njiju bomo še slišali.",
+            "why": "Dva fanta → dvojina."
+          },
+          {
+            "wrong": "danes pri njemu ne bo mogoče",
+            "right": "danes pri njem ne bo mogoče",
+            "why": "Mestnik: o njem, pri njem."
+          },
+          {
+            "wrong": "da jo do večera še ne bo končal",
+            "right": "da je do večera še ne bo končal",
+            "why": "Zanikanje → rodilnik."
+          }
+        ]
+      },
+      {
+        "title": "Zaimek namesto ponavljanja",
+        "skill": "za-nanasanje",
+        "text": "Zaimek se vedno na nekaj nanaša: na samostalnik, ki je bil omenjen prej. V besedilu, kjer se samostalnik stalno ponavlja (Knjigo je napisala Desa Muck. Knjigo je izdala Mladinska knjiga. V knjigi spoznamo Martina in Zalo. Martina in Zalo obišče Feliks.), je pomanjkljivost ponavljanje. Popravimo z zaimki: Za prvo domače branje sem prebral knjigo Blazno resno popolni. Napisala jo je Desa Muck, izdala pa Mladinska knjiga. V njej spoznamo Martina in Zalo. Obišče ju Feliks in jima pokaže, kako se je treba obnašati v javnosti.",
+        "examples": [
+          "Bolj ko razumemo digitalno zasvojenost, bolje se lahko zaščitimo pred NJO (njo = zasvojenost).",
+          "S prijatelji se je dobro družiti in z NJIMI načrtovati aktivnosti (njimi = prijatelji)."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "front": "Pridevnik",
+        "back": "poimenuje lastnost, vrsto ali svojino samostalnika",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "Lastnostni pridevnik",
+        "back": "KAKŠEN? (hiter, udoben)",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "Vrstni pridevnik",
+        "back": "KATERI? (mestni, športni)",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "Svojilni pridevnik",
+        "back": "ČIGAV? (Janov, mamin)",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "moj, tvoj, njen, naš",
+        "back": "svojilni ZAIMKI (ne pridevniki)",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "medicinska sestra: vrsta?",
+        "back": "vrstni (katera sestra?)",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "zdrav način življenja: vrsta?",
+        "back": "lastnostni (kakšen?)",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "kolesarskega izpita: vrsta?",
+        "back": "vrstni (katerega?)",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "Janovo kolo: vrsta?",
+        "back": "svojilni (čigavo?)",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "Na hitri cesti so vsa vozila hitra.",
+        "back": "hitri = vrstni · hitra = lastnostni",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "Mamin avto je star …",
+        "back": "mamin čigav · star kakšen",
+        "skill": "pr-vrste"
+      },
+      {
+        "front": "učiteljica → vabilo",
+        "back": "učiteljičino",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "sošolec → vabilo",
+        "back": "sošolčevo",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Niko → vabilo",
+        "back": "Nikovo",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "pisec → vabilo",
+        "back": "piščevo",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Trst → pridevnik",
+        "back": "tržaški",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Koper → pridevnik",
+        "back": "koprski",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Kras → pridevnik",
+        "back": "kraški",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Postojna → pridevnik",
+        "back": "postojnski",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Kranj → pridevnik",
+        "back": "kranjski",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Murska Sobota → pridevnik",
+        "back": "murskosoboški",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "srednji vek → pridevnik",
+        "back": "srednjeveški",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "modre oči → pridevnik",
+        "back": "modrook",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "dobra volja → pridevnik",
+        "back": "dobrovoljen",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "novo leto → pridevnik",
+        "back": "novoletni",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Začetnica pri pridevniku iz kraja",
+        "back": "mala: tržaški, blejske rezine",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Idrija → jed",
+        "back": "idrijski žlikrofi",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Prekmurje → jed",
+        "back": "prekmurska gibanica",
+        "skill": "pr-tvorjenje"
+      },
+      {
+        "front": "Ujemanje pridevnika",
+        "back": "v spolu, številu in sklonu s samostalnikom",
+        "skill": "pr-sklanjanje"
+      },
+      {
+        "front": "Dajalnik m/s ednine: končnica",
+        "back": "-emu (našemu trenerju)",
+        "skill": "pr-sklanjanje"
+      },
+      {
+        "front": "Mestnik m/s ednine: končnica",
+        "back": "-em (o našem trenerju)",
+        "skill": "pr-sklanjanje"
+      },
+      {
+        "front": "v (velik) mestu",
+        "back": "v velikem mestu",
+        "skill": "pr-sklanjanje"
+      },
+      {
+        "front": "k (naš) trenerju",
+        "back": "k našemu trenerju",
+        "skill": "pr-sklanjanje"
+      },
+      {
+        "front": "rdeča čelada: dvojina, dajalnik",
+        "back": "rdečima čeladama",
+        "skill": "pr-sklanjanje"
+      },
+      {
+        "front": "strm vzpon: množina, tožilnik",
+        "back": "strme vzpone",
+        "skill": "pr-sklanjanje"
+      },
+      {
+        "front": "prednja luč: ednina, orodnik",
+        "back": "s prednjo lučjo",
+        "skill": "pr-sklanjanje"
+      },
+      {
+        "front": "Tri stopnje pridevnika",
+        "back": "osnovnik, primernik, presežnik",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "Katere pridevnike stopnjujemo?",
+        "back": "samo lastnostne",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "Dva vzorca stopnjevanja",
+        "back": "lep–lepši–najlepši; bolj/najbolj (manj/najmanj)",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "dober",
+        "back": "boljši, najboljši",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "velik",
+        "back": "večji, največji",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "majhen",
+        "back": "manjši, najmanjši",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "slab",
+        "back": "slabši, najslabši",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "redek",
+        "back": "redkejši, najredkejši",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "glasen",
+        "back": "glasnejši, najglasnejši",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "zdrav",
+        "back": "bolj zdrav, najbolj zdrav",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "visok",
+        "back": "višji, najvišji",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "star",
+        "back": "starejši, najstarejši",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "bolj hitrejši?",
+        "back": "NAPAKA → hitrejši",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "Starejši gospod je … od starega",
+        "back": "mlajši (primernik brez primerjave)",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "najvišje na severu: pridevnik?",
+        "back": "ne, prislov (kje?)",
+        "skill": "pr-stopnje"
+      },
+      {
+        "front": "Osebni zaimek",
+        "back": "nadomesti samostalnik",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "1. oseba",
+        "back": "govorec: jaz, midva, mi",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "2. oseba",
+        "back": "ogovorjeni: ti, vidva, vi",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "3. oseba",
+        "back": "o kom govorimo: on, ona, ono, onadva, oni",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "medve: oseba, število",
+        "back": "1. oseba, dvojina",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "vi: oseba, število",
+        "back": "2. oseba, množina",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "ti in tvoj brat →",
+        "back": "vidva",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "moja soseda →",
+        "back": "ona",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "z mano in mojimi starši →",
+        "back": "z nami",
+        "skill": "za-osebe"
+      },
+      {
+        "front": "Dolga oblika zaimka",
+        "back": "poudarjena: To MENE ne zanima.",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "Kratka oblika zaimka",
+        "back": "nepoudarjena: To ME ne zanima.",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "ona: R, D, T",
+        "back": "nje/je · njej/ji · njo/jo",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "on: R, D, T",
+        "back": "njega/ga · njemu/mu · njega/ga",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "jaz: orodnik",
+        "back": "z mano / z menoj",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "ti: orodnik",
+        "back": "s tabo / s teboj",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "onadva: mestnik",
+        "back": "o njiju / o njima",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "oni: orodnik",
+        "back": "z njimi",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "midva: dajalnik",
+        "back": "nama",
+        "skill": "za-sklanjanje"
+      },
+      {
+        "front": "Ne bom (ona) več poslušal.",
+        "back": "je (rodilnik pri zanikanju)",
+        "skill": "za-raba"
+      },
+      {
+        "front": "Jon in Jan … o (oni)",
+        "back": "o njiju (dvojina)",
+        "skill": "za-raba"
+      },
+      {
+        "front": "pri njemu ali pri njem?",
+        "back": "pri njem",
+        "skill": "za-raba"
+      },
+      {
+        "front": "za njega =",
+        "back": "zanj",
+        "skill": "za-raba"
+      },
+      {
+        "front": "po njega =",
+        "back": "ponj",
+        "skill": "za-raba"
+      },
+      {
+        "front": "v njega =",
+        "back": "vanj",
+        "skill": "za-raba"
+      },
+      {
+        "front": "pred mene =",
+        "back": "predme",
+        "skill": "za-raba"
+      },
+      {
+        "front": "Zakaj (ona) niste obvestili?",
+        "back": "je niste obvestili",
+        "skill": "za-raba"
+      },
+      {
+        "front": "Pogovarjali smo se o (on).",
+        "back": "o njem",
+        "skill": "za-raba"
+      },
+      {
+        "front": "Dal mu je možnost. Sklon mu?",
+        "back": "dajalnik",
+        "skill": "za-nanasanje"
+      },
+      {
+        "front": "Napaka v besedilu z istimi samostalniki",
+        "back": "ponavljanje → uporabi zaimke",
+        "skill": "za-nanasanje"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "pr-kaksen",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "S katero vprašalnico se vprašamo po LASTNOSTNEM pridevniku?",
+      "options": [
+        "kakšen?",
+        "kateri?",
+        "čigav?",
+        "koliko?"
+      ],
+      "answer": 0,
+      "solution": "Po lastnostnem pridevniku se vprašamo **kakšen?** (kakšna, kakšno).",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-cigav",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kateri pridevnik je SVOJILNI?",
+      "options": [
+        "mestni",
+        "udoben",
+        "mamin",
+        "star"
+      ],
+      "answer": 2,
+      "solution": "**mamin** – čigav? Mestni je vrstni, udoben in star sta lastnostna.",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-medicinska",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Moja prijateljica želi postati medicinska sestra. Kakšne vrste je pridevnik MEDICINSKA?",
+      "options": [
+        "lastnostni",
+        "vrstni",
+        "svojilni"
+      ],
+      "answer": 1,
+      "solution": "Katera sestra? → **vrstni** pridevnik.",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-moj",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kaj je beseda MOJ (moj avto)?",
+      "options": [
+        "svojilni pridevnik",
+        "svojilni zaimek",
+        "vrstni pridevnik",
+        "osebni zaimek"
+      ],
+      "answer": 1,
+      "solution": "**svojilni zaimek** – moj, tvoj, njen, njegov, naš, vaš, njihov niso svojilni pridevniki.",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-trst",
+      "level": 1,
+      "kind": "text",
+      "prompt": "Iz krajevnega imena tvori vrstni pridevnik: Trst → ___ (pristanišče)",
+      "answer": "tržaški",
+      "accept": [
+        "trzaski"
+      ],
+      "solution": "**tržaški** (z malo začetnico).",
+      "skill": "pr-tvorjenje",
+      "traps": [
+        {
+          "answer": "Tržaški",
+          "why": "Pridevnik iz kraja pišemo z malo začetnico."
+        }
+      ]
+    },
+    {
+      "id": "pr-sosolec",
+      "level": 1,
+      "kind": "text",
+      "prompt": "Čigavo je vabilo? sošolec → ___ vabilo",
+      "answer": "sošolčevo",
+      "accept": [
+        "sosolcevo"
+      ],
+      "solution": "**sošolčevo** vabilo.",
+      "skill": "pr-tvorjenje"
+    },
+    {
+      "id": "pr-dober",
+      "level": 1,
+      "kind": "text",
+      "prompt": "Stopnjuj: dober – boljši – ___",
+      "answer": "najboljši",
+      "accept": [
+        "najboljsi"
+      ],
+      "solution": "**najboljši**",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "pr-stopnje-ime",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kako se imenuje stopnja HITREJŠI?",
+      "options": [
+        "osnovnik",
+        "primernik",
+        "presežnik"
+      ],
+      "answer": 1,
+      "solution": "**primernik** (osnovnik hiter, presežnik najhitrejši).",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "za-def",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kaj naredimo z osebnim zaimkom?",
+      "options": [
+        "nadomestimo samostalnik",
+        "opišemo lastnost",
+        "izrazimo dejanje",
+        "povežemo povedi"
+      ],
+      "answer": 0,
+      "solution": "Z osebnim zaimkom **nadomestimo samostalnik**, da se ne ponavljamo.",
+      "skill": "za-osebe"
+    },
+    {
+      "id": "za-medve",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "MEDVE: katera oseba in število?",
+      "options": [
+        "2. oseba, dvojina",
+        "1. oseba, množina",
+        "1. oseba, dvojina",
+        "3. oseba, dvojina"
+      ],
+      "answer": 2,
+      "solution": "**1. oseba, dvojina** (ženska oblika za midva).",
+      "skill": "za-osebe"
+    },
+    {
+      "id": "za-soseda",
+      "level": 1,
+      "kind": "text",
+      "prompt": "Nadomesti z zaimkom: MOJA SOSEDA študira mikrobiologijo.",
+      "answer": "ona",
+      "solution": "**Ona** študira mikrobiologijo (3. oseba, ednina).",
+      "skill": "za-osebe"
+    },
+    {
+      "id": "za-zanj",
+      "level": 1,
+      "kind": "text",
+      "prompt": "Za njega = ___ (ena beseda)",
+      "answer": "zanj",
+      "solution": "**zanj**: Tu je dobro poskrbljeno zanj.",
+      "skill": "za-raba"
+    },
+    {
+      "id": "pr-aktivno",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Aktivno ukvarjanje s športom. Vprašalnica in vrsta pridevnika AKTIVNO?",
+      "options": [
+        "kakšno?, lastnostni",
+        "katero?, vrstni",
+        "čigavo?, svojilni"
+      ],
+      "answer": 0,
+      "solution": "Kakšno ukvarjanje? → **kakšno?, lastnostni**.",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-asfaltnih",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Vožnja po asfaltnih cestah. Vrsta pridevnika ASFALTNIH?",
+      "options": [
+        "lastnostni",
+        "vrstni",
+        "svojilni"
+      ],
+      "answer": 1,
+      "solution": "Po katerih cestah? → **vrstni** (vrsta ceste).",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-hitri-hitra",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Na hitri cesti so vsa vozila hitra. Kaj velja?",
+      "options": [
+        "Oba sta lastnostna.",
+        "Oba sta vrstna.",
+        "hitri je vrstni, hitra lastnostni",
+        "hitri je lastnostni, hitra vrstni"
+      ],
+      "answer": 2,
+      "solution": "Na **kateri** cesti? hitri = **vrstni** (vrsta ceste). **Kakšna** so vozila? hitra = **lastnostni**.",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-mamin",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Mamin avto je že star, zato ga peljemo na tehnični pregled. Kaj velja?",
+      "options": [
+        "Prvi izraža svojino in je ženskega spola.",
+        "Drugi in tretji izražata lastnost.",
+        "Samo drugi pridevnik izraža lastnost."
+      ],
+      "answer": 2,
+      "solution": "Mamin – čigav (svojilni), star – kakšen (lastnostni), tehnični – kateri (vrstni). Torej **samo drugi pridevnik izraža lastnost**.",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-larin",
+      "level": 2,
+      "kind": "open",
+      "prompt": "Kolesarjenje lahko veliko prispeva k ohranjanju zdravega in aktivnega življenjskega sloga. Larin spis. Razvrsti pridevnike: zdravega, aktivnega, življenjskega, Larin.",
+      "solution": "Lastnostni: **zdravega, aktivnega** (kakšnega?). Vrstni: **življenjskega** (katerega?). Svojilni: **Larin** (čigav?).",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "pr-ucitljica",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Čigavo je vabilo? učiteljica → ___ vabilo",
+      "answer": "učiteljičino",
+      "accept": [
+        "uciteljicino"
+      ],
+      "solution": "**učiteljičino** vabilo (c → č + -in).",
+      "skill": "pr-tvorjenje"
+    },
+    {
+      "id": "pr-pisec",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Čigavo je vabilo? pisec → ___ vabilo",
+      "answer": "piščevo",
+      "accept": [
+        "piscevo"
+      ],
+      "solution": "**piščevo** vabilo (pisec → pišč- + -ev).",
+      "skill": "pr-tvorjenje",
+      "traps": [
+        {
+          "answer": "piscevo",
+          "why": "Pazi na šumnik: piščevo."
+        },
+        {
+          "answer": "pisčevo",
+          "why": "Piše se piščevo."
+        }
+      ]
+    },
+    {
+      "id": "pr-koper",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Koper → ___ (vrstni pridevnik)",
+      "answer": "koprski",
+      "solution": "**koprski** (e izpade).",
+      "skill": "pr-tvorjenje",
+      "traps": [
+        {
+          "answer": "koperski",
+          "why": "e izpade: koprski."
+        }
+      ]
+    },
+    {
+      "id": "pr-krofi",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Dopolni: Na Trojanah bomo naročili ___ krofe.",
+      "answer": "trojanske",
+      "solution": "**trojanske** krofe (mala začetnica).",
+      "skill": "pr-tvorjenje",
+      "traps": [
+        {
+          "answer": "Trojanske",
+          "why": "Pridevnik iz kraja z malo začetnico."
+        }
+      ]
+    },
+    {
+      "id": "pr-popravi-babice",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kako pravilno popravimo: Ogledovala sva si fotografije od babice.",
+      "options": [
+        "fotografije babice",
+        "babičine fotografije",
+        "Babičine fotografije",
+        "babicine fotografije"
+      ],
+      "answer": 1,
+      "solution": "**babičine fotografije** – namesto »od babice« uporabimo svojilni pridevnik.",
+      "skill": "pr-tvorjenje"
+    },
+    {
+      "id": "pr-novoletnimi",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kje je zapisano PRAV?",
+      "options": [
+        "med novo letnimi počitnicami",
+        "delo Slovenskega avtorja",
+        "Nikotov spis",
+        "med novoletnimi počitnicami"
+      ],
+      "answer": 3,
+      "solution": "**med novoletnimi počitnicami** – skupaj in z malo začetnico.",
+      "skill": "pr-tvorjenje"
+    },
+    {
+      "id": "pr-mestnik",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Popravi: Živijo v velikemu mestu.",
+      "options": [
+        "v velikem mestu",
+        "v velikemu mestu",
+        "v velikih mestu"
+      ],
+      "answer": 0,
+      "solution": "**v velikem mestu** – v čem? → mestnik → -em.",
+      "skill": "pr-sklanjanje"
+    },
+    {
+      "id": "pr-dajalnik",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Katera oblika je v DAJALNIKU?",
+      "options": [
+        "v lanskem letu",
+        "uspešnemu trgovcu",
+        "v prvem poskusu",
+        "na dogovorjenem mestu"
+      ],
+      "answer": 1,
+      "solution": "**uspešnemu trgovcu** (komu?). Ostale so mestnik (-em).",
+      "skill": "pr-sklanjanje"
+    },
+    {
+      "id": "pr-trenerju",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Dopolni: Zahvalili smo se (naš) ___ trenerju.",
+      "answer": "našemu",
+      "accept": [
+        "nasemu"
+      ],
+      "solution": "Komu? → dajalnik → **našemu** trenerju.",
+      "skill": "pr-sklanjanje",
+      "traps": [
+        {
+          "answer": "našem",
+          "why": "Komu smo se zahvalili? To je dajalnik: našemu."
+        }
+      ]
+    },
+    {
+      "id": "pr-izlet",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Postavi v pravo obliko: Na (kolesarski izlet) se odpravimo ob lepem vremenu.",
+      "answer": "kolesarski izlet",
+      "solution": "Na **kolesarski izlet** (tožilnik, na kaj?).",
+      "skill": "pr-sklanjanje"
+    },
+    {
+      "id": "pr-vreme",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Postavi v pravo obliko: Na izlet se odpravimo ob (lepo vreme).",
+      "answer": "lepem vremenu",
+      "solution": "ob **lepem vremenu** (mestnik).",
+      "skill": "pr-sklanjanje"
+    },
+    {
+      "id": "pr-redek",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Stopnjuj: redek – ___ – najredkejši",
+      "answer": "redkejši",
+      "accept": [
+        "redkejsi"
+      ],
+      "solution": "**redkejši**",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "pr-zdrav",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kako stopnjujemo ZDRAV?",
+      "options": [
+        "zdrav – zdravši – najzdravši",
+        "zdrav – bolj zdravejši – najbolj zdravejši",
+        "zdrav – bolj zdrav – najbolj zdrav"
+      ],
+      "answer": 2,
+      "solution": "**zdrav – bolj zdrav – najbolj zdrav** (opisno, z bolj in najbolj).",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "pr-hitrejso",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Popravi napako: Interaktivne naloge omogočajo bolj hitrejšo povratno informacijo.",
+      "options": [
+        "najbolj hitrejšo",
+        "hitrejšo",
+        "bolj hitro"
+      ],
+      "answer": 1,
+      "solution": "**hitrejšo** – bolj + -ejši je dvojno stopnjevanje.",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "pr-visoka-sola",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Ali lahko VISOKA šola postane višja šola (kot višji nebotičnik)?",
+      "options": [
+        "Ne, tu je visoka vrstni pridevnik in ga ne stopnjujemo.",
+        "Da, višja šola je bolj visoka.",
+        "Da, vsak pridevnik lahko stopnjujemo."
+      ],
+      "answer": 0,
+      "solution": "Ne v istem pomenu: **visoka šola je vrsta šole** (vrstni pridevnik), zato je ne stopnjujemo. Višja šola je druga vrsta šole.",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "za-vidva",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Nadomesti z zaimkom: TI IN TVOJ BRAT v šolo prihajata s kolesom.",
+      "answer": "vidva",
+      "solution": "**Vidva** (2. oseba, dvojina).",
+      "skill": "za-osebe"
+    },
+    {
+      "id": "za-nami",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Nadomesti z zaimkom: Na dopust z MANO IN MOJIMI STARŠI gre tudi babica.",
+      "answer": "z nami",
+      "accept": [
+        "nami"
+      ],
+      "solution": "z **nami** (1. oseba, množina, orodnik).",
+      "skill": "za-osebe"
+    },
+    {
+      "id": "za-ona-d",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Postavi zaimek v pravo obliko: Pogovarjali smo se o potrebi po (ona) ___ .",
+      "answer": "njej",
+      "solution": "o potrebi po **njej** (mestnik).",
+      "skill": "za-sklanjanje"
+    },
+    {
+      "id": "za-mi-d",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Postavi v pravo obliko: Zakaj (mi) ___ družbena omrežja tako zlahka zasvojijo?",
+      "answer": "nas",
+      "solution": "Koga zasvojijo? → tožilnik → **nas**.",
+      "skill": "za-sklanjanje"
+    },
+    {
+      "id": "za-njiju",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "S svojim nastopom sta nas prepričala Jon in Jan, o ___ bomo še slišali.",
+      "options": [
+        "njih",
+        "njiju",
+        "njemu",
+        "njima"
+      ],
+      "answer": 1,
+      "solution": "Dva fanta → dvojina → **o njiju**.",
+      "skill": "za-raba"
+    },
+    {
+      "id": "za-je-zanikanje",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Ne bom ___ več poslušal, saj nima dovolj izkušenj. (ona)",
+      "options": [
+        "je",
+        "jo",
+        "ji",
+        "njo"
+      ],
+      "answer": 0,
+      "solution": "Zanikanje → rodilnik → **je** (ne jo).",
+      "skill": "za-raba"
+    },
+    {
+      "id": "za-sklon-nam",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Nove tehnologije nam olajšujejo življenje. Sklon zaimka NAM?",
+      "options": [
+        "rodilnik",
+        "dajalnik",
+        "tožilnik",
+        "orodnik"
+      ],
+      "answer": 1,
+      "solution": "Komu olajšujejo? → **dajalnik**.",
+      "skill": "za-nanasanje"
+    },
+    {
+      "id": "za-sklon-njimi",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Problem nastane, če smo z njimi zasvojeni. Sklon zaimka NJIMI?",
+      "options": [
+        "imenovalnik",
+        "dajalnik",
+        "mestnik",
+        "orodnik"
+      ],
+      "answer": 3,
+      "solution": "S kom/s čim? → **orodnik**.",
+      "skill": "za-nanasanje"
+    }
+  ],
+  "challenge": [
+    {
+      "id": "c-pr-tabela",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Določi vprašalnico in vrsto: skrb za ZDRAV način življenja, OPRAVLJANJE KOLESARSKEGA izpita, udeležba v JAVNEM prometu, JANOVO kolo.",
+      "solution": "zdrav – kakšen?, **lastnostni** · kolesarskega – katerega?, **vrstni** · javnem – katerem?, **vrstni** · Janovo – čigavo?, **svojilni**.",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "c-pr-eva",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Evin oče je povedal, da v Afriki živijo savanski sloni. Od azijskih se razlikujejo po večjih ušesih in vbočenem hrbtu. Izpiši vseh pet pridevnikov in se vprašaj po njih.",
+      "solution": "**Evin** – čigav? · **savanski** – kateri? · **azijskih** – katerih? · **večjih** – kakšnih? · **vbočenem** – kakšnem?",
+      "skill": "pr-vrste"
+    },
+    {
+      "id": "c-pr-tvori",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Tvori pridevnike: srednji vek, nova doba, Murska Sobota, modre oči, dobra volja.",
+      "solution": "**srednjeveški**, **novodoben** (novodobni), **murskosoboški**, **modrook**, **dobrovoljen**.",
+      "skill": "pr-tvorjenje"
+    },
+    {
+      "id": "c-pr-jedi",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Dopolni z vrstnimi pridevniki iz krajev: v Kobaridu ___ štruklje, na Bledu ___ rezine, v Idriji ___ žlikrofe, v Prekmurju ___ gibanico.",
+      "solution": "**kobariške** štruklje, **blejske** rezine, **idrijske** žlikrofe, **prekmursko** gibanico – vse z malo začetnico.",
+      "skill": "pr-tvorjenje"
+    },
+    {
+      "id": "c-pr-popravi4",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Popravi napake: a) Učiteljica nam je prebrala Nikotov spis. b) Za domače branje moramo prebrati delo Slovenskega avtorja. c) Med novo letnimi počitnicami bomo šli smučat.",
+      "solution": "a) **Nikov** spis · b) **slovenskega** avtorja · c) **novoletnimi** počitnicami.",
+      "skill": "pr-tvorjenje"
+    },
+    {
+      "id": "c-pr-dm",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Sestavi dve povedi: eno z NAŠEMU TRENERJU in eno z NAŠEM TRENERJU. Pri vsaki napiši sklon.",
+      "solution": "Na primer: Darilo smo dali **našemu trenerju** (dajalnik, komu?). Veliko smo govorili o **našem trenerju** (mestnik, o kom?).",
+      "skill": "pr-sklanjanje"
+    },
+    {
+      "id": "c-pr-cela",
+      "level": 3,
+      "kind": "text",
+      "prompt": "Sklanjaj RDEČA ČELADA v dvojini, orodnik (s čim?).",
+      "answer": "z rdečima čeladama",
+      "accept": [
+        "rdečima čeladama",
+        "z rdecima celadama"
+      ],
+      "solution": "z **rdečima čeladama**",
+      "skill": "pr-sklanjanje"
+    },
+    {
+      "id": "c-pr-vzpon",
+      "level": 3,
+      "kind": "text",
+      "prompt": "Sklanjaj STRM VZPON v množini, mestnik (o čem?).",
+      "answer": "o strmih vzponih",
+      "accept": [
+        "strmih vzponih"
+      ],
+      "solution": "o **strmih vzponih**",
+      "skill": "pr-sklanjanje"
+    },
+    {
+      "id": "c-pr-podcrtaj",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "S skiroji se lahko hitro premikamo v mestnem prometu. Sklon besedne zveze MESTNEM PROMETU?",
+      "options": [
+        "dajalnik",
+        "tožilnik",
+        "mestnik",
+        "orodnik"
+      ],
+      "answer": 2,
+      "solution": "V čem? → **mestnik** (pridevnik -em).",
+      "skill": "pr-sklanjanje"
+    },
+    {
+      "id": "c-pr-olimp",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Postavi v primernik ali presežnik: Olimpijske igre spadajo med (pomemben) športne dogodke. Udeležiti se jih smejo le (uspešen) športniki. Na (visok) stopničko stopi tisti, ki je (dober).",
+      "solution": "**najpomembnejše** · **najuspešnejši** · **najvišjo** · **najboljši**.",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "c-pr-maraton",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Maraton na severnem tečaju poteka najvišje na severu. Največji izziv je ekstremen mraz. Izpiši PRIDEVNIK v presežniku in mu pripiši osnovnik in primernik.",
+      "solution": "Presežnik: **največji** · osnovnik: **velik** · primernik: **večji**. Pozor: najvišje je **prislov** (kje?), ne pridevnik.",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "c-pr-hise",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Babica živi v najstarejši hiši v vasi. Oče je kupil eno od drugih starih hiš. Stric živi v starejši hiši, teta v novejšem stanovanju, mama sanja o novi moderni hiši. Uredi od najstarejše: babičina, očetova, mamina, stričeva, tetino.",
+      "solution": "**1 babičina** (najstarejša) · **2 očetova** (stara) · **3 stričeva** (starejša – primernik brez primerjave pomeni manj star kot star) · **4 tetino** (novejše) · **5 mamina** (nova). Preveri z učiteljičinim popravkom v zvezku, str. 41.",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "c-pr-prim",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Postavi v primernik: a) Moja soba je (mrzel) kot sestrina. b) Novembra se nam obetajo (nizek) cene. c) Iščeš ideje za (zdrav) zajtrk?",
+      "solution": "a) **mrzlejša** (bolj mrzla) · b) **nižje** · c) **bolj zdrav** (zdravejši).",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "c-pr-pres",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Postavi v presežnik: December je (živahen) mesec. Mnogi menijo, da je (star) trta na svetu (velik) turistična znamenitost Maribora.",
+      "solution": "**najživahnejši** · **najstarejša** · **največja**.",
+      "skill": "pr-stopnje"
+    },
+    {
+      "id": "c-za-zvezd",
+      "level": 3,
+      "kind": "open",
+      "prompt": "S katerimi zaimki nadomestimo podčrtano? Določi osebo in število. a) Ne vidim ZVEZD. b) Brez tako SKRBNIH UČITELJEV mu ne bi uspelo. c) Pogrešam SVOJO SESTRO.",
+      "solution": "a) **jih** – 3. os., mn. · b) brez **njih** – 3. os., mn. · c) **njo** (jo) – 3. os., ed.",
+      "skill": "za-osebe"
+    },
+    {
+      "id": "c-za-dve-napaki",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Poišči dve napaki: Tine in Jošt, ali se lahko tokrat dobimo pri vama? Včeraj smo se pri Jonu, ampak danes pri njemu ne bo mogoče. Že celo popoldne piše domačo nalogo in pravi, da jo do večera še ne bo končal.",
+      "solution": "1) pri njemu → **pri njem** (mestnik). 2) da jo … ne bo končal → **da je** … ne bo končal (zanikanje → rodilnik). Pri vama je pravilno (o vaju/o vama).",
+      "skill": "za-raba"
+    },
+    {
+      "id": "c-za-sklopi",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Iz katerih besed so sestavljeni zaimki? a) Tu je dobro poskrbljeno zanj. b) Po pouku so ponj prišli starši. c) Zaupaš vanj?",
+      "solution": "a) **za njega** · b) **po njega** · c) **v njega**.",
+      "skill": "za-raba"
+    },
+    {
+      "id": "c-za-sedem",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Se vam kdaj dogaja, da razmišljate o objavi, ki ste jo videli? Vas zanima, koliko všečkov so ji drugi namenili? Izpiši zaimke VAM, JO, VAS, JI in jim določi sklon.",
+      "solution": "vam – **dajalnik** (komu?) · jo – **tožilnik** (koga/kaj ste videli?) · vas – **tožilnik** (koga zanima?) · ji – **dajalnik** (komu so namenili?).",
+      "skill": "za-sklanjanje"
+    },
+    {
+      "id": "c-za-blazno",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Popravi besedilo z osebnimi zaimki: Knjigo je napisala Desa Muck. Knjigo je izdala Mladinska knjiga. V knjigi spoznamo Martina in Zalo. Martina in Zalo obišče Feliks. Feliks Martinu in Zali pokaže, kako se je treba obnašati.",
+      "solution": "Pomanjkljivost je **ponavljanje samostalnikov**. Npr.: Knjigo je napisala Desa Muck, izdala pa **jo** je Mladinska knjiga. V **njej** spoznamo Martina in Zalo. Obišče **ju** Feliks in **jima** pokaže, kako se je treba obnašati.",
+      "skill": "za-nanasanje"
+    },
+    {
+      "id": "c-za-samo",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Postavi v pravo obliko: a) Pogovarjali smo se o (on). b) Zakaj (ona) niste obvestili? c) Ali tudi (vi) mobilni telefon sporoča novice, kot (one) in (jaz)?",
+      "solution": "a) o **njem** · b) **je** niste obvestili (zanikanje → R) · c) **vam** … kot **njim** in **meni** (dajalnik).",
+      "skill": "za-raba"
+    }
+  ],
+  "parent": {
+    "school_method": "Slovenščina 6, delovni zvezek (iRokus), str. 32–49: pridevnik (lastnostni/vrstni/svojilni, vprašalnice, tvorjenje iz imen in krajev z malo začetnico, sklanjanje in ujemanje, dajalnik -emu proti mestniku -em, stopnjevanje) in osebni zaimek (oseba, število, sklanjanje, dolga/kratka oblika, zanj/ponj/vanj). Na testu: podčrtaj in določi vrsto, tvori pridevnik, postavi v pravo obliko, stopnjuj, nadomesti z zaimkom, popravi napako.",
+    "typical_mistakes": [
+      "bolj hitrejši → hitrejši (dvojno stopnjevanje).",
+      "v velikemu mestu → v velikem mestu (mestnik -em, dajalnik -emu).",
+      "Tržaški, Slovenski z veliko → tržaški, slovenski (pridevnik iz kraja z malo).",
+      "Ne bom jo poslušal → je (zanikanje = rodilnik).",
+      "o njih (za dva) → o njiju; pri njemu → pri njem.",
+      "Najvišje (prislov) zamenja s pridevnikom; največji izhaja iz velik."
+    ],
+    "car_questions": [
+      {
+        "q": "Tri vrste pridevnikov in vprašalnice?",
+        "a": "Lastnostni kakšen, vrstni kateri, svojilni čigav."
+      },
+      {
+        "q": "Je moj svojilni pridevnik?",
+        "a": "Ne, svojilni zaimek."
+      },
+      {
+        "q": "Stopnjuj dober, velik, zdrav.",
+        "a": "boljši, najboljši · večji, največji · bolj zdrav, najbolj zdrav."
+      },
+      {
+        "q": "Trst, Koper, Kras: pridevnik?",
+        "a": "tržaški, koprski, kraški (mala začetnica)."
+      },
+      {
+        "q": "Pisec, učiteljica: čigavo vabilo?",
+        "a": "piščevo, učiteljičino."
+      },
+      {
+        "q": "Dajalnik ali mestnik: o našem/našemu trenerju?",
+        "a": "o našem (mestnik), našemu (dajalnik, komu)."
+      },
+      {
+        "q": "Ne bom ___ poslušal (ona)?",
+        "a": "je – pri zanikanju rodilnik."
+      },
+      {
+        "q": "Za njega, po njega, v njega?",
+        "a": "zanj, ponj, vanj."
+      }
+    ],
+    "tips": [
+      "Naj na pamet napiše tabelo osebnih zaimkov (ednina) in jo primerja s str. 47.",
+      "Rezultat Vaje in Lige prvakov si poglejte v aplikaciji; odprte naloge naj vam prebere in primerjajte z rešitvijo.",
+      "Med vožnjo: povejte pridevnik (hiter, star, dober) in naj ga takoj stopnjuje."
+    ]
+  },
+  "oral": [
+    {
+      "id": "o-pr-vrste",
+      "skill": "pr-vrste",
+      "question": "Kaj je pridevnik in katere vrste poznaš? Za vsako povej vprašalnico in primer.",
+      "key_points": [
+        "poimenuje lastnost, vrsto ali svojino samostalnika",
+        "lastnostni – kakšen? (udoben)",
+        "vrstni – kateri? (mestni)",
+        "svojilni – čigav? (Janov)"
+      ],
+      "model_answer": "Pridevnik je besedna vrsta, ki poimenuje lastnost, vrsto ali svojino samostalnika, ob katerem stoji. Lastnostni se vpraša kakšen, na primer udobno kolo. Vrstni se vpraša kateri, na primer mestno kolo. Svojilni se vpraša čigav, na primer Janovo kolo. Moj, tvoj in naš niso svojilni pridevniki, ampak svojilni zaimki."
+    },
+    {
+      "id": "o-pr-tvorjenje",
+      "skill": "pr-tvorjenje",
+      "question": "Kako tvorimo svojilne pridevnike iz imen in vrstne iz krajev? Kakšno začetnico pišemo?",
+      "key_points": [
+        "moški -ov/-ev: Nikov, sošolčev",
+        "ženski -in: mamin, učiteljičin",
+        "kraji: tržaški, koprski, kranjski",
+        "vedno mala začetnica"
+      ],
+      "model_answer": "Svojilne pridevnike tvorimo iz moških imen z -ov ali -ev, na primer Nikov in sošolčev, iz ženskih pa z -in, na primer mamin in učiteljičin. Iz krajev tvorimo vrstne pridevnike, na primer Trst – tržaški, Koper – koprski, Kranj – kranjski. Vse pišemo z malo začetnico."
+    },
+    {
+      "id": "o-pr-ujemanje",
+      "skill": "pr-sklanjanje",
+      "question": "S čim se pridevnik ujema? Kakšna je razlika med našemu trenerju in našem trenerju?",
+      "key_points": [
+        "ujema se v spolu, številu in sklonu",
+        "našemu = dajalnik (komu?), -emu",
+        "našem = mestnik (o kom?), -em"
+      ],
+      "model_answer": "Pridevnik se s samostalnikom ujema v spolu, številu in sklonu. Našemu trenerju je dajalnik, vprašamo se komu, in ima končnico -emu: Darilo smo dali našemu trenerju. Našem trenerju je mestnik, vprašamo se o kom: Govorili smo o našem trenerju."
+    },
+    {
+      "id": "o-pr-stopnje",
+      "skill": "pr-stopnje",
+      "question": "Kaj je stopnjevanje? Naštej stopnje in oba vzorca. Kateri pridevniki se ne stopnjujejo?",
+      "key_points": [
+        "osnovnik, primernik, presežnik",
+        "lep – lepši – najlepši; bolj/najbolj, manj/najmanj",
+        "nepravilni: dober, velik, majhen",
+        "stopnjujemo samo lastnostne"
+      ],
+      "model_answer": "S stopnjevanjem izražamo večanje ali manjšanje lastnosti. Stopnje so osnovnik, primernik in presežnik. Stopnjujemo z obrazili, na primer lep, lepši, najlepši, ali z bolj in najbolj, na primer zdrav, bolj zdrav, najbolj zdrav. Nepravilni so dober, boljši, najboljši in velik, večji, največji. Stopnjujemo samo lastnostne pridevnike, nikoli ne rečemo bolj hitrejši."
+    },
+    {
+      "id": "o-pr-past",
+      "skill": "pr-stopnje",
+      "question": "Zakaj je starejši gospod mlajši od starega gospoda?",
+      "key_points": [
+        "primernik brez primerjave (brez kot)",
+        "pomeni manjšo stopnjo kot osnovnik",
+        "novejše stanovanje ni čisto novo"
+      ],
+      "model_answer": "Kadar primernika ne uporabimo za primerjavo, torej brez kot, pomeni manjšo stopnjo lastnosti kot osnovnik. Starejši gospod je še kar star, a ne tako kot star gospod. Enako novejše stanovanje ni čisto novo. Zato je stričeva starejša hiša mlajša od očetove stare hiše."
+    },
+    {
+      "id": "o-za-def",
+      "skill": "za-osebe",
+      "question": "Kaj je osebni zaimek? Naštej zaimke za vse tri osebe v vseh treh številih.",
+      "key_points": [
+        "nadomesti samostalnik",
+        "jaz, midva/medve, mi/me",
+        "ti, vidva/vedve, vi/ve",
+        "on, ona, ono, onadva/onidve, oni/one/ona"
+      ],
+      "model_answer": "Osebni zaimek je besedna vrsta, s katero nadomestimo samostalnik, da se ne ponavljamo. Prva oseba je jaz, midva ali medve, mi ali me. Druga oseba je ti, vidva ali vedve, vi ali ve. Tretja oseba je on, ona, ono, onadva ali onidve, oni, one, ona."
+    },
+    {
+      "id": "o-za-dolga",
+      "skill": "za-sklanjanje",
+      "question": "Kdaj uporabimo dolgo in kdaj kratko obliko zaimka? Sklanjaj zaimek ona.",
+      "key_points": [
+        "dolga = poudarek: To mene ne zanima",
+        "kratka = brez poudarka: To me ne zanima",
+        "ona: nje/je, njej/ji, njo/jo, o njej, z njo"
+      ],
+      "model_answer": "Dolgo obliko uporabimo, kadar osebo poudarimo, na primer To mene ne zanima. Kratko obliko, kadar je ne poudarjamo: To me ne zanima. Za predlogom je dolga oblika. Ona: ona, nje ali je, njej ali ji, njo ali jo, o njej, z njo."
+    },
+    {
+      "id": "o-za-raba",
+      "skill": "za-raba",
+      "question": "Naštej štiri pasti pri rabi osebnih zaimkov.",
+      "key_points": [
+        "zanikanje → rodilnik: ne poslušam je",
+        "za dva: o njiju",
+        "mestnik: pri njem (ne njemu)",
+        "zanj, ponj, vanj"
+      ],
+      "model_answer": "Prva past je zanikanje: predmet je v rodilniku, zato rečemo ne bom je poslušal in ne jo. Druga je dvojina: o dveh fantih rečemo o njiju. Tretja je mestnik: pri njem in o njem, ne pri njemu. Četrta so zloženke: za njega je zanj, po njega ponj in v njega vanj."
+    },
+    {
+      "id": "o-za-nanasanje",
+      "skill": "za-nanasanje",
+      "question": "Zakaj uporabljamo zaimke v besedilu? Pokaži na primeru.",
+      "key_points": [
+        "da se samostalniki ne ponavljajo",
+        "zaimek se nanaša na prej omenjeni samostalnik",
+        "primer: Knjigo je napisala Desa Muck … izdala jo je …"
+      ],
+      "model_answer": "Zaimke uporabljamo, da se samostalniki v besedilu ne ponavljajo. Zaimek se vedno nanaša na nekaj, kar smo že omenili. Namesto Knjigo je napisala Desa Muck, knjigo je izdala Mladinska knjiga, rečemo: Knjigo je napisala Desa Muck, izdala pa jo je Mladinska knjiga."
+    }
+  ]
+}

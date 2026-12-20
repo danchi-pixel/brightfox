@@ -1,0 +1,699 @@
+{
+  "id": "2026-12-20-erik-slo-mock-2",
+  "version": 1,
+  "subject": "slovene",
+  "grade": 6,
+  "title": "Poskusni test 2: slovenščina (jezik in književnost)",
+  "intro": "Drugi poskusni test z novimi nalogami, 45 minut, brez zvezka in brez namigov. Odprte naloge napiši na papir in jih s staršem točkuj po rešitvi. Na koncu aplikacija pokaže točke in oceno.",
+  "source": "Izvirni poskusni test po Erikovem delovnem zvezku (str. 7–49) in berilu (str. 144–161), 20. 12. 2026. Druge naloge kot v poskusnem testu 1. Ocena je samo za domačo vajo.",
+  "for": [
+    "Erik"
+  ],
+  "minutes": 45,
+  "topics": [
+    "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+    "2026-12-20-erik-slo-pridevnik-zaimek",
+    "2026-12-20-erik-slo-realisticna-pripoved"
+  ],
+  "scale": {
+    "2": 50,
+    "3": 63,
+    "4": 76,
+    "5": 90
+  },
+  "sections": [
+    {
+      "title": "A. Glasovi in pravopis",
+      "tasks": [
+        {
+          "id": "a1",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "glasovi",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Katera trditev je PRAVILNA?",
+          "options": [
+            "Glasov je manj kot črk.",
+            "Črka e zapiše en glas.",
+            "Abeceda ima 29 črk.",
+            "Črka o zapiše dva glasova."
+          ],
+          "answer": 3,
+          "solution": "**Črka o zapiše dva glasova** (ozki in široki o). Črk je 25, glasov 29; e ima tri glasove."
+        },
+        {
+          "id": "a2",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "glasovi",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Ta kos kruha je moj. / Na veji poje kos. Kaj velja za besedo KOS?",
+          "options": [
+            "Vedno pomeni isto.",
+            "Zapis je enak, pomen in izgovor ne.",
+            "Sta besedi iste družine.",
+            "To sta sopomenki."
+          ],
+          "answer": 1,
+          "solution": "Zapis enak, **pomen in izgovor različna** (homograf)."
+        },
+        {
+          "id": "a3",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "sz-kh",
+          "points": 2,
+          "kind": "open",
+          "prompt": "Dopolni s s/z ali k/h: ___ psom, ___ očetom, ___ šolo (s/z) ter ___ gori, ___ mami (k/h).",
+          "solution": "**s** psom, **z** očetom, **s** šolo, **h** gori, **k** mami. (2 t. vse prav, 1 t. ena napaka)"
+        },
+        {
+          "id": "a4",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "uv-lj",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "V kateri povedi NI napake?",
+          "options": [
+            "Učitelj je povdaril.",
+            "Usak otrok to ve.",
+            "Vsi so bili vzgojeni.",
+            "Pes ni vbogal."
+          ],
+          "answer": 2,
+          "solution": "**Vsi so bili vzgojeni.** Drugje: povdaril → poudaril, usak → vsak, vbogal → ubogal."
+        },
+        {
+          "id": "a5",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "uv-lj",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kje končni l izgovorimo kot l?",
+          "options": [
+            "angel",
+            "mrzel",
+            "osel",
+            "dobrodošel"
+          ],
+          "answer": 0,
+          "solution": "**angel**. V mrzel, osel, dobrodošel ga izgovorimo kot u."
+        },
+        {
+          "id": "a6",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "beseda",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Anagram: premešaj črke VOZNIK, da dobiš del cerkve.",
+          "answer": "zvonik",
+          "solution": "**zvonik**"
+        }
+      ]
+    },
+    {
+      "title": "B. Besede in razmerja",
+      "tasks": [
+        {
+          "id": "b1",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "pomen",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Napiši sopomenko besede MORDA.",
+          "answer": "mogoče",
+          "accept": [
+            "mogoce",
+            "morebiti",
+            "menda"
+          ],
+          "solution": "**mogoče** (tudi menda, morebiti)."
+        },
+        {
+          "id": "b2",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "pomen",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Napiši protipomenko besede MLADENIČ.",
+          "answer": "starec",
+          "solution": "**starec**"
+        },
+        {
+          "id": "b3",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "pomen",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kateri par sta NADPOMENKA – PODPOMENKA?",
+          "options": [
+            "voda – ogenj",
+            "pijača – jabolčnik",
+            "stavba – zgradba",
+            "blizu – daleč"
+          ],
+          "answer": 1,
+          "solution": "**pijača – jabolčnik**: jabolčnik je vrsta pijače."
+        },
+        {
+          "id": "b4",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "pomen",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Dopolni lestev: rastlina → drevo → ___ → smreka",
+          "answer": "iglavec",
+          "solution": "**iglavec**"
+        },
+        {
+          "id": "b5",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "razmerja",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Zjutraj sem zamudil avtobus, zato sem prišel v šolo peš. Kaj izraža drugi del?",
+          "options": [
+            "vzrok",
+            "posledico",
+            "namen",
+            "čas"
+          ],
+          "answer": 1,
+          "solution": "**posledico** (zato)."
+        },
+        {
+          "id": "b6",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "razmerja",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kateri veznik izraža ČAS?",
+          "options": [
+            "ker",
+            "zato",
+            "kadar",
+            "da bi"
+          ],
+          "answer": 2,
+          "solution": "**kadar** (ko)."
+        },
+        {
+          "id": "b7",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "druzina",
+          "points": 2,
+          "kind": "open",
+          "prompt": "Napiši pet besed iz besedne družine ZDRAV in podčrtaj koren.",
+          "solution": "Npr.: **zdrav**je, **zdrav**nik, **zdrav**ilo, **zdrav**iti, **zdrav**ilstvo, o**zdrav**eti. (2 t. pet pravilnih, 1 t. tri)"
+        }
+      ]
+    },
+    {
+      "title": "C. Samostalnik",
+      "tasks": [
+        {
+          "id": "c1",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "stevilo",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kateri samostalnik je EDNINSKI (nima množine)?",
+          "options": [
+            "mleko",
+            "hlače",
+            "vrata",
+            "škarje"
+          ],
+          "answer": 0,
+          "solution": "**mleko**."
+        },
+        {
+          "id": "c2",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "stevilo",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kje je dvojina pravilna?",
+          "options": [
+            "Zadel je z dvemi žogi.",
+            "Imam dve nove majice.",
+            "Vidim dva psi.",
+            "Imam dva nova čevlja."
+          ],
+          "answer": 3,
+          "solution": "**Imam dva nova čevlja.**"
+        },
+        {
+          "id": "c3",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "spol",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kakšnega spola so ŠKARJE?",
+          "options": [
+            "moškega",
+            "ženskega",
+            "srednjega"
+          ],
+          "answer": 1,
+          "solution": "**ženskega** (tiste škarje)."
+        },
+        {
+          "id": "c4",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "spol",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Napiši ženski par živali: LEV – ___",
+          "answer": "levinja",
+          "solution": "**levinja**"
+        },
+        {
+          "id": "c5",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "sklanjanje",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Sklanjaj RIBA: množina, orodnik (s čim?). Napiši s predlogom.",
+          "answer": "z ribami",
+          "accept": [
+            "ribami"
+          ],
+          "solution": "**z ribami**"
+        },
+        {
+          "id": "c6",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "sklanjanje",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Sklanjaj VLAK: množina, tožilnik (vidim koga? kaj?).",
+          "answer": "vlake",
+          "solution": "Vidim **vlake**."
+        },
+        {
+          "id": "c7",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "sklanjanje",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Z dvema (gol) ___ so zmagali.",
+          "answer": "goloma",
+          "solution": "Z dvema **goloma**."
+        },
+        {
+          "id": "c8",
+          "topic": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+          "skill": "sklon",
+          "points": 3,
+          "kind": "open",
+          "prompt": "Določi sklon podčrtanim: Na GRADOVIH so gojili ČEBELE. GOSTOM so ponudili jedi. Pri JEDI so se držali bontona.",
+          "solution": "gradovih – **mestnik** (1 t.) · čebele – **tožilnik**, gostom – **dajalnik** (1 t.) · jedi – **mestnik** (1 t.)."
+        }
+      ]
+    },
+    {
+      "title": "Č. Pridevnik",
+      "tasks": [
+        {
+          "id": "d1",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-vrste",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Tatjanin pes je zelo prijazen. Vrsta pridevnika PRIJAZEN?",
+          "options": [
+            "lastnostni",
+            "vrstni",
+            "svojilni"
+          ],
+          "answer": 0,
+          "solution": "Kakšen? → **lastnostni**."
+        },
+        {
+          "id": "d2",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-vrste",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "S katero vprašalnico se vprašamo po vrstnem pridevniku?",
+          "options": [
+            "kakšen?",
+            "kateri?",
+            "čigav?",
+            "kdo?"
+          ],
+          "answer": 1,
+          "solution": "**kateri?**"
+        },
+        {
+          "id": "d3",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-tvorjenje",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Čigav je zvezek? Nik → ___ zvezek",
+          "answer": "Nikov",
+          "accept": [
+            "nikov"
+          ],
+          "solution": "**Nikov** zvezek."
+        },
+        {
+          "id": "d4",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-tvorjenje",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Gorenjska → ___ (vrstni pridevnik) narodna noša",
+          "answer": "gorenjska",
+          "solution": "**gorenjska** narodna noša (mala začetnica)."
+        },
+        {
+          "id": "d5",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-tvorjenje",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kje je pravilno?",
+          "options": [
+            "Idrijski žlikrofi",
+            "idrijsci žlikrofi",
+            "idrijski žlikrofi",
+            "Idrijsk žlikrofi"
+          ],
+          "answer": 2,
+          "solution": "**idrijski žlikrofi** – mala začetnica, ker je pridevnik."
+        },
+        {
+          "id": "d6",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-sklanjanje",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Postavi v pravo obliko: Pri tem je treba poskrbeti za (dobra vidnost) ___ .",
+          "answer": "dobro vidnost",
+          "solution": "za **dobro vidnost** (tožilnik)."
+        },
+        {
+          "id": "d7",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-sklanjanje",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Katera oblika je v MESTNIKU?",
+          "options": [
+            "odličnemu vratarju",
+            "prijaznemu sprejemu",
+            "novemu pravilu",
+            "v prvem poskusu"
+          ],
+          "answer": 3,
+          "solution": "**v prvem poskusu**. Ostale so v dajalniku (-emu)."
+        },
+        {
+          "id": "d8",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-stopnje",
+          "points": 2,
+          "kind": "open",
+          "prompt": "Stopnjuj: glasen, skromen, ustrežljiv, zaspan.",
+          "solution": "glasen – **glasnejši – najglasnejši** · skromen – **skromnejši – najskromnejši** · ustrežljiv – **ustrežljivejši – najustrežljivejši** · zaspan – **bolj zaspan – najbolj zaspan**. (2 t. vse prav, 1 t. ena napaka)"
+        },
+        {
+          "id": "d9",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-stopnje",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Moja babica je starejša gospa. Kaj pomeni STAREJŠA?",
+          "options": [
+            "starejša od vseh",
+            "že kar stara, a ne zelo stara",
+            "mlajša od mene",
+            "najstarejša v vasi"
+          ],
+          "answer": 1,
+          "solution": "Primernik **brez primerjave** pomeni »že kar stara«, a ne tako kot stara."
+        },
+        {
+          "id": "d10",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "pr-stopnje",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Popravi: To je bila bolj hitrejša pot. (napiši samo popravljen pridevnik)",
+          "answer": "hitrejša",
+          "accept": [
+            "hitrejsa"
+          ],
+          "solution": "**hitrejša**"
+        }
+      ]
+    },
+    {
+      "title": "D. Osebni zaimek",
+      "tasks": [
+        {
+          "id": "e1",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "za-osebe",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Nadomesti z zaimkom: MOJE SESTRE so odšle v kino.",
+          "answer": "one",
+          "solution": "**One** so odšle v kino."
+        },
+        {
+          "id": "e2",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "za-sklanjanje",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "To ___ ne zanima. (jaz, nepoudarjeno)",
+          "options": [
+            "me",
+            "mene",
+            "meni",
+            "mi"
+          ],
+          "answer": 0,
+          "solution": "Kratka (nepoudarjena) oblika: **me**."
+        },
+        {
+          "id": "e3",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "za-raba",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Popravi: Ko je prišel Tim, sem šel k njemu in pri njemu ostal do večera.",
+          "options": [
+            "k njem",
+            "pri njemi",
+            "pri njem",
+            "ni napake"
+          ],
+          "answer": 2,
+          "solution": "**pri njem** (mestnik); k njemu je pravilno (dajalnik)."
+        },
+        {
+          "id": "e4",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "za-raba",
+          "points": 1,
+          "kind": "text",
+          "prompt": "Sestavljeno: v njega = ___",
+          "answer": "vanj",
+          "solution": "**vanj**"
+        },
+        {
+          "id": "e5",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "za-nanasanje",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Bolj ko razumemo digitalno zasvojenost, bolje se zaščitimo pred njo. Na kaj se nanaša NJO?",
+          "options": [
+            "na nas",
+            "na zasvojenost",
+            "na zaščito",
+            "na telefon"
+          ],
+          "answer": 1,
+          "solution": "Na **zasvojenost**."
+        },
+        {
+          "id": "e6",
+          "topic": "2026-12-20-erik-slo-pridevnik-zaimek",
+          "skill": "za-sklanjanje",
+          "points": 2,
+          "kind": "open",
+          "prompt": "Postavi zaimke v pravo obliko: a) Pogovarjali smo se o (ona). b) Z (onadva) smo odkrili podobnosti. c) Ali tudi (vi) telefon sporoča novice?",
+          "solution": "a) o **njej** · b) z **njima** · c) **vam**. (2 t. vse, 1 t. dve pravilni)"
+        }
+      ]
+    },
+    {
+      "title": "E. Književnost",
+      "tasks": [
+        {
+          "id": "f1",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "realisticna",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kateri avtor in delo NISTA realistična pripoved iz berila?",
+          "options": [
+            "Desa Muck – Blazno resno o šoli",
+            "Bogomir Magajna – Ananas",
+            "R. J. Palacio – Čudo",
+            "Fran Levstik – Martin Krpan"
+          ],
+          "answer": 3,
+          "solution": "**Fran Levstik – Martin Krpan** ni med obravnavanimi realističnimi pripovedmi."
+        },
+        {
+          "id": "f2",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "muck",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Zakaj je Manca jezna na Nežo?",
+          "options": [
+            "Ker jo je Žane zamenjal z Nežo.",
+            "Ker ji je Neža vzela pico.",
+            "Ker je Neža dobila boljšo oceno.",
+            "Ker jo je Neža zatožila."
+          ],
+          "answer": 0,
+          "solution": "Ker jo je **Žane zamenjal z Nežo**."
+        },
+        {
+          "id": "f3",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "muck",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kateri dogodek je zadnji v odlomku Kako postaneš samotni otok?",
+          "options": [
+            "Kiler naloži referat.",
+            "Dekleta se zberejo v avli.",
+            "Neža ostane sama.",
+            "Daša se izgovori."
+          ],
+          "answer": 2,
+          "solution": "**Neža ostane sama.**"
+        },
+        {
+          "id": "f4",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "magajna",
+          "points": 1,
+          "kind": "text",
+          "prompt": "V katerem mestu se dogaja zgodba Ananas?",
+          "answer": "Trst",
+          "accept": [
+            "v Trstu",
+            "trst"
+          ],
+          "solution": "V **Trstu**."
+        },
+        {
+          "id": "f5",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "magajna",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Katera napaka je bila usodna za fante?",
+          "options": [
+            "Kradli so ponoči.",
+            "Začeli so bežati.",
+            "Ananas so pojedli takoj.",
+            "Povedali so branjevki."
+          ],
+          "answer": 1,
+          "solution": "**Začeli so bežati** in zato jih je opazila straža."
+        },
+        {
+          "id": "f6",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "palacio",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kaj pomeni septembrska maksima g. Browna?",
+          "options": [
+            "Vedno imej prav.",
+            "Bodi najboljši v razredu.",
+            "Uči se angleščino vsak dan.",
+            "Ko izbiraš med pravilnim in prijaznim, izberi prijazno."
+          ],
+          "answer": 3,
+          "solution": "Ko moraš izbirati med pravilnim in prijaznim, **izberi prijazno**."
+        },
+        {
+          "id": "f7",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "cudo-odlomki",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Zakaj August začne ignorirati Jacka?",
+          "options": [
+            "Ker je slišal, kaj Jack govori o njem.",
+            "Ker ga je Jack udaril.",
+            "Ker se je preselil.",
+            "Ker mu Jack ni posodil šilčka."
+          ],
+          "answer": 0,
+          "solution": "Ker je na noč čarovnic **slišal, kaj Jack v resnici govori o njem**."
+        },
+        {
+          "id": "f8",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "cudo-odlomki",
+          "points": 1,
+          "kind": "choice",
+          "prompt": "Kaj Jack ugotovi na koncu odlomka Bivša prijatelja?",
+          "options": [
+            "Da ima rad samo Juliana.",
+            "Da je August kriv za vse in ga ne mara.",
+            "Da se je pravzaprav rad družil z Augustom.",
+            "Da bo zamenjal šolo."
+          ],
+          "answer": 2,
+          "solution": "Da se je **pravzaprav rad družil z Augustom** in da klapa popularnih ni zabavna."
+        }
+      ]
+    },
+    {
+      "title": "F. Utemelji in napiši",
+      "tasks": [
+        {
+          "id": "g1",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "muck-odnos",
+          "points": 3,
+          "kind": "open",
+          "prompt": "S tremi podatki iz besedila utemelji, da je učiteljica Sliva prijazna.",
+          "solution": "1 t. za vsak podatek: **molči, ko Kiler pripoveduje** · **spominja se svojih listkov iz šole** · **meni, da Kiler ni ravnal prav** (tudi: razmišlja, kako pomagati učencem / predlaga dopisovanje med odmori)."
+        },
+        {
+          "id": "g2",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "prijateljstvo",
+          "points": 2,
+          "kind": "open",
+          "prompt": "Utemelji z dvema podatkoma, da je Peter Lovrin junak.",
+          "solution": "1 t. za vsak podatek: **prevzame krivdo namesto Marija** · **ve, da Marija doma tepejo** · **pretepejo ga, a ne izda** · **tiho odide, se ne pritožuje**."
+        },
+        {
+          "id": "g3",
+          "topic": "2026-12-20-erik-slo-realisticna-pripoved",
+          "skill": "utemelji",
+          "points": 4,
+          "kind": "open",
+          "prompt": "V 4–6 povedih napiši, kdo je Manca, zakaj se njeno vedenje do Neže spremeni, kako se to kaže in ali je v družbi priljubljena.",
+          "solution": "**kdo** (Žanetova bivša, sošolka) 1 t. · **zakaj** (Žane jo zamenja z Nežo, ljubosumje) 1 t. · **kako** (grozilni listek, ne povabi je na pico) 1 t. · **priljubljena da, dekleta ji sledijo + jezik brez napak** 1 t."
+        }
+      ]
+    }
+  ]
+}

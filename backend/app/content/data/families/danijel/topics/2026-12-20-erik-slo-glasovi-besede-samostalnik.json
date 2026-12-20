@@ -1,0 +1,1836 @@
+{
+  "id": "2026-12-20-erik-slo-glasovi-besede-samostalnik",
+  "version": 1,
+  "format": 2,
+  "subject": "slovene",
+  "grade": 6,
+  "title": "Slovenščina 1: glasovi, besede, samostalnik 🔤",
+  "intro": "Prvi del za test iz slovenščine 22. 12.: glasovi in pravopis, besede in pomenska razmerja, vzrok in posledica, besedna družina in samostalnik s skloni. Najprej Uči se in kartice, potem Vaja in Liga prvakov.",
+  "source": "Erikov delovni zvezek Slovenščina 6 (iRokus), str. 7–31, 31 fotografij v mapi Slovenscina December 20 (20. 12. 2026). Neizpolnjene strani (Življenje na gradu, str. 21–22) so izpuščene.",
+  "for": [
+    "Erik"
+  ],
+  "skills": [
+    {
+      "id": "glasovi",
+      "title": "Glasovi in črke, polglasnik, naglas"
+    },
+    {
+      "id": "sz-kh",
+      "title": "Predloga s/z in k/h"
+    },
+    {
+      "id": "uv-lj",
+      "title": "U ali v, končni l in j"
+    },
+    {
+      "id": "beseda",
+      "title": "Beseda, zlog, anagram"
+    },
+    {
+      "id": "pomen",
+      "title": "Sopomenke, protipomenke, nad- in podpomenke"
+    },
+    {
+      "id": "razmerja",
+      "title": "Vzrok, posledica, namen, pogoj, čas"
+    },
+    {
+      "id": "druzina",
+      "title": "Besedna družina in koren"
+    },
+    {
+      "id": "stevilo",
+      "title": "Samostalnik: število, edninski in množinski"
+    },
+    {
+      "id": "spol",
+      "title": "Samostalnik: spol"
+    },
+    {
+      "id": "sklanjanje",
+      "title": "Sklanjanje samostalnika (6 sklonov)"
+    },
+    {
+      "id": "sklon",
+      "title": "Določanje sklona v povedi"
+    }
+  ],
+  "learn": [
+    {
+      "title": "Kaj bo na testu",
+      "text": "Test iz slovenščine zajema jezik iz delovnega zvezka (str. 7–49) in književnost iz berila (str. 144–161). Ta tema je PRVI del jezika: glasovi in črke, pravopis (s/z, k/h, u/v, končni l in j), besede in pomenska razmerja, vzrok in posledica, besedna družina ter samostalnik (število, spol, skloni). Pridevnik in osebni zaimek sta v drugi temi, književnost v tretji.",
+      "example": "Tri teme: 1) glasovi, besede, samostalnik · 2) pridevnik, osebni zaimek · 3) realistična pripoved"
+    },
+    {
+      "title": "Pravopis v enem stavku",
+      "text": "Pred c, č, f, h, k, p, s, š, t pišemo S, sicer Z (TA SUHI ŠKAFEC PUŠČA). Pred k in g pišemo H, sicer K. Predloge s, z, k, h in v izgovarjamo skupaj z naslednjo besedo, pišemo pa ločeno.",
+      "example": "s torto, z jabolčno pito · h gostom, h krompirju, k natakarju"
+    },
+    {
+      "title": "Pomenska razmerja v enem stavku",
+      "text": "Sopomenke imajo enak ali skoraj enak pomen (pes – kuža), protipomenke nasprotnega (velik – majhen). Nadpomenka ima širši pomen (sadje), podpomenka ožjega (jabolko). Enopomenka ima en pomen, večpomenka več (prst, zvezda).",
+      "example": "mesec → april (nadpomenka → podpomenka)"
+    },
+    {
+      "title": "Samostalnik v enem stavku",
+      "text": "Samostalnik poimenuje osebe, živali, rastline, predmete in pojme. Ima spol (moški, ženski, srednji), število (ednina, dvojina, množina) in sklon. Sklanjamo ga v 6 sklonih: imenovalnik, rodilnik, dajalnik, tožilnik, mestnik, orodnik.",
+      "example": "Mesto (s, ed, I) · o mestih (s, mn ali dv, M)"
+    },
+    {
+      "title": "Skloni na pamet",
+      "text": "1. imenovalnik – kdo? kaj? (je tu) · 2. rodilnik – koga? česa? (ni) · 3. dajalnik – komu? čemu? (dam) · 4. tožilnik – koga? kaj? (vidim) · 5. mestnik – o kom? o čem? (govorim) · 6. orodnik – s kom? s čim? (grem). Mestnik in orodnik VEDNO s predlogom.",
+      "example": "Ni ribe (R) · dam ribi (D) · vidim ribo (T) · o ribi (M) · z ribo (O)"
+    },
+    {
+      "title": "Kako do petice",
+      "text": "Vsak dan: 📖 Uči se (2–3 razdelki) → kartice → ✏️ Vaja → 🏆 Liga prvakov. Za 5 ni dovolj, da nalogo »nekako« rešiš: znati moraš povedati PRAVILO in ga uporabiti v novi povedi. Najpogostejše napake iz zvezka: dvojina in množina pri sklanjanju, sklon v povedi in rodilnik pri zanikanju.",
+      "example": "»Z dvema odgovoroma« (orodnik dvojine), ne »z dvemi odgovori«."
+    }
+  ],
+  "study": {
+    "goals": [
+      {
+        "id": "g-glasovi",
+        "skill": "glasovi",
+        "text": "Ločim črke in glasove, prepoznam polglasnik in vem, da naglas spremeni pomen."
+      },
+      {
+        "id": "g-pravopis",
+        "skill": "sz-kh",
+        "text": "Pravilno napišem s/z, k/h, u/v, končni l in j ter pravilo povem."
+      },
+      {
+        "id": "g-pomen",
+        "skill": "pomen",
+        "text": "Najdem sopomenko, protipomenko, nadpomenko in podpomenko ter razložim večpomenko."
+      },
+      {
+        "id": "g-razmerja",
+        "skill": "razmerja",
+        "text": "Dve povedi povežem v vzrok, posledico, namen, pogoj ali čas s pravim veznikom."
+      },
+      {
+        "id": "g-druzina",
+        "skill": "druzina",
+        "text": "Določim koren, sestavim besedno družino in izločim vsiljivko."
+      },
+      {
+        "id": "g-stevilo-spol",
+        "skill": "stevilo",
+        "text": "Določim število in spol samostalnika, tudi pri množinskih in edninskih."
+      },
+      {
+        "id": "g-sklanjanje",
+        "skill": "sklanjanje",
+        "text": "Sklanjam samostalnik v ednini, dvojini in množini brez napake."
+      },
+      {
+        "id": "g-sklon",
+        "skill": "sklon",
+        "text": "V povedi z vprašalnico določim sklon samostalnika."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Glasovi in črke",
+        "skill": "glasovi",
+        "text": "Besede zapisujemo s črkami, izgovarjamo z glasovi. Slovenska abeceda ima 25 črk, knjižni jezik pa 29 glasov (8 samoglasnikov in 21 soglasnikov). Samoglasniške črke so a, e, i, o, u. Črka e ima tri glasove: ozki e (češnja), široki e (česen) in polglasnik (dež, pes). Črka o ima dva: ozki o in široki o (gora). Polglasnik je kratek, nejasen glas, ki ga zapišemo s črko e: bolezen, pesem, kazen, hiter, mojster, minister.",
+        "examples": [
+          "polglasnik: pes, dež, pesem, bolezen, kazen, hiter, mojster",
+          "zadovoljstvo: samoglasniki a in o (dva različna)"
+        ],
+        "watch_out": [
+          {
+            "wrong": "Črk in glasov je enako.",
+            "right": "25 črk, 29 glasov.",
+            "why": "Ena črka (e, o) lahko zapiše več glasov."
+          }
+        ]
+      },
+      {
+        "title": "Naglas in homografi",
+        "skill": "glasovi",
+        "text": "Naglas je poudarek na enem zlogu besede. Nekatere besede pišemo enako, izgovarjamo pa različno in imajo različen pomen (homografi): kosi (kosilo) – kosi (kosi travo) – kosi (ptiči); poje (hrano) – poje (pesem); igra (samostalnik) – igra (glagol). Razliko slišimo v mestu naglasa ali v ozkem/širokem samoglasniku. Zapis je enak, izgovor in pomen pa ne, zato to NISO besede iste družine.",
+        "examples": [
+          "Mama poje kosilo. / Pevka lepo poje.",
+          "Otroci se igrajo. Ta igra je zabavna."
+        ]
+      },
+      {
+        "title": "S ali z, k ali h",
+        "skill": "sz-kh",
+        "text": "Predlog S pišemo pred nezvenečimi soglasniki c, č, f, h, k, p, s, š, t (TA SUHI ŠKAFEC PUŠČA). Pred vsemi drugimi glasovi (tudi pred samoglasniki) pišemo Z. Predlog H pišemo pred k in g, pred vsem drugim pišemo K. Ista pravila veljajo za predpone: uskladiti, izbrati, izbruh, izkrvaveti, brezciljnost, vzpodbuda. Predloge pišemo ločeno, izgovarjamo jih skupaj z naslednjo besedo.",
+        "table": {
+          "head": [
+            "predlog",
+            "kdaj",
+            "primeri"
+          ],
+          "rows": [
+            [
+              "s",
+              "pred c č f h k p s š t",
+              "s torto, s krofi, s sestrično, s kremnimi rezinami"
+            ],
+            [
+              "z",
+              "pred vsem drugim",
+              "z jabolčno pito, z rogljički, z gibanico, z bratrancem"
+            ],
+            [
+              "h",
+              "pred k in g",
+              "h krompirju, h govedini, h gostom"
+            ],
+            [
+              "k",
+              "pred vsem drugim",
+              "k zelenjavi, k ribam, k palačinkam, k natakarju"
+            ]
+          ]
+        },
+        "watch_out": [
+          {
+            "wrong": "z krofi, k gostom",
+            "right": "s krofi, h gostom",
+            "why": "k je nezveneč → s; pred g in k pišemo h."
+          }
+        ]
+      },
+      {
+        "title": "U ali v, končni l in j",
+        "skill": "uv-lj",
+        "text": "Na začetku besede pred soglasnikom pogosto slišimo u, pišemo pa v: vsak, vseeno, vzgojen, vzpon, vzdigniti. Kjer je u res samoglasnik, pišemo u: ubogati, upočasniti, poudariti. Končni -l včasih izgovorimo kot l (angel, kabel, model, Pavel, strel), včasih kot u (mrzel, topel, dobrodošel, smisel, osel), pišemo pa vedno l. Pri besedah na -lj j slišimo slabo, a ga moramo zapisati: predavatelj, čevelj, skladatelj, metulj, najbolj, dovolj, izkušenj.",
+        "watch_out": [
+          {
+            "wrong": "povdaril, usak, uzgojen, useeno",
+            "right": "poudaril, vsak, vzgojen, vseeno",
+            "why": "Preveri v slovarju; pri vs-, vz- pišemo v."
+          },
+          {
+            "wrong": "metul, čevel, dovol",
+            "right": "metulj, čevelj, dovolj",
+            "why": "j na koncu slabo slišimo, a ga pišemo."
+          }
+        ]
+      },
+      {
+        "title": "Beseda in zlog",
+        "skill": "beseda",
+        "text": "Beseda je natančno določeno zaporedje glasov ali črk, ki jih ne smemo zamenjati, in ima določen pomen. Če črke premešamo, dobimo drugo besedo ali nesmisel (anagram: sok – kos, vrata – trava, voznik – zvonik, prebaviti – prebivati). Besede delimo na zloge. Vsak zlog ima en samoglasnik ali polglasnik: dre-vo, u-mi-val-nik, či-ko-la-da. Enozložne besede (gozd, pes) ne delimo.",
+        "examples": [
+          "po-bar-van-ka (4 zlogi)",
+          "ra-do-ve-dnost (4 zlogi)",
+          "gozd (1 zlog), goz-dar (2 zloga)"
+        ]
+      },
+      {
+        "title": "Sopomenke in protipomenke",
+        "skill": "pomen",
+        "text": "Sopomenke so besede z enakim ali skoraj enakim pomenom: stena – zid, stavba – zgradba, svetilka – luč, neresnica – laž, morda – mogoče, brezmejen – neskončen, truditi se – prizadevati si. Protipomenke so besede z nasprotnim pomenom: mladenič – starec, blizu – daleč, nič – vse, spomniti se – pozabiti, nihče – vsi, vedno – nikoli, priti – oditi.",
+        "examples": [
+          "kuža – pes (sopomenki)",
+          "velik – majhen (protipomenki)"
+        ]
+      },
+      {
+        "title": "Nadpomenke, podpomenke, večpomenke",
+        "skill": "pomen",
+        "text": "Nadpomenka ima širši pomen in zajame več podpomenk: sadje → jabolko, hruška; šport → kolesarjenje, smučanje. Podpomenka ima ožji pomen. Besede lahko uredimo v lestev od najširše do najožje: rastlina → drevo → iglavec → smreka. Enopomenka ima en pomen (samostalnik), večpomenka več pomenov: zvezda (na nebu, filmska zvezda, oblika), prst (na roki, zemlja).",
+        "table": {
+          "head": [
+            "podpomenka",
+            "nadpomenka"
+          ],
+          "rows": [
+            [
+              "ladja",
+              "plovilo"
+            ],
+            [
+              "voda",
+              "tekočina"
+            ],
+            [
+              "jabolčnik",
+              "pijača"
+            ],
+            [
+              "škorenj",
+              "obutev"
+            ],
+            [
+              "poper",
+              "začimba"
+            ],
+            [
+              "oko, nos",
+              "čutilo"
+            ],
+            [
+              "bratranec",
+              "sorodnik"
+            ],
+            [
+              "baker, železo",
+              "kovina"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Vzrok, posledica, namen, pogoj, čas",
+        "skill": "razmerja",
+        "text": "Med dvema povedma je lahko različno razmerje. Pove nam ga veznik: KER → vzrok (zakaj?), ZATO → posledica (kaj se zgodi zaradi tega?), DA BI / DA → namen (s kakšnim namenom?), ČE → pogoj (pod katerim pogojem?), KADAR / KO → čas (kdaj?). Isti dve povedi lahko povežemo na več načinov: Berem. Imam čas. → Berem, ker imam čas. (vzrok) / Berem, kadar imam čas. (čas)",
+        "table": {
+          "head": [
+            "razmerje",
+            "veznik",
+            "primer"
+          ],
+          "rows": [
+            [
+              "vzrok",
+              "ker",
+              "V šotoru želim spati, ker mi je to zabavno."
+            ],
+            [
+              "posledica",
+              "zato",
+              "Nebo je jasno, zato bova opazovala zvezde."
+            ],
+            [
+              "namen",
+              "da bi, da",
+              "Grem v trgovino, da kupim moko."
+            ],
+            [
+              "pogoj",
+              "če",
+              "Če bosta upoštevala navodila, lahko spita zunaj."
+            ],
+            [
+              "čas",
+              "kadar, ko",
+              "Zunaj bova spala, kadar bodo starši dovolili."
+            ]
+          ]
+        },
+        "watch_out": [
+          {
+            "wrong": "Ker je mrzlo, zato si obleče bundo.",
+            "right": "Ker je mrzlo, si obleče bundo. / Mrzlo je, zato si obleče bundo.",
+            "why": "Ker in zato ne uporabimo hkrati."
+          }
+        ]
+      },
+      {
+        "title": "Besedna družina",
+        "skill": "druzina",
+        "text": "Besedna družina so besede z istim korenom (skupnim delom) in sorodnim pomenom. Koren zdrav: zdrav, zdravje, zdravnik, zdravilo, zdraviti, zdravilstvo. Koren mlad: mlad, mladost, mladina, mladič, mladenič, mladenka, pomladiti, mladinski. Koren ljub: ljubezen, ljubiti, ljubek, ljubeč, priljubljen, ljubljenček. Pozor: besede, ki so si le podobne po zapisu, niso iz iste družine: čas – časten (čast), slon – zaslon, pot (hoja) – pot (znoj).",
+        "watch_out": [
+          {
+            "wrong": "slon in zaslon sta iz iste družine",
+            "right": "Nista: pomen ni soroden.",
+            "why": "Za družino morata biti ista koren IN soroden pomen."
+          }
+        ]
+      },
+      {
+        "title": "Samostalnik: število",
+        "skill": "stevilo",
+        "text": "Ednina: ena stvar (knjiga, vrč), dvojina: dve (knjigi, vrča), množina: tri ali več (knjige, vrči). Dvojino uporabimo, kadar želimo poudariti, da sta dva (z rokama, uhana, nova čevlja). Pri parih, kjer števila ne poudarjamo, pogosto rabimo množino (oči, noge, kolena). Edninski samostalniki imajo samo ednino: mleko, zrak, ponos, prah, drevje, viteštvo, domotožje. Množinski samostalniki imajo samo množino: hlače, škarje, vrata, pljuča, jetra, možgani, usta, očala, vilice, počitnice, toplice, ošpice.",
+        "examples": [
+          "Počitnice SO (množinski)",
+          "Prah JE (edninski)",
+          "z dvema goloma (ne z dvemi goli)"
+        ]
+      },
+      {
+        "title": "Samostalnik: spol",
+        "skill": "spol",
+        "text": "Spol določimo tako, da pred samostalnik v imenovalniku ednine postavimo TISTI (moški: grad, kralj, lov), TISTA (ženski: utrdba, puščica, zgodovina) ali TISTO (srednji: obzidje, povelje, življenje). Spol množinskih samostalnikov določimo po množini: TISTE hlače (ž), TISTI možgani (m), TISTA pljuča (s). Pari živali: mačka – maček, pes – psica, krava – bik, konj – kobila, lev – levinja, srna – srnjak, golob – golobica.",
+        "table": {
+          "head": [
+            "množinski samostalnik",
+            "spol",
+            "zakaj"
+          ],
+          "rows": [
+            [
+              "hlače, škarje, ošpice, počitnice",
+              "ženski",
+              "tiste hlače (kot hiše)"
+            ],
+            [
+              "možgani",
+              "moški",
+              "tisti možgani (kot listi)"
+            ],
+            [
+              "pljuča, usta, vrata, očala, jetra",
+              "srednji",
+              "tista pljuča (kot mesta)"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Sklanjanje in sklon v povedi",
+        "skill": "sklanjanje",
+        "text": "Samostalnik ima osnovo in končnico (slik-a, slik-e, slik-i). Pri sklanjanju se spreminja končnica. Sklon v povedi določimo tako, da se po samostalniku vprašamo z vprašalnico iz povedi: Gostom so ponudili jedi. → Komu so ponudili? → dajalnik. Pri zanikanju je predmet v rodilniku: Kopalnic niso imeli (česa niso imeli? → R).",
+        "table": {
+          "head": [
+            "sklon",
+            "ednina",
+            "dvojina",
+            "množina"
+          ],
+          "rows": [
+            [
+              "I kdo/kaj",
+              "riba · vlak · mesto",
+              "ribi · vlaka · mesti",
+              "ribe · vlaki · mesta"
+            ],
+            [
+              "R koga/česa",
+              "ribe · vlaka · mesta",
+              "rib · vlakov · mest",
+              "rib · vlakov · mest"
+            ],
+            [
+              "D komu/čemu",
+              "ribi · vlaku · mestu",
+              "ribama · vlakoma · mestoma",
+              "ribam · vlakom · mestom"
+            ],
+            [
+              "T koga/kaj",
+              "ribo · vlak · mesto",
+              "ribi · vlaka · mesti",
+              "ribe · vlake · mesta"
+            ],
+            [
+              "M o kom/o čem",
+              "o ribi · o vlaku · o mestu",
+              "o ribah · o vlakih · o mestih",
+              "o ribah · o vlakih · o mestih"
+            ],
+            [
+              "O s kom/s čim",
+              "z ribo · z vlakom · z mestom",
+              "z ribama · z vlakoma · z mestoma",
+              "z ribami · z vlaki · z mesti"
+            ]
+          ]
+        },
+        "watch_out": [
+          {
+            "wrong": "z dvemi odgovori",
+            "right": "z dvema odgovoroma",
+            "why": "Dva = dvojina; orodnik dvojine ima -ama/-oma."
+          },
+          {
+            "wrong": "vlaki (T, mn)",
+            "right": "vidim vlake",
+            "why": "Tožilnik množine moškega spola ima -e."
+          }
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "front": "Koliko črk ima slovenska abeceda?",
+        "back": "25",
+        "skill": "glasovi"
+      },
+      {
+        "front": "Koliko glasov ima knjižna slovenščina?",
+        "back": "29 (8 samoglasnikov, 21 soglasnikov)",
+        "skill": "glasovi"
+      },
+      {
+        "front": "Tri glasove črke e",
+        "back": "ozki e (češnja), široki e (česen), polglasnik (dež)",
+        "skill": "glasovi"
+      },
+      {
+        "front": "Polglasnik: 4 primeri",
+        "back": "pes, bolezen, pesem, hiter",
+        "skill": "glasovi"
+      },
+      {
+        "front": "Kaj je naglas?",
+        "back": "poudarek na enem zlogu besede",
+        "skill": "glasovi"
+      },
+      {
+        "front": "kosi – kosi – kosi",
+        "back": "kosilo · kosi travo · ptiči kosi (naglas spremeni pomen)",
+        "skill": "glasovi"
+      },
+      {
+        "front": "Kdaj pišemo predlog s?",
+        "back": "pred c, č, f, h, k, p, s, š, t",
+        "skill": "sz-kh"
+      },
+      {
+        "front": "Stavek za s",
+        "back": "TA SUHI ŠKAFEC PUŠČA",
+        "skill": "sz-kh"
+      },
+      {
+        "front": "Kdaj pišemo predlog h?",
+        "back": "pred k in g",
+        "skill": "sz-kh"
+      },
+      {
+        "front": "_ torto, _ gibanico",
+        "back": "s torto, z gibanico",
+        "skill": "sz-kh"
+      },
+      {
+        "front": "_ krompirju, _ zelenjavi",
+        "back": "h krompirju, k zelenjavi",
+        "skill": "sz-kh"
+      },
+      {
+        "front": "_ gostom, _ natakarju",
+        "back": "h gostom, k natakarju",
+        "skill": "sz-kh"
+      },
+      {
+        "front": "_ krofi, _ rogljički",
+        "back": "s krofi, z rogljički",
+        "skill": "sz-kh"
+      },
+      {
+        "front": "Kako pišemo predloge s, z, k, h, v?",
+        "back": "ločeno, izgovarjamo skupaj z naslednjo besedo",
+        "skill": "sz-kh"
+      },
+      {
+        "front": "povdaril ali poudaril?",
+        "back": "poudaril",
+        "skill": "uv-lj"
+      },
+      {
+        "front": "usak ali vsak?",
+        "back": "vsak",
+        "skill": "uv-lj"
+      },
+      {
+        "front": "vbogati ali ubogati?",
+        "back": "ubogati",
+        "skill": "uv-lj"
+      },
+      {
+        "front": "Končni l izgovorimo kot l",
+        "back": "angel, kabel, model, Pavel, strel",
+        "skill": "uv-lj"
+      },
+      {
+        "front": "Končni l izgovorimo kot u",
+        "back": "mrzel, topel, dobrodošel, smisel, osel",
+        "skill": "uv-lj"
+      },
+      {
+        "front": "metul ali metulj?",
+        "back": "metulj",
+        "skill": "uv-lj"
+      },
+      {
+        "front": "Besede z j na koncu",
+        "back": "predavatelj, čevelj, skladatelj, najbolj, dovolj",
+        "skill": "uv-lj"
+      },
+      {
+        "front": "Kaj je beseda?",
+        "back": "zaporedje glasov/črk z določenim pomenom",
+        "skill": "beseda"
+      },
+      {
+        "front": "Kaj ima vsak zlog?",
+        "back": "en samoglasnik ali polglasnik",
+        "skill": "beseda"
+      },
+      {
+        "front": "Razdeli: umivalnik",
+        "back": "u-mi-val-nik",
+        "skill": "beseda"
+      },
+      {
+        "front": "Razdeli: čokolada",
+        "back": "čo-ko-la-da",
+        "skill": "beseda"
+      },
+      {
+        "front": "Anagram besede vrata",
+        "back": "trava",
+        "skill": "beseda"
+      },
+      {
+        "front": "Anagram besede voznik",
+        "back": "zvonik",
+        "skill": "beseda"
+      },
+      {
+        "front": "prebaviti ↔ ?",
+        "back": "prebivati",
+        "skill": "beseda"
+      },
+      {
+        "front": "osvojiti ali usvojiti znanje?",
+        "back": "usvojiti znanje (osvojiti goro, pokal)",
+        "skill": "beseda"
+      },
+      {
+        "front": "Sopomenke",
+        "back": "besede z enakim ali skoraj enakim pomenom",
+        "skill": "pomen"
+      },
+      {
+        "front": "Protipomenke",
+        "back": "besede z nasprotnim pomenom",
+        "skill": "pomen"
+      },
+      {
+        "front": "Nadpomenka",
+        "back": "beseda s širšim pomenom (sadje)",
+        "skill": "pomen"
+      },
+      {
+        "front": "Podpomenka",
+        "back": "beseda z ožjim pomenom (jabolko)",
+        "skill": "pomen"
+      },
+      {
+        "front": "Večpomenka + primer",
+        "back": "beseda z več pomeni: zvezda, prst",
+        "skill": "pomen"
+      },
+      {
+        "front": "Sopomenka: stena",
+        "back": "zid",
+        "skill": "pomen"
+      },
+      {
+        "front": "Sopomenka: neresnica",
+        "back": "laž",
+        "skill": "pomen"
+      },
+      {
+        "front": "Sopomenka: svetilka",
+        "back": "luč",
+        "skill": "pomen"
+      },
+      {
+        "front": "Protipomenka: spomniti se",
+        "back": "pozabiti",
+        "skill": "pomen"
+      },
+      {
+        "front": "Protipomenka: nihče",
+        "back": "vsi",
+        "skill": "pomen"
+      },
+      {
+        "front": "Protipomenka: vedno",
+        "back": "nikoli",
+        "skill": "pomen"
+      },
+      {
+        "front": "Nadpomenka: poper",
+        "back": "začimba",
+        "skill": "pomen"
+      },
+      {
+        "front": "Nadpomenka: bratranec",
+        "back": "sorodnik",
+        "skill": "pomen"
+      },
+      {
+        "front": "Nadpomenka: škorenj",
+        "back": "obutev",
+        "skill": "pomen"
+      },
+      {
+        "front": "Nadpomenka: ladja",
+        "back": "plovilo",
+        "skill": "pomen"
+      },
+      {
+        "front": "Lestev: rastlina → … → smreka",
+        "back": "rastlina → drevo → iglavec → smreka",
+        "skill": "pomen"
+      },
+      {
+        "front": "ker",
+        "back": "vzrok",
+        "skill": "razmerja"
+      },
+      {
+        "front": "zato",
+        "back": "posledica",
+        "skill": "razmerja"
+      },
+      {
+        "front": "da bi",
+        "back": "namen",
+        "skill": "razmerja"
+      },
+      {
+        "front": "če",
+        "back": "pogoj",
+        "skill": "razmerja"
+      },
+      {
+        "front": "kadar, ko",
+        "back": "čas",
+        "skill": "razmerja"
+      },
+      {
+        "front": "Besedna družina",
+        "back": "besede z istim korenom in sorodnim pomenom",
+        "skill": "druzina"
+      },
+      {
+        "front": "Koren: zdravnik, zdravilo, zdravje",
+        "back": "zdrav",
+        "skill": "druzina"
+      },
+      {
+        "front": "Koren: mladost, mladina, mladič",
+        "back": "mlad",
+        "skill": "druzina"
+      },
+      {
+        "front": "Vsiljivka: čas, časovni, časten",
+        "back": "časten (koren čast)",
+        "skill": "druzina"
+      },
+      {
+        "front": "Sta slon in zaslon iz iste družine?",
+        "back": "ne, pomen ni soroden",
+        "skill": "druzina"
+      },
+      {
+        "front": "Število samostalnika",
+        "back": "ednina, dvojina, množina",
+        "skill": "stevilo"
+      },
+      {
+        "front": "Kdaj rabimo dvojino?",
+        "back": "ko poudarimo, da sta dva",
+        "skill": "stevilo"
+      },
+      {
+        "front": "Edninski samostalniki",
+        "back": "mleko, zrak, ponos, prah, drevje",
+        "skill": "stevilo"
+      },
+      {
+        "front": "Množinski samostalniki",
+        "back": "hlače, škarje, vrata, pljuča, možgani",
+        "skill": "stevilo"
+      },
+      {
+        "front": "z dvema …",
+        "back": "z dvema goloma, z dvema odgovoroma",
+        "skill": "stevilo"
+      },
+      {
+        "front": "Kako določimo spol?",
+        "back": "tisti (m), tista (ž), tisto (s)",
+        "skill": "spol"
+      },
+      {
+        "front": "Spol: hlače",
+        "back": "ženski (tiste hlače)",
+        "skill": "spol"
+      },
+      {
+        "front": "Spol: možgani",
+        "back": "moški (tisti možgani)",
+        "skill": "spol"
+      },
+      {
+        "front": "Spol: pljuča, usta",
+        "back": "srednji (tista pljuča)",
+        "skill": "spol"
+      },
+      {
+        "front": "Par: krava",
+        "back": "bik",
+        "skill": "spol"
+      },
+      {
+        "front": "Par: lev",
+        "back": "levinja",
+        "skill": "spol"
+      },
+      {
+        "front": "Par: srna",
+        "back": "srnjak",
+        "skill": "spol"
+      },
+      {
+        "front": "1. sklon",
+        "back": "imenovalnik – kdo? kaj?",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "2. sklon",
+        "back": "rodilnik – koga? česa?",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "3. sklon",
+        "back": "dajalnik – komu? čemu?",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "4. sklon",
+        "back": "tožilnik – koga? kaj?",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "5. sklon",
+        "back": "mestnik – o kom? o čem?",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "6. sklon",
+        "back": "orodnik – s kom? s čim?",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "Kateri sklon ima VEDNO predlog?",
+        "back": "mestnik in orodnik",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "riba: dvojina, dajalnik",
+        "back": "ribama",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "vlak: množina, tožilnik",
+        "back": "vlake",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "mesto: dvojina, imenovalnik",
+        "back": "mesti",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "miza: dvojina, orodnik",
+        "back": "z mizama",
+        "skill": "sklanjanje"
+      },
+      {
+        "front": "Kopalnic niso imeli. Sklon?",
+        "back": "rodilnik (zanikanje)",
+        "skill": "sklon"
+      },
+      {
+        "front": "Mizo so pokrili s prtom. Sklon besede prtom?",
+        "back": "orodnik",
+        "skill": "sklon"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "crke-25",
+      "level": 1,
+      "kind": "number",
+      "prompt": "Koliko črk ima slovenska abeceda?",
+      "answer": 25,
+      "hints": [
+        "Glasov je več kot črk."
+      ],
+      "solution": "Slovenska abeceda ima **25 črk**, knjižni jezik pa 29 glasov.",
+      "skill": "glasovi"
+    },
+    {
+      "id": "glasovi-29",
+      "level": 1,
+      "kind": "number",
+      "prompt": "Koliko glasov ima slovenski knjižni jezik?",
+      "answer": 29,
+      "hints": [
+        "Štirje več kot črk."
+      ],
+      "solution": "**29 glasov**: 8 samoglasnikov in 21 soglasnikov.",
+      "skill": "glasovi"
+    },
+    {
+      "id": "polglasnik-kje",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "V kateri besedi je polglasnik?",
+      "options": [
+        "češnja",
+        "pes",
+        "česen",
+        "zelje"
+      ],
+      "answer": 1,
+      "hints": [
+        "Polglasnik je kratek, »požrt« e."
+      ],
+      "solution": "V besedi **pes** e izgovorimo kot kratek, nejasen polglasnik.",
+      "skill": "glasovi"
+    },
+    {
+      "id": "s-torto",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Dopolni: Prišla je ___ torto.",
+      "options": [
+        "s",
+        "z"
+      ],
+      "answer": 0,
+      "solution": "Pred **t** pišemo **s**: s torto (TA SUHI ŠKAFEC PUŠČA).",
+      "skill": "sz-kh"
+    },
+    {
+      "id": "z-gibanico",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Dopolni: Postregla je ___ gibanico.",
+      "options": [
+        "s",
+        "z"
+      ],
+      "answer": 1,
+      "solution": "Pred **g** pišemo **z**: z gibanico. g ni v »ta suhi škafec pušča«.",
+      "skill": "sz-kh"
+    },
+    {
+      "id": "h-krompirju",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Dopolni: Zrezek ___ krompirju.",
+      "options": [
+        "h",
+        "k"
+      ],
+      "answer": 0,
+      "solution": "Pred **k** pišemo **h**: h krompirju.",
+      "skill": "sz-kh"
+    },
+    {
+      "id": "k-ribam",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Dopolni: Omaka ___ ribam.",
+      "options": [
+        "h",
+        "k"
+      ],
+      "answer": 1,
+      "solution": "Pred **r** pišemo **k**: k ribam. H pišemo samo pred k in g.",
+      "skill": "sz-kh"
+    },
+    {
+      "id": "vsak",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kako je prav?",
+      "options": [
+        "usak",
+        "ufsak",
+        "vsak"
+      ],
+      "answer": 2,
+      "solution": "Prav je **vsak**. Pri vs- na začetku besede pišemo v.",
+      "skill": "uv-lj"
+    },
+    {
+      "id": "metulj",
+      "level": 1,
+      "kind": "text",
+      "prompt": "Dopolni besedo: metul_ (žuželka z barvnimi krili)",
+      "answer": "metulj",
+      "accept": [
+        "j"
+      ],
+      "solution": "**metulj**: j na koncu slabo slišimo, a ga pišemo.",
+      "skill": "uv-lj"
+    },
+    {
+      "id": "sopomenka-def",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kako imenujemo besede z enakim ali skoraj enakim pomenom (pes – kuža)?",
+      "options": [
+        "sopomenke",
+        "protipomenke",
+        "nadpomenke",
+        "večpomenke"
+      ],
+      "answer": 0,
+      "solution": "To so **sopomenke**.",
+      "skill": "pomen"
+    },
+    {
+      "id": "protipomenka-blizu",
+      "level": 1,
+      "kind": "text",
+      "prompt": "Napiši protipomenko besede BLIZU.",
+      "answer": "daleč",
+      "accept": [
+        "dalec"
+      ],
+      "solution": "**daleč**",
+      "skill": "pomen"
+    },
+    {
+      "id": "ker-vzrok",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kaj izraža veznik KER?",
+      "options": [
+        "vzrok",
+        "posledico",
+        "namen",
+        "pogoj"
+      ],
+      "answer": 0,
+      "solution": "**ker** izraža **vzrok** (zakaj?).",
+      "skill": "razmerja"
+    },
+    {
+      "id": "sklon-2",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kateri sklon se vpraša KOGA? ČESA?",
+      "options": [
+        "imenovalnik",
+        "rodilnik",
+        "dajalnik",
+        "tožilnik"
+      ],
+      "answer": 1,
+      "solution": "**Rodilnik** (2. sklon): koga ali česa ni.",
+      "skill": "sklanjanje"
+    },
+    {
+      "id": "sklon-5",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kateri sklon se vpraša O KOM? O ČEM?",
+      "options": [
+        "dajalnik",
+        "tožilnik",
+        "mestnik",
+        "orodnik"
+      ],
+      "answer": 2,
+      "solution": "**Mestnik** (5. sklon), vedno s predlogom.",
+      "skill": "sklanjanje"
+    },
+    {
+      "id": "e-trije",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Koliko različnih glasov lahko zapišemo s črko e?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "solution": "Črka e zapiše **3 glasove**: ozki e (češnja), široki e (česen) in polglasnik (dež).",
+      "skill": "glasovi"
+    },
+    {
+      "id": "polglasnik-izloci",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "V kateri besedi NI polglasnika?",
+      "options": [
+        "bolezen",
+        "pesem",
+        "hiter",
+        "češnja"
+      ],
+      "answer": 3,
+      "solution": "**Češnja** ima ozki e. Bolezen, pesem in hiter imajo polglasnik.",
+      "skill": "glasovi"
+    },
+    {
+      "id": "homograf",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Mama poje kosilo. Pevka poje pesem. Kaj velja za besedi POJE?",
+      "options": [
+        "Enak zapis, enak pomen.",
+        "Enak zapis, različen izgovor in pomen.",
+        "Različen zapis, enak pomen.",
+        "Sta iz iste besedne družine."
+      ],
+      "answer": 1,
+      "solution": "Zapis je **enak**, izgovor (naglas) in pomen pa sta **različna**. To nista besedi iste družine.",
+      "skill": "glasovi"
+    },
+    {
+      "id": "s-ali-z-niz",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Kateri predlog manjka v vseh: ___ krofi, ___ sestrično, ___ kremnimi rezinami? (ena črka)",
+      "answer": "s",
+      "solution": "**s**: k, s in k so nezveneči (TA SUHI ŠKAFEC PUŠČA).",
+      "skill": "sz-kh",
+      "traps": [
+        {
+          "answer": "z",
+          "why": "Pred k in s pišemo s."
+        }
+      ]
+    },
+    {
+      "id": "z-niz",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kje je predlog napisan PRAVILNO?",
+      "options": [
+        "z pečico",
+        "z kruhom",
+        "z orehovo potico",
+        "s lešnikovimi piškoti"
+      ],
+      "answer": 2,
+      "solution": "**z orehovo potico** – pred samoglasnikom o pišemo z. Pravilno bi bilo še s pečico, s kruhom, z lešnikovimi piškoti.",
+      "skill": "sz-kh"
+    },
+    {
+      "id": "h-gostom",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Dopolni s predlogom k ali h: Natakar je pristopil ___ gostom.",
+      "answer": "h",
+      "solution": "**h** gostom: pred g pišemo h.",
+      "skill": "sz-kh",
+      "traps": [
+        {
+          "answer": "k",
+          "why": "Pred g (gostom) pišemo h."
+        }
+      ]
+    },
+    {
+      "id": "predpona-iz",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kako se pravilno piše?",
+      "options": [
+        "izbrati",
+        "isbrati",
+        "uzkladiti",
+        "bresciljnost"
+      ],
+      "answer": 0,
+      "solution": "**izbrati**: pred b (zveneč) pišemo z. Prav je tudi uskladiti (pred k s).",
+      "skill": "sz-kh"
+    },
+    {
+      "id": "uv-napake",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "V kateri povedi NI napake?",
+      "options": [
+        "Učitelj je povdaril pravilo.",
+        "Bil je lepo uzgojen.",
+        "Useeno mi je.",
+        "V 19. stoletju je moral vsak otrok ubogati."
+      ],
+      "answer": 3,
+      "solution": "**V 19. stoletju je moral vsak otrok ubogati.** Drugje: povdaril → poudaril, uzgojen → vzgojen, useeno → vseeno.",
+      "skill": "uv-lj"
+    },
+    {
+      "id": "koncni-l-u",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "V kateri besedi končni l izgovorimo kot u?",
+      "options": [
+        "angel",
+        "topel",
+        "kabel",
+        "model"
+      ],
+      "answer": 1,
+      "solution": "**topel** [topeu]. V angel, kabel in model izgovorimo l.",
+      "skill": "uv-lj"
+    },
+    {
+      "id": "brez-j",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Katera beseda NIMA j na koncu?",
+      "options": [
+        "skladatelj",
+        "čevelj",
+        "vozel",
+        "najbolj"
+      ],
+      "answer": 2,
+      "solution": "**vozel** (tudi hotel, kabel, ansambel). Skladatelj, čevelj in najbolj imajo j.",
+      "skill": "uv-lj"
+    },
+    {
+      "id": "zlogi-radovednost",
+      "level": 2,
+      "kind": "number",
+      "prompt": "Koliko zlogov ima beseda RADOVEDNOST?",
+      "answer": 4,
+      "hints": [
+        "Preštej samoglasnike."
+      ],
+      "solution": "ra-do-ve-dnost: **4 zlogi** (4 samoglasniki).",
+      "skill": "beseda"
+    },
+    {
+      "id": "anagram-sok",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Premešaj črke besede SOK, da dobiš ptiča.",
+      "answer": "kos",
+      "solution": "**kos**",
+      "skill": "beseda"
+    },
+    {
+      "id": "sopomenka-zgradba",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Napiši sopomenko besede STAVBA.",
+      "answer": "zgradba",
+      "accept": [
+        "poslopje",
+        "zgradbo"
+      ],
+      "solution": "**zgradba** (tudi poslopje).",
+      "skill": "pomen"
+    },
+    {
+      "id": "nadpomenka-kovina",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Napiši nadpomenko za: baker, železo, zlato.",
+      "answer": "kovina",
+      "accept": [
+        "kovine"
+      ],
+      "solution": "**kovina** (kovine).",
+      "skill": "pomen"
+    },
+    {
+      "id": "podpomenka-izloci",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Katera beseda je NADPOMENKA ostalim?",
+      "options": [
+        "kolesarjenje",
+        "smučanje",
+        "kajak",
+        "šport"
+      ],
+      "answer": 3,
+      "solution": "**šport** je nadpomenka; kolesarjenje, smučanje in kajak so podpomenke.",
+      "skill": "pomen"
+    },
+    {
+      "id": "vecpomenka",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Katera beseda je večpomenka?",
+      "options": [
+        "zvezda",
+        "smreka",
+        "april",
+        "kisik"
+      ],
+      "answer": 0,
+      "solution": "**zvezda**: zvezda na nebu, filmska zvezda, oblika zvezde.",
+      "skill": "pomen"
+    },
+    {
+      "id": "namen",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Grem v knjižnico, da si izposodim knjigo. Kaj izraža drugi del?",
+      "options": [
+        "vzrok",
+        "posledico",
+        "namen",
+        "pogoj"
+      ],
+      "answer": 2,
+      "solution": "**namen** (veznik da, da bi).",
+      "skill": "razmerja"
+    },
+    {
+      "id": "pogoj",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kateri veznik izraža POGOJ?",
+      "options": [
+        "ker",
+        "če",
+        "zato",
+        "kadar"
+      ],
+      "answer": 1,
+      "solution": "**če**: Če bo lepo, gremo na izlet.",
+      "skill": "razmerja"
+    },
+    {
+      "id": "druzina-koren",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Napiši skupni koren: zdravnik, zdravilo, zdravje, zdraviti.",
+      "answer": "zdrav",
+      "solution": "Koren je **zdrav**.",
+      "skill": "druzina"
+    },
+    {
+      "id": "druzina-vsiljivka",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Katera beseda NE spada v besedno družino?",
+      "options": [
+        "časovni",
+        "časopis",
+        "časten",
+        "včasih"
+      ],
+      "answer": 2,
+      "solution": "**časten** ima koren **čast**, ne čas. Časovni, časopis in včasih imajo koren čas.",
+      "skill": "druzina"
+    },
+    {
+      "id": "mnozinski",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kateri samostalnik je MNOŽINSKI (ima samo množino)?",
+      "options": [
+        "ponos",
+        "škarje",
+        "mleko",
+        "zrak"
+      ],
+      "answer": 1,
+      "solution": "**škarje** – vedno »škarje so«. Ponos, mleko in zrak so edninski.",
+      "skill": "stevilo"
+    },
+    {
+      "id": "spol-mozgani",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kakšnega spola je samostalnik MOŽGANI?",
+      "options": [
+        "moški",
+        "ženski",
+        "srednji"
+      ],
+      "answer": 0,
+      "solution": "**Moški**: tisti možgani (kot tisti listi).",
+      "skill": "spol"
+    },
+    {
+      "id": "riba-dv-d",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Sklanjaj: riba, dvojina, dajalnik (komu?)",
+      "answer": "ribama",
+      "solution": "**ribama** (dvema ribama).",
+      "skill": "sklanjanje"
+    },
+    {
+      "id": "vlak-mn-t",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Sklanjaj: vlak, množina, tožilnik (koga? kaj? vidim)",
+      "answer": "vlake",
+      "solution": "Vidim **vlake**.",
+      "skill": "sklanjanje",
+      "traps": [
+        {
+          "answer": "vlaki",
+          "why": "To je imenovalnik. Tožilnik množine: vlake."
+        }
+      ]
+    },
+    {
+      "id": "sklon-prtom",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Mizo so pokrili s prtom. V katerem sklonu je PRTOM?",
+      "options": [
+        "rodilnik",
+        "dajalnik",
+        "mestnik",
+        "orodnik"
+      ],
+      "answer": 3,
+      "solution": "S čim so pokrili? → **orodnik**.",
+      "skill": "sklon"
+    },
+    {
+      "id": "sklon-kopalnice",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Kopalnic niso imeli. V katerem sklonu je KOPALNIC?",
+      "options": [
+        "rodilnik",
+        "tožilnik",
+        "imenovalnik",
+        "mestnik"
+      ],
+      "answer": 0,
+      "solution": "Česa niso imeli? → **rodilnik**. Pri zanikanju je predmet v rodilniku.",
+      "skill": "sklon"
+    }
+  ],
+  "challenge": [
+    {
+      "id": "c-sz-stevilo",
+      "level": 3,
+      "kind": "number",
+      "prompt": "Koliko predlogov je NAPAČNIH? z torto, s krofi, s jabolčno pito, z rogljički, s kremnimi rezinami, z orehovo potico",
+      "answer": 2,
+      "hints": [
+        "Za vsako besedo preveri prvo črko."
+      ],
+      "solution": "Napačna sta **2**: z torto → **s torto**, s jabolčno pito → **z jabolčno pito**.",
+      "skill": "sz-kh"
+    },
+    {
+      "id": "c-predpone",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Kje so VSE besede pravilno napisane?",
+      "options": [
+        "isbrati, izbruh, vstopnina",
+        "uskladiti, izbruh, vzpodbuda",
+        "bresciljnost, usposobiti, obraz",
+        "uzposobiti se, izkrvaveti, izbrati"
+      ],
+      "answer": 1,
+      "solution": "**uskladiti, izbruh, vzpodbuda**. Drugod: isbrati → izbrati, brezciljnost (ne bresciljnost), usposobiti (ne uzposobiti).",
+      "skill": "sz-kh"
+    },
+    {
+      "id": "c-uv-b",
+      "level": 3,
+      "kind": "number",
+      "prompt": "Koliko napak je v povedi? Pot je vodila skozi bukof gozd, kjer se je bilo treba uspenjati, zato smo vpočasnili, nato pa smo se na usponu oddahnili.",
+      "answer": 4,
+      "hints": [
+        "Preveri bukof, uspenjati, vpočasnili in uspon."
+      ],
+      "solution": "**4 napake**: bukof → **bukov**, uspenjati → **vzpenjati**, vpočasnili → **upočasnili**, usponu → **vzponu**.",
+      "skill": "uv-lj"
+    },
+    {
+      "id": "c-polglasnik",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "V katerem nizu imajo VSE besede polglasnik?",
+      "options": [
+        "bolezen, česen, pes",
+        "pesem, češnja, hiter",
+        "bolezen, kazen, mojster",
+        "gora, kazen, minister"
+      ],
+      "answer": 2,
+      "solution": "**bolezen, kazen, mojster** – v vseh je polglasnik. Češnja, česen, gora nimajo polglasnika.",
+      "skill": "glasovi"
+    },
+    {
+      "id": "c-zlogi",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Katera delitev na zloge je PRAVILNA?",
+      "options": [
+        "pi-s-mo",
+        "po-bar-van-ka",
+        "go-zd",
+        "čok-ol-a-da"
+      ],
+      "answer": 1,
+      "solution": "**po-bar-van-ka**: vsak zlog ima en samoglasnik.",
+      "skill": "beseda"
+    },
+    {
+      "id": "c-lestev",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Katera lestev gre PRAVILNO od najširšega do najožjega pomena?",
+      "options": [
+        "hrana → slaščica → piškoti → razpokančki",
+        "drevo → rastlina → bor → iglavec",
+        "limona → citrus → sadje → hrana",
+        "Slovenec → Evropejec → Ljubljančan → Zemljan"
+      ],
+      "answer": 0,
+      "solution": "**hrana → slaščica → piškoti → razpokančki**. Vsaka beseda je podpomenka prejšnje.",
+      "skill": "pomen"
+    },
+    {
+      "id": "c-sopomenka-par",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Kateri par NISO sopomenke?",
+      "options": [
+        "morda – mogoče",
+        "truditi se – prizadevati si",
+        "spomniti se – pozabiti",
+        "brezmejen – neskončen"
+      ],
+      "answer": 2,
+      "solution": "**spomniti se – pozabiti** sta protipomenki. Ostali so sopomenke.",
+      "skill": "pomen"
+    },
+    {
+      "id": "c-ker-zato",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Danes je mrzlo, zato si bo Tjaša oblekla bundo. Preoblikuj poved tako, da bo izražala VZROK. Napiši še, kaj izraža prvotna poved.",
+      "hints": [
+        "Veznik za vzrok je ker."
+      ],
+      "solution": "Vzrok: **Ker je danes mrzlo, si bo Tjaša oblekla bundo.** (ali: Tjaša si bo oblekla bundo, ker je danes mrzlo.) Prvotna poved izraža **posledico** (zato). Pazi: ker in zato ne v isti povedi.",
+      "skill": "razmerja"
+    },
+    {
+      "id": "c-razmerja-5",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Povedi BEREM. IMAM ČAS. poveži na tri načine: kot vzrok, kot čas in kot pogoj.",
+      "solution": "Vzrok: Berem, **ker** imam čas. Čas: Berem, **kadar** (ko) imam čas. Pogoj: Berem, **če** imam čas.",
+      "skill": "razmerja"
+    },
+    {
+      "id": "c-druzina-pot",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Katera beseda NE spada v družino besede POT (potovati)?",
+      "options": [
+        "spotoma",
+        "popotnica",
+        "potni list",
+        "pravočasno"
+      ],
+      "answer": 3,
+      "solution": "**pravočasno** ima koren čas. Spotoma, popotnica in potni list imajo koren pot.",
+      "skill": "druzina"
+    },
+    {
+      "id": "c-stevilo",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Kje je dvojina PRAVILNA?",
+      "options": [
+        "Zmagali so z dvemi goli.",
+        "Ušesi sta izpostavljeni mrazu.",
+        "Kupila sem dve majice.",
+        "Obul je dva nova čevlji."
+      ],
+      "answer": 1,
+      "solution": "**Ušesi sta izpostavljeni mrazu.** Drugod: z dvema goloma (ne golama), dve majici (ne majice), dva nova čevlja (ne novi čevlji).",
+      "skill": "stevilo"
+    },
+    {
+      "id": "c-spol-mnozinski",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "V katerem nizu so VSI samostalniki srednjega spola?",
+      "options": [
+        "hlače, škarje, ošpice",
+        "možgani, pljuča, vrata",
+        "pljuča, usta, vrata",
+        "očala, hlače, usta"
+      ],
+      "answer": 2,
+      "solution": "**pljuča, usta, vrata** – tista pljuča, tista usta, tista vrata.",
+      "skill": "spol"
+    },
+    {
+      "id": "c-mesto-mn-m",
+      "level": 3,
+      "kind": "text",
+      "prompt": "Sklanjaj MESTO: dvojina, orodnik (s kom? s čim?). Napiši s predlogom.",
+      "answer": "z mestoma",
+      "accept": [
+        "mestoma"
+      ],
+      "solution": "**z mestoma**",
+      "skill": "sklanjanje"
+    },
+    {
+      "id": "c-miza-dv",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Sklanjaj samostalnik MIZA v dvojini v vseh šestih sklonih.",
+      "solution": "I: **mizi** · R: **miz** · D: **mizama** · T: **mizi** · M: **o mizah** · O: **z mizama**.",
+      "skill": "sklanjanje"
+    },
+    {
+      "id": "c-riba-mn",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Sklanjaj RIBA v množini v vseh šestih sklonih.",
+      "solution": "I: **ribe** · R: **rib** · D: **ribam** · T: **ribe** · M: **o ribah** · O: **z ribami**.",
+      "skill": "sklanjanje"
+    },
+    {
+      "id": "c-dvema",
+      "level": 3,
+      "kind": "text",
+      "prompt": "Postavi v pravo obliko: Z dvema (odgovor) sem ga prepričal.",
+      "answer": "odgovoroma",
+      "solution": "Z dvema **odgovoroma** (orodnik dvojine).",
+      "skill": "sklanjanje",
+      "traps": [
+        {
+          "answer": "odgovori",
+          "why": "Dva = dvojina: z dvema odgovoroma."
+        },
+        {
+          "answer": "odgovorama",
+          "why": "Moški spol ima v dvojini -oma: odgovoroma."
+        }
+      ]
+    },
+    {
+      "id": "c-sklon-pisateljic",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Je tudi v tistem času ustvarjalo nekaj znanih pisateljic. Sklon besede PISATELJIC?",
+      "options": [
+        "imenovalnik",
+        "rodilnik",
+        "tožilnik",
+        "mestnik"
+      ],
+      "answer": 1,
+      "solution": "Nekaj koga? česa? → **rodilnik** (množina).",
+      "skill": "sklon"
+    },
+    {
+      "id": "c-onz",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Organizacija združenih narodov je razglasila mednarodni dan miru. Izpiši vse štiri samostalnike in jim določi spol, število in sklon.",
+      "solution": "**organizacija** – ž, ed, imenovalnik · **narodov** – m, mn, rodilnik · **dan** – m, ed, tožilnik · **miru** – m, ed, rodilnik.",
+      "skill": "sklon"
+    },
+    {
+      "id": "c-ure",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Včeraj sem se učil le dve uri. Sklon in število besede URI?",
+      "options": [
+        "imenovalnik ednine",
+        "rodilnik množine",
+        "tožilnik dvojine",
+        "mestnik dvojine"
+      ],
+      "answer": 2,
+      "solution": "Koliko časa? → **tožilnik dvojine** (dve uri).",
+      "skill": "sklon"
+    },
+    {
+      "id": "c-skloni-zgodba",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Določi sklon podčrtanih besed: V srednjem VEKU so le redki POSAMEZNIKI znali brati. ŠOL je bilo malo. Za DEČKE je bilo več možnosti kot za DEKLICE.",
+      "solution": "veku – **mestnik** · posamezniki – **imenovalnik** · šol – **rodilnik** · dečke – **tožilnik** · deklice – **tožilnik** (za koga? kaj?).",
+      "skill": "sklon"
+    }
+  ],
+  "parent": {
+    "school_method": "Slovenščina 6, delovni zvezek (iRokus, Rokus Klett), str. 7–31: glasovi in črke, pravopis (s/z, k/h, u/v, končni l in j), naglas, beseda in zlog, pomenska razmerja, vzrok-posledica-namen-pogoj-čas, besedna družina, samostalnik (število, spol, sklanjanje, sklon v povedi). Na testu so običajne naloge: dopolni s/z ali k/h, podčrtaj in določi sklon, sklanjaj v tabeli, poišči sopomenko/protipomenko, poveži povedi z veznikom.",
+    "typical_mistakes": [
+      "z torto, k gostom → s torto, h gostom (s pred c č f h k p s š t, h pred k in g).",
+      "Sklanjanje v dvojini: z dvemi odgovori → z dvema odgovoroma; ribama, mizama.",
+      "Pri zanikanju je predmet v rodilniku: Kopalnic niso imeli (ne: kopalnice).",
+      "Tožilnik množine moškega spola: vidim vlake (ne vlaki).",
+      "Množinski samostalniki: hlače (ž), možgani (m), pljuča (s).",
+      "Ker in zato v isti povedi."
+    ],
+    "car_questions": [
+      {
+        "q": "Kdaj pišemo s in kdaj z?",
+        "a": "S pred c, č, f, h, k, p, s, š, t (ta suhi škafec pušča), sicer z."
+      },
+      {
+        "q": "Kdaj pišemo h?",
+        "a": "Pred k in g: h krompirju, h gostom."
+      },
+      {
+        "q": "Naštej 6 sklonov z vprašalnicami.",
+        "a": "I kdo/kaj, R koga/česa, D komu/čemu, T koga/kaj, M o kom/o čem, O s kom/s čim."
+      },
+      {
+        "q": "Sklanjaj riba v dvojini.",
+        "a": "ribi, rib, ribama, ribi, o ribah, z ribama."
+      },
+      {
+        "q": "Kaj je nadpomenka? Primer.",
+        "a": "Beseda s širšim pomenom: sadje (jabolko, hruška)."
+      },
+      {
+        "q": "Ker, zato, da bi, če, kadar: kaj izražajo?",
+        "a": "Vzrok, posledico, namen, pogoj, čas."
+      },
+      {
+        "q": "Kakšnega spola so hlače, možgani, pljuča?",
+        "a": "Hlače ženski, možgani moški, pljuča srednji."
+      },
+      {
+        "q": "Kopalnic niso imeli. Kateri sklon?",
+        "a": "Rodilnik, ker je poved zanikana."
+      }
+    ],
+    "tips": [
+      "Naj vam brez zvezka na glas sklanja riba, vlak in mesto v vseh treh številih. Vsaka napaka = ponovi razdelek.",
+      "Rezultate preverite v aplikaciji: Vaja in Liga prvakov pokažeta, kaj je bilo narobe. Odprte naloge naj vam pokaže, rešitev primerjajte skupaj.",
+      "Na listu naj na pamet napiše tabelo sklonov z vprašalnicami. Mora iti v 2 minutah."
+    ]
+  },
+  "oral": [
+    {
+      "id": "o-glasovi",
+      "skill": "glasovi",
+      "question": "Kakšna je razlika med črko in glasom? Koliko jih je?",
+      "key_points": [
+        "črke pišemo, glasove izgovarjamo",
+        "25 črk, 29 glasov",
+        "črka e ima 3 glasove: ozki, široki, polglasnik"
+      ],
+      "model_answer": "Besede zapisujemo s črkami, izgovarjamo pa z glasovi. Abeceda ima 25 črk, knjižni jezik pa 29 glasov, ker nekatere črke zapišejo več glasov. Črka e ima tri glasove: ozki e v češnja, široki e v česen in polglasnik v dež."
+    },
+    {
+      "id": "o-sz",
+      "skill": "sz-kh",
+      "question": "Kdaj pišemo predlog s in kdaj z? Kdaj h in kdaj k? Daj primere.",
+      "key_points": [
+        "s pred c č f h k p s š t",
+        "z pred vsem drugim",
+        "h pred k in g, sicer k"
+      ],
+      "model_answer": "Predlog s pišemo pred nezvenečimi soglasniki c, č, f, h, k, p, s, š, t, ki si jih zapomnimo s stavkom ta suhi škafec pušča, na primer s torto. Pred vsem drugim pišemo z, na primer z gibanico. Predlog h pišemo pred k in g, na primer h krompirju, drugje k, na primer k ribam."
+    },
+    {
+      "id": "o-uv",
+      "skill": "uv-lj",
+      "question": "Razloži pravopis u/v, končnega l in j. Daj po en primer.",
+      "key_points": [
+        "vs-, vz- pišemo z v: vsak, vzgojen",
+        "končni l: angel (l), topel (u)",
+        "j na koncu: metulj, čevelj"
+      ],
+      "model_answer": "Na začetku besed pogosto slišimo u, pišemo pa v, na primer vsak in vzgojen. Pravi samoglasnik u pišemo v ubogati in poudariti. Končni l pišemo vedno, izgovorimo pa ga včasih kot l (angel), včasih kot u (topel). Pri besedah kot metulj in čevelj j slabo slišimo, a ga moramo napisati."
+    },
+    {
+      "id": "o-pomen",
+      "skill": "pomen",
+      "question": "Razloži sopomenke, protipomenke, nadpomenke, podpomenke in večpomenke.",
+      "key_points": [
+        "sopomenke: enak pomen (stena – zid)",
+        "protipomenke: nasproten (blizu – daleč)",
+        "nadpomenka širši, podpomenka ožji (sadje – jabolko)",
+        "večpomenka: več pomenov (zvezda)"
+      ],
+      "model_answer": "Sopomenke imajo enak ali skoraj enak pomen, na primer stena in zid. Protipomenke imajo nasproten pomen, na primer blizu in daleč. Nadpomenka ima širši pomen, na primer sadje, podpomenka pa ožjega, na primer jabolko. Večpomenka je beseda z več pomeni, na primer zvezda na nebu in filmska zvezda."
+    },
+    {
+      "id": "o-razmerja",
+      "skill": "razmerja",
+      "question": "Kaj izražajo vezniki ker, zato, da bi, če in kadar? Za vsakega povej poved.",
+      "key_points": [
+        "ker – vzrok",
+        "zato – posledica",
+        "da bi – namen",
+        "če – pogoj, kadar – čas"
+      ],
+      "model_answer": "Ker izraža vzrok: Ostal sem doma, ker sem bolan. Zato izraža posledico: Bolan sem, zato sem ostal doma. Da bi izraža namen: Grem v trgovino, da kupim kruh. Če izraža pogoj: Če bo lepo, gremo na izlet. Kadar izraža čas: Berem, kadar imam čas."
+    },
+    {
+      "id": "o-druzina",
+      "skill": "druzina",
+      "question": "Kaj je besedna družina? Sestavi družino besede mlad.",
+      "key_points": [
+        "isti koren + soroden pomen",
+        "mlad, mladost, mladina, mladič, mladenič, pomladiti",
+        "podobna oblika ni dovolj (slon – zaslon)"
+      ],
+      "model_answer": "Besedna družina so besede, ki imajo isti koren in soroden pomen. Družina besede mlad je mlad, mladost, mladina, mladič, mladenič, mladenka, mladinski in pomladiti. Samo podoben zapis ni dovolj: slon in zaslon nista iz iste družine."
+    },
+    {
+      "id": "o-stevilo",
+      "skill": "stevilo",
+      "question": "Katera števila ima samostalnik? Kaj so edninski in množinski samostalniki?",
+      "key_points": [
+        "ednina, dvojina, množina",
+        "edninski: samo ednina (mleko, ponos)",
+        "množinski: samo množina (hlače, škarje, pljuča)"
+      ],
+      "model_answer": "Samostalnik ima ednino, dvojino in množino: knjiga, knjigi, knjige. Edninski samostalniki imajo samo ednino, na primer mleko, zrak in ponos. Množinski samostalniki imajo samo množino, na primer hlače, škarje, vrata in pljuča. Dvojino uporabimo, kadar želimo poudariti, da sta dva."
+    },
+    {
+      "id": "o-spol",
+      "skill": "spol",
+      "question": "Kako določimo spol samostalnika? Kakšnega spola so hlače, možgani in pljuča?",
+      "key_points": [
+        "tisti / tista / tisto",
+        "množinski: tiste hlače (ž)",
+        "tisti možgani (m), tista pljuča (s)"
+      ],
+      "model_answer": "Spol določimo tako, da pred samostalnik postavimo tisti, tista ali tisto: tisti grad je moški, tista utrdba ženski, tisto obzidje srednji spol. Pri množinskih gledamo množino: tiste hlače so ženskega, tisti možgani moškega in tista pljuča srednjega spola."
+    },
+    {
+      "id": "o-skloni",
+      "skill": "sklanjanje",
+      "question": "Naštej sklone z vprašalnicami in sklanjaj vlak v ednini.",
+      "key_points": [
+        "I kdo/kaj, R koga/česa, D komu/čemu",
+        "T koga/kaj, M o kom/o čem, O s kom/s čim",
+        "vlak, vlaka, vlaku, vlak, o vlaku, z vlakom"
+      ],
+      "model_answer": "Imenovalnik se vpraša kdo ali kaj, rodilnik koga ali česa, dajalnik komu ali čemu, tožilnik koga ali kaj, mestnik o kom ali o čem in orodnik s kom ali s čim. Vlak: vlak, vlaka, vlaku, vlak, o vlaku, z vlakom."
+    },
+    {
+      "id": "o-sklon-povedi",
+      "skill": "sklon",
+      "question": "Kako določiš sklon samostalnika v povedi? Pokaži na povedi Gostom so ponudili različne jedi.",
+      "key_points": [
+        "vprašaš se s vprašalnico iz povedi",
+        "Komu so ponudili? Gostom → dajalnik",
+        "Kaj so ponudili? Jedi → tožilnik"
+      ],
+      "model_answer": "Sklon določim tako, da se po samostalniku vprašam z vprašalnico, v katero vstavim del povedi. Komu so ponudili jedi? Gostom, torej je to dajalnik. Kaj so ponudili? Jedi, torej je to tožilnik. Pri zanikanju je predmet v rodilniku."
+    },
+    {
+      "id": "o-dvojina",
+      "skill": "stevilo",
+      "question": "Kdaj uporabimo dvojino in kdaj pri parih raje množino? Kako rečemo: z dva gola?",
+      "key_points": [
+        "dvojino, ko poudarimo, da sta dva",
+        "pari: oči, noge, kolena pogosto v množini",
+        "z dvema goloma"
+      ],
+      "model_answer": "Dvojino uporabimo, kadar želimo poudariti, da sta dva: imam dva uhana, z rokama. Kadar števila ne poudarjamo, pri parih rabimo množino: oči, noge, kolena. Pravilno rečemo z dvema goloma in z dvema odgovoroma, ne z dvemi goli."
+    }
+  ]
+}

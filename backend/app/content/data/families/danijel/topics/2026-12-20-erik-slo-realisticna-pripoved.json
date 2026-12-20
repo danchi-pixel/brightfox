@@ -1,0 +1,1607 @@
+{
+  "id": "2026-12-20-erik-slo-realisticna-pripoved",
+  "version": 1,
+  "format": 2,
+  "subject": "slovene",
+  "grade": 6,
+  "title": "Slovenščina 3: realistična pripoved 📚",
+  "intro": "Tretji del za test iz slovenščine 22. 12.: Blazno resno o šoli (Desa Muck), Ananas (Bogomir Magajna) in Čudo (R. J. Palacio). Kdo, kaj, zakaj in kako to UTEMELJIŠ s podatki iz besedila.",
+  "source": "Erikovo berilo Slovenščina 6 (iRokus), str. 144–161, fotografije v mapi Slovenscina December 20 (20. 12. 2026). Neizpolnjene pisne naloge (spisi) so v Ligi prvakov kot vaja.",
+  "for": [
+    "Erik"
+  ],
+  "skills": [
+    {
+      "id": "realisticna",
+      "title": "Realistična pripoved in pripovedno besedilo"
+    },
+    {
+      "id": "muck",
+      "title": "Desa Muck: Blazno resno o šoli (zgodba in osebe)"
+    },
+    {
+      "id": "muck-odnos",
+      "title": "Kiler, Sliva in Manca: odnosi in značaji"
+    },
+    {
+      "id": "magajna",
+      "title": "Bogomir Magajna: Ananas (zgodba)"
+    },
+    {
+      "id": "prijateljstvo",
+      "title": "Ananas: prijateljstvo, solidarnost, junak"
+    },
+    {
+      "id": "palacio",
+      "title": "R. J. Palacio: Čudo – Izberi prijazno"
+    },
+    {
+      "id": "cudo-odlomki",
+      "title": "Čudo: Krvavi krik in Bivša prijatelja"
+    },
+    {
+      "id": "utemelji",
+      "title": "Utemelji s podatki iz besedila, piši zaokroženo"
+    }
+  ],
+  "learn": [
+    {
+      "title": "Kaj bo na testu",
+      "text": "Književni del testa so tri realistične pripovedi iz berila (str. 144–161): Desa Muck – Blazno resno o šoli, Bogomir Magajna – Ananas in R. J. Palacio – Čudo. Znati moraš avtorja, glavne in stranske osebe, potek dogodkov, pripovedovalca, sporočilo in znati odgovor UTEMELJITI s podatki iz besedila.",
+      "example": "Peter Lovrin je junak, ker (1) prevzame krivdo namesto Marija, (2) ga pretepejo, a ne izda prijatelja."
+    },
+    {
+      "title": "Realistična pripoved",
+      "text": "Realistična pripoved je vrsta pripovedi, ki skuša posnemati dogodke iz realnega življenja. Pripoveduje o osebah, dogodkih in krajih, ki so lahko resnični. Ni čudežnih bitij in predmetov. Junaki so pogosto otroci in mladostniki. Primeri: Nataša Konc Lorenzutti: Kam pelje pot čez polje; Primož Suhodolčan: Košarkar naj bo; Desa Muck: Blazno resno o šoli.",
+      "example": "Pravljica ima čudežni predmet, realistična pripoved ima šolo, mesto, telefon, prijatelje."
+    },
+    {
+      "title": "Tri zgodbe v enem stavku",
+      "text": "Blazno resno o šoli: Žane pred razredom pove, da je Neža njegova punca, učitelj Kiler prestreže listek in ju kaznuje z referatom, Manca pa Nežo izloči iz družbe. Ananas: v Trstu ubogi otroci vse delijo; Marijo Morel ukrade ananas, a krivdo nase prevzame prijatelj Peter Lovrin. Čudo: August z deformiranim obrazom prvič gre v šolo, spozna maksimo g. Browna, na noč čarovnic sliši, kaj o njem v resnici misli Jack.",
+      "example": "Tri sporočila: kako ravnamo drug z drugim · prijateljstvo in solidarnost · izberi prijazno."
+    },
+    {
+      "title": "Kako utemeljiš",
+      "text": "Za 5 ni dovolj napisati mnenja. Naloga »utemelji s tremi podatki« pomeni: napiši trditev in tri dejstva iz besedila, vsako v svoji povedi. Pri »zaokroženem besedilu« napiši 4–6 povedi z uvodom, jedrom in zaključkom ter pazi na pravopis (veliko začetnico, vejice pred ker, da, ki, ko).",
+      "example": "Učiteljica Sliva je prijazna. Ko Kiler pripoveduje o listku, ona molči. Spominja se, da je tudi sama pisala listke. Meni, da Kiler ni ravnal prav."
+    },
+    {
+      "title": "Kako do petice",
+      "text": "Vsak dan: 📖 Uči se → kartice → ✏️ Vaja → 🏆 Liga prvakov. Odlomke v berilu (str. 144–161) še enkrat preberi. V zvezku so ostale prazne ali slabe naloge, kjer je treba utemeljiti (Sliva prijazna, Manca, g. Browne), te vadi posebej v 🏆 in 🎤 Ustno.",
+      "example": "Odgovor v celi povedi: »Peter Lovrin je junak, ker …«, ne samo »ker je rešil Marija«."
+    }
+  ],
+  "study": {
+    "goals": [
+      {
+        "id": "g-real",
+        "skill": "realisticna",
+        "text": "Razložim realistično pripoved in naštejem tri avtorje z deli."
+      },
+      {
+        "id": "g-muck",
+        "skill": "muck",
+        "text": "Obnovim oba odlomka Blazno resno o šoli in uredim dogodke po vrsti."
+      },
+      {
+        "id": "g-muck-odnos",
+        "skill": "muck-odnos",
+        "text": "Primerjam Kilerja in Slivo ter opišem Manco s podatki iz besedila."
+      },
+      {
+        "id": "g-ananas",
+        "skill": "magajna",
+        "text": "Obnovim zgodbo Ananas in razložim, zakaj so fantje ukradli ananas."
+      },
+      {
+        "id": "g-prijatelj",
+        "skill": "prijateljstvo",
+        "text": "Utemeljim, zakaj je Peter Lovrin junak in kaj pomeni solidarnost."
+      },
+      {
+        "id": "g-cudo",
+        "skill": "palacio",
+        "text": "Povem, kdo je August, kaj je maksima g. Browna in kaj pomeni."
+      },
+      {
+        "id": "g-cudo-od",
+        "skill": "cudo-odlomki",
+        "text": "Razložim, zakaj se August in Jack razideta in kdo pripoveduje odlomke."
+      },
+      {
+        "id": "g-utemelji",
+        "skill": "utemelji",
+        "text": "Odgovor utemeljim s podatki iz besedila in napišem zaokroženo besedilo."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Pripovedno besedilo",
+        "skill": "realisticna",
+        "text": "Pripovedno besedilo prepoznamo po tem, da ima pripovedovalca, književne osebe (glavne in stranske), dogajalni čas in prostor ter zgodbo (dogodke, ki si sledijo). Napisano je v prozi (ne v verzih) in razdeljeno na odstavke, ne na prizore (prizori so v dramatiki). Pripovedovalec je lahko prvoosebni (»jaz«, npr. August v Čudu) ali tretjeosebni (pripoveduje o drugih, npr. v Blazno resno o šoli).",
+        "watch_out": [
+          {
+            "wrong": "Zgodbo pripoveduje pisateljica Desa Muck.",
+            "right": "Zgodbo pripoveduje pripovedovalec.",
+            "why": "Pisatelj zgodbo napiše, pripovedovalec jo v besedilu pripoveduje."
+          }
+        ]
+      },
+      {
+        "title": "Realistična pripoved",
+        "skill": "realisticna",
+        "text": "Realistična pripoved posnema dogodke iz realnega življenja: osebe, dogodki in kraji so lahko resnični. Zgodba se dogaja v realnem prostoru (šola, Trst, New York), dogajanje je verjetno, junaki so pogosto mladostniki, ni pravljičnih bitij ne čudežnih predmetov. Zato ne velja: »zgodbo pripoveduje pravljično bitje« in »uporabljen je čudežni predmet«.",
+        "table": {
+          "head": [
+            "avtor",
+            "delo"
+          ],
+          "rows": [
+            [
+              "Desa Muck",
+              "Blazno resno o šoli"
+            ],
+            [
+              "Bogomir Magajna",
+              "Ananas (zbirka Racko in Lija)"
+            ],
+            [
+              "R. J. Palacio",
+              "Čudo"
+            ],
+            [
+              "Nataša Konc Lorenzutti",
+              "Kam pelje pot čez polje"
+            ],
+            [
+              "Primož Suhodolčan",
+              "Košarkar naj bo"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Desa Muck in Blazno resno o šoli",
+        "skill": "muck",
+        "text": "Desa Muck (rojena 1955 v Ljubljani) je slovenska pisateljica, dramatičarka, scenaristka, igralka in publicistka. Za otroke je napisala zbirki Anica in Čudežna bolha Megi, za mladostnike Hči lune, Pod milim nebom in zbirko Blazno resno. Tretja knjiga, Blazno resno o šoli, govori o težavah najstnikov v šoli: o priljubljenosti, prijateljstvih, prvi ljubezni in nerazumevajočih učiteljih. Dogaja se na OŠ Francke Kozamurnik.",
+        "table": {
+          "head": [
+            "oseba",
+            "kdo je"
+          ],
+          "rows": [
+            [
+              "Neža",
+              "glavna oseba, Žanetova nova »punca«"
+            ],
+            [
+              "Žane",
+              "glavna oseba, strah in trepet šole"
+            ],
+            [
+              "Manca",
+              "Žanetova bivša, vodja deklet"
+            ],
+            [
+              "Kiler",
+              "učitelj zgodovine, posmehljiv"
+            ],
+            [
+              "Sliva",
+              "učiteljica, razumevajoča"
+            ],
+            [
+              "Daša, Milica, Magda, Marica",
+              "sošolke"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Srce v zmečkani kroglici papirja",
+        "skill": "muck",
+        "text": "Žane zamenja Manco z Nežo in pred razredom pove, da je Neža njegova punca. Manca Neži napiše listek z grožnjo. Žane Neži napiše listek, naj ga počaka po pouku. Neža listek zmečka v kroglico, a ji ga izpuli učitelj zgodovine Kiler. Pred razredom ga dramatično prebere (»Kdaj bo pa poroka?«), razred se smeje. Žane mu odvrne: »To vas nič ne briga!« Kiler ga pokliče pred tablo in posmehljivo ponudi »cvek«. V zbornici Kiler to pripoveduje, učiteljica Sliva pa molči. Spominja se svojih pisemc iz šole in meni, da Kiler ni ravnal prav.",
+        "examples": [
+          "Odlomek govori predvsem o listkih med poukom danes in nekoč.",
+          "Pripoveduje ga pripovedovalec (tretjeosebni)."
+        ]
+      },
+      {
+        "title": "Kako postaneš samotni otok",
+        "skill": "muck",
+        "text": "Kiler se vrne v razred in Neži in Žanetu za kazen naloži referat Slovensko šolstvo v 19. stoletju (»da se bosta zaročenca pred poroko bolje spoznala«). Med glavnim odmorom se dekleta zberejo v avli. Manca časti pico po šoli, nato Neži pred vsemi reče, da ona ni povabljena. Dekleta molčijo, Daša, Neževa najboljša prijateljica, se izgovori, da mora na stranišče, za njo še Milica in Magda. Neža ostane sama: zdaj je v klubu »Bejžmo stran, ta smotane grejo«. Začela se je vojna (spor) z Manco.",
+        "table": {
+          "head": [
+            "št.",
+            "dogodek"
+          ],
+          "rows": [
+            [
+              "1",
+              "Kiler se vrne v razred."
+            ],
+            [
+              "2",
+              "Neža in Žane dobita posebno nalogo (referat)."
+            ],
+            [
+              "3",
+              "Med odmorom se dekleta zberejo v avli."
+            ],
+            [
+              "4",
+              "Daša se Neži izogne z izgovorom."
+            ],
+            [
+              "5",
+              "Neža ostane sama."
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Kiler, Sliva in Manca",
+        "skill": "muck-odnos",
+        "text": "Učitelja se do učencev obnašata različno. KILER je posmehljiv in ponižujoč: listek prebere pred razredom, se norčuje (»Kdaj bo poroka?«, »… mogoče dva?«), kaznuje z referatom in se v zbornici hvali. SLIVA je prijazna in razumevajoča: ko Kiler pripoveduje, molči, spominja se, da je tudi sama pisala listke in ji je bilo hudo, meni, da Kiler ni storil prav, razmišlja, kako naj to pove učencem, predlaga dopisovanje med odmori ali po pošti. MANCA je Žanetova bivša; ko jo Žane zamenja z Nežo, postane ljubosumna: najprej Neži grozi z listkom, nato jo javno izloči. Je priljubljena, saj ji dekleta sledijo.",
+        "watch_out": [
+          {
+            "wrong": "Sliva je prijazna, ker razume otroke.",
+            "right": "+ trije PODATKI: molči, spominja se svojih listkov, meni, da Kiler ni ravnal prav.",
+            "why": "Utemelji = navedi dejstva iz besedila."
+          }
+        ]
+      },
+      {
+        "title": "Bogomir Magajna in Ananas",
+        "skill": "magajna",
+        "text": "Bogomir Magajna (1904 Gornje Vreme – 1963 Ljubljana) je bil slovenski pisatelj, zdravnik in urednik. Pisal je za odrasle in mladino. Kratka zgodba Ananas je iz zbirke Racko in Lija. Okvir: deček Racko stricu Jaki pove, da sta sošolca razbila šipo in valila krivdo drug na drugega. Stric reče: »Seveda se krasti ne sme in tudi laž ima kratke noge,« in pove zgodbo, ki se je zgodila v Trstu.",
+        "examples": [
+          "mrziti = zelo sovražiti · potepenec = kdor se (rad) potepa",
+          "lira = nekdanja italijanska denarna enota · stenica = zajedavec v postelji",
+          "rešta = niz sadežev na žici · blaženstvo = občutek velike sreče · brezumen = nespameten"
+        ]
+      },
+      {
+        "title": "Zgodba Ananas",
+        "skill": "magajna",
+        "text": "Na trgu v Trstu se zbirajo revni otroci vseh narodnosti, starši delajo v tovarnah in perejo perilo. Imajo pravilo: vse si DELIJO (deset stotink – kruh za tri, melone iz kanala). Marija Morela mati vsak dan pretepe. Nekega jutra ga iz postelje preženejo stenice; v pristan pripluje ladja iz Afrike in temnopolti nosač mu podari največji ananas. Marijo poje polovico, nato se premaga in drugo polovico prinese tovarišem. Ker si želijo še, Marijo branjevki ukrade ananas. Fantje zbežijo (napaka!), straža jih ujame. Nihče ne izda Marija, a poveljnik ugane. Takrat Peter Lovrin reče: »Ni kradel on. Ukradel sem jaz.« Petra pretepejo, ostali mu priberačijo tri oranže, Marijo pa mu plane okrog vratu.",
+        "watch_out": [
+          {
+            "wrong": "Usodna napaka: ukradli so ananas.",
+            "right": "Usodna napaka: začeli so bežati.",
+            "why": "Ananas bi lahko skrili med kamne in ga zvečer pojedli; tako ga stražnik ne najde."
+          }
+        ]
+      },
+      {
+        "title": "Prijateljstvo in solidarnost",
+        "skill": "prijateljstvo",
+        "text": "Rešitev rebusa je SOLIDARNOST: pripravljenost pomagati drug drugemu, se žrtvovati za skupnost. Fantje so solidarni: delijo si vse, nihče ne izda Marija, Peter se žrtvuje zanj, ker ve, da Marija doma tepejo vsak dan. Peter Lovrin je junak: (1) prevzame krivdo namesto prijatelja, (2) ga pretepejo, a ne izda resnice, (3) tiho odide in se ne pritožuje. S Bratovščino Sinjega galeba (Tone Seliškar) je skupno: žrtvujejo se za prijatelja, skrbijo drug za drugega, so solidarni.",
+        "examples": [
+          "Najbolj ustrezen citat: »Vse veličine tega sveta niso vredne toliko kot en sam dober prijatelj.« (Voltaire)",
+          "Tudi: »Prava dolžnost prijatelja je, da drži s tabo, kadar nimaš prav.« (Mark Twain) – Peter drži z Marijem, čeprav je ta kradel."
+        ]
+      },
+      {
+        "title": "Čudo: Izberi prijazno",
+        "skill": "palacio",
+        "text": "R. J. Palacio (Raquel Jaramillo Palacio, rojena 1963 v New Yorku) je ameriška pisateljica in grafična oblikovalka. Čudo je mladinski roman o Augustu Pullmanu, njegovi družini in prijateljih, njeno prvo delo. Navdih: ko je sina peljala na sladoled, je ta ob pogledu na otroka z redko prirojeno napako obraza (sindrom Treacher Collins) začel jokati. August se je rodil z deformacijo obraza, do 10. leta prestal številne operacije, do 5. razreda ga je učila mama. V odlomku Izberi prijazno je pri angleščini. Učitelj g. Browne napiše na tablo MAKSIME = PRAVILA O RESNIČNO POMEMBNIH STVAREH in septembrsko maksimo: KO MORAŠ IZBIRATI MED PRAVILNIM IN PRIJAZNIM, IZBERI PRIJAZNO.",
+        "examples": [
+          "maksima = življenjsko vodilo, slogan · moto = kratka misel na začetku knjige · citat = dobesedna navedba tujega besedila",
+          "Najpomembnejše vprašanje: KDO SMO? Na plošči ob vhodu: »Poznaj samega sebe.«",
+          "Na koncu: »Spreletelo me je, da mi bo šola všeč. Ne glede na vse.«"
+        ]
+      },
+      {
+        "title": "Krvavi krik in Bivša prijatelja",
+        "skill": "cudo-odlomki",
+        "text": "KRVAVI KRIK: na noč čarovnic se August v zadnjem trenutku preobleče v Krvavi krik (ne v Boba Fetta, kot so mislili). Pod masko ga nihče ne prepozna. V razredu sliši Juliana (Darth Sidious) in mumijo, ki se ji pozna glas Jacka Willa. Jack reče, da se ubije, če je videti kot August, in da se z njim druži samo, ker ga je prosil ravnatelj. August v solzah odide. BIVŠA PRIJATELJA: pripoveduje Jack. Ne razume, zakaj ga August ignorira; Summer mu reče samo »krvavi krik«. Zdaj se lahko druži s komerkoli, a ugotovi, da je klapa popularnih dolgočasna in da se je pravzaprav rad družil z Augustom. »Kriv pa je August.«",
+        "table": {
+          "head": [
+            "odlomek",
+            "kaj se zgodi"
+          ],
+          "rows": [
+            [
+              "1 Izberi prijazno",
+              "August gre v peti razred, spozna Jacka, Charlotte, Juliana …"
+            ],
+            [
+              "3 Krvavi krik",
+              "Otroci se za noč čarovnic našemijo v maske."
+            ],
+            [
+              "4 Bivša prijatelja",
+              "Jacku ni jasno, zakaj se ga August izogiba."
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Utemeljevanje in pisanje",
+        "skill": "utemelji",
+        "text": "Pri odgovorih na vprašanja o besedilu vedno odgovori v celi povedi in poveži z dejstvi. »Utemelji z dvema podatkoma« = dve povedi z dejstvom iz zgodbe. Zaokroženo besedilo (do 6 povedi): 1) kdo je oseba, 2) kaj se zgodi / zakaj se spremeni, 3) kako se to kaže, 4) tvoje mnenje z utemeljitvijo. Pazi: velika začetnica na začetku povedi in pri imenih, naslov knjige v narekovajih ali poševno, vejica pred ker, da, ki, ko, če.",
+        "examples": [
+          "Zgodba je verjetna: 1. dogaja se v šoli, 2. osebe so učenci in učitelji, 3. listki med poukom se dogajajo tudi danes.",
+          "Avgust v družbi ni priljubljen: sošolci se mu izogibajo, za hrbtom se igrajo »kugo«, nihče se noče družiti z njim."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "front": "Realistična pripoved",
+        "back": "posnema resnično življenje; osebe, dogodki, kraji so lahko resnični",
+        "skill": "realisticna"
+      },
+      {
+        "front": "Značilnosti realistične pripovedi",
+        "back": "realni prostor, verjetno dogajanje, mladostniki, brez čudežev",
+        "skill": "realisticna"
+      },
+      {
+        "front": "Značilnosti pripovednega besedila",
+        "back": "pripovedovalec, osebe, čas in prostor, zgodba, proza",
+        "skill": "realisticna"
+      },
+      {
+        "front": "Kdo pripoveduje zgodbo v besedilu?",
+        "back": "pripovedovalec (ne pisatelj)",
+        "skill": "realisticna"
+      },
+      {
+        "front": "Prvoosebni pripovedovalec",
+        "back": "pripoveduje »jaz« (August, Jack)",
+        "skill": "realisticna"
+      },
+      {
+        "front": "Nataša Konc Lorenzutti",
+        "back": "Kam pelje pot čez polje",
+        "skill": "realisticna"
+      },
+      {
+        "front": "Primož Suhodolčan",
+        "back": "Košarkar naj bo",
+        "skill": "realisticna"
+      },
+      {
+        "front": "Desa Muck: rojena",
+        "back": "1955 v Ljubljani",
+        "skill": "muck"
+      },
+      {
+        "front": "Desa Muck: poklici",
+        "back": "pisateljica, dramatičarka, scenaristka, igralka, publicistka",
+        "skill": "muck"
+      },
+      {
+        "front": "Desa Muck: za otroke",
+        "back": "Anica, Čudežna bolha Megi",
+        "skill": "muck"
+      },
+      {
+        "front": "Desa Muck: za mladostnike",
+        "back": "Hči lune, Pod milim nebom, Blazno resno",
+        "skill": "muck"
+      },
+      {
+        "front": "Blazno resno o šoli govori o …",
+        "back": "priljubljenosti, prijateljstvih, prvi ljubezni, nerazumevajočih učiteljih",
+        "skill": "muck"
+      },
+      {
+        "front": "Šola v Blazno resno o šoli",
+        "back": "OŠ Francke Kozamurnik",
+        "skill": "muck"
+      },
+      {
+        "front": "Glavni osebi (Blazno resno o šoli)",
+        "back": "Neža in Žane",
+        "skill": "muck"
+      },
+      {
+        "front": "Kiler",
+        "back": "učitelj zgodovine, posmehljiv",
+        "skill": "muck"
+      },
+      {
+        "front": "Sliva",
+        "back": "učiteljica, prijazna in razumevajoča",
+        "skill": "muck"
+      },
+      {
+        "front": "Manca",
+        "back": "Žanetova bivša, ljubosumna, vodja deklet",
+        "skill": "muck"
+      },
+      {
+        "front": "Daša",
+        "back": "Nežina najboljša prijateljica, ki se ji izogne",
+        "skill": "muck"
+      },
+      {
+        "front": "Kazen za Nežo in Žaneta",
+        "back": "referat Slovensko šolstvo v 19. stoletju",
+        "skill": "muck"
+      },
+      {
+        "front": "Klub, v katerem pristane Neža",
+        "back": "»Bejžmo stran, ta smotane grejo«",
+        "skill": "muck"
+      },
+      {
+        "front": "O čem govori 1. odlomek?",
+        "back": "o listkih med poukom danes in nekoč",
+        "skill": "muck"
+      },
+      {
+        "front": "»Začela se je vojna!«",
+        "back": "začel se je spor (z Manco)",
+        "skill": "muck"
+      },
+      {
+        "front": "Kaj je bilo DA? (Blazno resno)",
+        "back": "za mladino; dogajanje en dan",
+        "skill": "muck"
+      },
+      {
+        "front": "Kaj je bilo NE? (Blazno resno)",
+        "back": "ni razdeljeno na prizore, ni prevedeno",
+        "skill": "muck"
+      },
+      {
+        "front": "Sliva prijazna: 3 podatki",
+        "back": "molči; spominja se svojih listkov; meni, da Kiler ni ravnal prav",
+        "skill": "muck-odnos"
+      },
+      {
+        "front": "Kiler: kako pokaže odnos?",
+        "back": "bere listek na glas, se norčuje, kaznuje, se hvali",
+        "skill": "muck-odnos"
+      },
+      {
+        "front": "Zakaj se Manca spremeni?",
+        "back": "Žane jo zamenja z Nežo, ljubosumna je",
+        "skill": "muck-odnos"
+      },
+      {
+        "front": "Je Manca priljubljena?",
+        "back": "da, dekleta ji sledijo in ji ne nasprotujejo",
+        "skill": "muck-odnos"
+      },
+      {
+        "front": "Bogomir Magajna",
+        "back": "1904 Gornje Vreme – 1963 Ljubljana",
+        "skill": "magajna"
+      },
+      {
+        "front": "Magajna: poklici",
+        "back": "pisatelj, zdravnik, urednik",
+        "skill": "magajna"
+      },
+      {
+        "front": "Ananas je iz zbirke …",
+        "back": "Racko in Lija",
+        "skill": "magajna"
+      },
+      {
+        "front": "Kdo pripoveduje zgodbo o ananasu?",
+        "back": "stric Jaka (Racku)",
+        "skill": "magajna"
+      },
+      {
+        "front": "»… in tudi laž ima …«",
+        "back": "kratke noge",
+        "skill": "magajna"
+      },
+      {
+        "front": "Kje se dogaja Ananas?",
+        "back": "v Trstu",
+        "skill": "magajna"
+      },
+      {
+        "front": "Kako so reševali lakoto?",
+        "back": "vse so si delili (stotinke, kruh za tri, melone)",
+        "skill": "magajna"
+      },
+      {
+        "front": "Kaj je Marija pregnalo iz postelje?",
+        "back": "stenice",
+        "skill": "magajna"
+      },
+      {
+        "front": "Kdo da Mariju ananas?",
+        "back": "temnopolti nosač z ladje iz Afrike",
+        "skill": "magajna"
+      },
+      {
+        "front": "Koliko stane ananas?",
+        "back": "pet lir",
+        "skill": "magajna"
+      },
+      {
+        "front": "Kaj naredi Marijo s prvim ananasom?",
+        "back": "polovico poje, polovico prinese tovarišem",
+        "skill": "magajna"
+      },
+      {
+        "front": "Zakaj ukradejo ananas?",
+        "back": "»branjevki se ne bi poznalo«, stava",
+        "skill": "magajna"
+      },
+      {
+        "front": "Usodna napaka fantov",
+        "back": "začeli so bežati",
+        "skill": "magajna"
+      },
+      {
+        "front": "Kdo prevzame krivdo?",
+        "back": "Peter Lovrin",
+        "skill": "prijateljstvo"
+      },
+      {
+        "front": "Zakaj Peter prevzame krivdo?",
+        "back": "Marija doma tepejo vsak dan",
+        "skill": "prijateljstvo"
+      },
+      {
+        "front": "Peter je junak: 2 podatka",
+        "back": "prevzame krivdo; pretepen, a ne izda prijatelja",
+        "skill": "prijateljstvo"
+      },
+      {
+        "front": "Kaj dobi Peter od prijateljev?",
+        "back": "tri priberačene oranže; Marijo ga objame",
+        "skill": "prijateljstvo"
+      },
+      {
+        "front": "Rešitev rebusa",
+        "back": "SOLIDARNOST",
+        "skill": "prijateljstvo"
+      },
+      {
+        "front": "Solidarnost",
+        "back": "pripravljenost pomagati drug drugemu",
+        "skill": "prijateljstvo"
+      },
+      {
+        "front": "Ananas in Bratovščina Sinjega galeba",
+        "back": "žrtvujejo se, skrbijo drug za drugega, solidarni",
+        "skill": "prijateljstvo"
+      },
+      {
+        "front": "R. J. Palacio",
+        "back": "1963 New York, pisateljica in grafična oblikovalka",
+        "skill": "palacio"
+      },
+      {
+        "front": "Čudo je …",
+        "back": "mladinski roman o Augustu Pullmanu",
+        "skill": "palacio"
+      },
+      {
+        "front": "Navdih za Čudo",
+        "back": "sin je ob otroku s sindromom Treacher Collins zajokal",
+        "skill": "palacio"
+      },
+      {
+        "front": "Do 5. razreda je Augusta učila …",
+        "back": "mama (doma)",
+        "skill": "palacio"
+      },
+      {
+        "front": "Učitelj angleščine",
+        "back": "gospod Browne (g. Browne)",
+        "skill": "palacio"
+      },
+      {
+        "front": "Maksima",
+        "back": "življenjsko vodilo, slogan",
+        "skill": "palacio"
+      },
+      {
+        "front": "Moto",
+        "back": "kratka misel na začetku knjige ali poglavja",
+        "skill": "palacio"
+      },
+      {
+        "front": "Citat",
+        "back": "dobesedna navedba tujega besedila",
+        "skill": "palacio"
+      },
+      {
+        "front": "Septembrska maksima",
+        "back": "Ko moraš izbirati med pravilnim in prijaznim, izberi prijazno.",
+        "skill": "palacio"
+      },
+      {
+        "front": "Najpomembnejša stvar po g. Brownu",
+        "back": "KDO SMO? (Poznaj samega sebe.)",
+        "skill": "palacio"
+      },
+      {
+        "front": "Okrajšava za gospa Browne",
+        "back": "ga. Browne",
+        "skill": "palacio"
+      },
+      {
+        "front": "Jack (1. odlomek)",
+        "back": "zabaven, priljubljen, spravlja ljudi v smeh",
+        "skill": "palacio"
+      },
+      {
+        "front": "O čem govori Izberi prijazno?",
+        "back": "o temeljnih pravilih za življenje (maksime)",
+        "skill": "palacio"
+      },
+      {
+        "front": "Krvavi krik",
+        "back": "Augustov kostum za noč čarovnic",
+        "skill": "cudo-odlomki"
+      },
+      {
+        "front": "Kaj August sliši na noč čarovnic?",
+        "back": "Jack reče, da se ubije, če ima tak obraz kot on",
+        "skill": "cudo-odlomki"
+      },
+      {
+        "front": "Zakaj se Jack druži z Augustom (po Jacku)?",
+        "back": "ker ga je prosil ravnatelj",
+        "skill": "cudo-odlomki"
+      },
+      {
+        "front": "Kdo pripoveduje Bivša prijatelja?",
+        "back": "Jack",
+        "skill": "cudo-odlomki"
+      },
+      {
+        "front": "Kaj Jacku reče Summer?",
+        "back": "samo »krvavi krik«",
+        "skill": "cudo-odlomki"
+      },
+      {
+        "front": "Kaj Jack ugotovi?",
+        "back": "klapa popularnih ni zabavna, rad se je družil z Augustom",
+        "skill": "cudo-odlomki"
+      },
+      {
+        "front": "Vpliva igra s kugo na odnos?",
+        "back": "da, August je izločen, Jack vidi, da se nihče noče družiti z njim",
+        "skill": "cudo-odlomki"
+      },
+      {
+        "front": "Utemelji s podatki",
+        "back": "trditev + dejstva iz besedila, vsako v povedi",
+        "skill": "utemelji"
+      },
+      {
+        "front": "Zaokroženo besedilo",
+        "back": "4–6 povedi: uvod, jedro, zaključek",
+        "skill": "utemelji"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "r-def",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kaj je realistična pripoved?",
+      "options": [
+        "pripoved s čudežnimi bitji",
+        "pripoved, ki posnema dogodke iz realnega življenja",
+        "pesem o naravi",
+        "igra, razdeljena na prizore"
+      ],
+      "answer": 1,
+      "solution": "Realistična pripoved posnema **dogodke iz realnega življenja**: osebe, dogodki in kraji so lahko resnični.",
+      "skill": "realisticna"
+    },
+    {
+      "id": "r-pripovedovalec",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kdo v odlomku Blazno resno o šoli pripoveduje zgodbo?",
+      "options": [
+        "pisateljica Desa Muck",
+        "pripovedovalec",
+        "učiteljica Sliva"
+      ],
+      "answer": 1,
+      "solution": "**Pripovedovalec**. Pisateljica Desa Muck je zgodbo napisala, v besedilu pa jo pripoveduje pripovedovalec.",
+      "skill": "realisticna"
+    },
+    {
+      "id": "r-muck-roj",
+      "level": 1,
+      "kind": "number",
+      "prompt": "Katerega leta je bila rojena Desa Muck?",
+      "answer": 1955,
+      "solution": "Desa Muck je bila rojena **1955** v Ljubljani.",
+      "skill": "muck"
+    },
+    {
+      "id": "r-glavni",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kdo sta glavni književni osebi v odlomkih Blazno resno o šoli?",
+      "options": [
+        "Neža in Žane",
+        "Kiler in Sliva",
+        "Manca in Daša",
+        "Neža in Manca"
+      ],
+      "answer": 0,
+      "solution": "**Neža in Žane**. Kiler, Sliva, Manca in Daša so stranske osebe.",
+      "skill": "muck"
+    },
+    {
+      "id": "r-kiler",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kdo je Kiler?",
+      "options": [
+        "Žanetov prijatelj",
+        "ravnatelj",
+        "učitelj zgodovine",
+        "Mancin brat"
+      ],
+      "answer": 2,
+      "solution": "Kiler je **učitelj zgodovine**.",
+      "skill": "muck"
+    },
+    {
+      "id": "r-magajna-zbirka",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "V kateri zbirki je kratka zgodba Ananas?",
+      "options": [
+        "Blazno resno",
+        "Racko in Lija",
+        "Anica",
+        "Bratovščina Sinjega galeba"
+      ],
+      "answer": 1,
+      "solution": "V zbirki **Racko in Lija**.",
+      "skill": "magajna"
+    },
+    {
+      "id": "r-trst",
+      "level": 1,
+      "kind": "text",
+      "prompt": "V katerem mestu se dogaja zgodba Ananas?",
+      "answer": "Trst",
+      "accept": [
+        "v Trstu",
+        "trst"
+      ],
+      "solution": "V **Trstu**.",
+      "skill": "magajna"
+    },
+    {
+      "id": "r-peter",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kdo prevzame krivdo za ukraden ananas?",
+      "options": [
+        "Marijo Morel",
+        "Racko",
+        "Peter Lovrin",
+        "stric Jaka"
+      ],
+      "answer": 2,
+      "solution": "**Peter Lovrin**: »Ni kradel on, ne, ni. Ukradel sem jaz.«",
+      "skill": "prijateljstvo"
+    },
+    {
+      "id": "r-rebus",
+      "level": 1,
+      "kind": "text",
+      "prompt": "Rešitev rebusa pri zgodbi Ananas je beseda, ki pomeni pripravljenost pomagati drug drugemu. Katera?",
+      "answer": "solidarnost",
+      "solution": "**solidarnost**",
+      "skill": "prijateljstvo"
+    },
+    {
+      "id": "r-august",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kdo je glavna oseba romana Čudo?",
+      "options": [
+        "August Pullman",
+        "gospod Browne",
+        "Jack Will",
+        "Julian"
+      ],
+      "answer": 0,
+      "solution": "**August Pullman** (Auggie).",
+      "skill": "palacio"
+    },
+    {
+      "id": "r-maksima-pomen",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "Kaj je maksima?",
+      "options": [
+        "kratka misel na začetku knjige",
+        "dobesedna navedba tujega besedila",
+        "življenjsko vodilo, slogan",
+        "pisna predstavitev razmišljanja"
+      ],
+      "answer": 2,
+      "solution": "Maksima je **življenjsko vodilo, slogan** – pravilo o resnično pomembnih stvareh.",
+      "skill": "palacio"
+    },
+    {
+      "id": "r-krvavi",
+      "level": 1,
+      "kind": "choice",
+      "prompt": "V kaj se August našemi za noč čarovnic?",
+      "options": [
+        "Boba Fetta",
+        "Krvavi krik",
+        "mumijo",
+        "Dartha Sidiousa"
+      ],
+      "answer": 1,
+      "solution": "V **Krvavi krik** (ne v Boba Fetta, kot so mislili sošolci).",
+      "skill": "cudo-odlomki"
+    },
+    {
+      "id": "r-znacilnosti",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kaj NE velja za realistično pripoved?",
+      "options": [
+        "Zgodba se dogaja v realnem prostoru.",
+        "Dogajanje je verjetno.",
+        "Junaki so mladostniki.",
+        "Uporabljen je čudežni predmet."
+      ],
+      "answer": 3,
+      "solution": "**Uporabljen je čudežni predmet** – to velja za pravljico. Realistična pripoved ima realni prostor, verjetno dogajanje in pogosto mladostnike.",
+      "skill": "realisticna"
+    },
+    {
+      "id": "r-avtor-delo",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kateri par avtor – delo je PRAVILEN?",
+      "options": [
+        "Desa Muck – Kam pelje pot čez polje",
+        "Primož Suhodolčan – Košarkar naj bo",
+        "Bogomir Magajna – Čudo",
+        "R. J. Palacio – Ananas"
+      ],
+      "answer": 1,
+      "solution": "**Primož Suhodolčan – Košarkar naj bo.** Kam pelje pot čez polje je napisala Nataša Konc Lorenzutti, Čudo R. J. Palacio, Ananas Bogomir Magajna.",
+      "skill": "realisticna"
+    },
+    {
+      "id": "r-muck-o-cem",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "O čem predvsem govori odlomek Srce v zmečkani kroglici papirja?",
+      "options": [
+        "o Kilerjevem kaznovanju Žaneta",
+        "o listkih med poukom danes in nekoč",
+        "o Nežinem doživljanju sramu",
+        "o Žanetovi neposrednosti"
+      ],
+      "answer": 1,
+      "solution": "**O listkih med poukom danes in nekoč** (Kiler prestreže Nežin listek, Sliva se spominja svojih).",
+      "skill": "muck"
+    },
+    {
+      "id": "r-muck-zane",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kaj Žane odgovori Kilerju, ko ta prebere listek?",
+      "options": [
+        "»To vas nič ne briga! Saj ne boste povabljeni!«",
+        "»Oprostite, ne bo se ponovilo.«",
+        "»Neža je kriva.«",
+        "»… mogoče dva?«"
+      ],
+      "answer": 0,
+      "solution": "»**To vas nič ne briga! Saj ne boste povabljeni!**«",
+      "skill": "muck"
+    },
+    {
+      "id": "r-muck-referat",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Kakšno kazen dobita Neža in Žane? Napiši naslov referata.",
+      "answer": "Slovensko šolstvo v 19. stoletju",
+      "accept": [
+        "slovensko šolstvo v 19. stoletju",
+        "Slovensko šolstvo v 19 stoletju",
+        "referat Slovensko šolstvo v 19. stoletju"
+      ],
+      "solution": "Referat **Slovensko šolstvo v 19. stoletju**.",
+      "skill": "muck"
+    },
+    {
+      "id": "r-muck-pica",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kako Manca izloči Nežo?",
+      "options": [
+        "Napiše ji grozilno pismo.",
+        "Pove Kilerju.",
+        "Vse povabi na pico, Neže pa ne.",
+        "Ji ukrade torbo."
+      ],
+      "answer": 2,
+      "solution": "Manca časti pico in pred vsemi reče, da **Neža ni povabljena**. Dekleta molčijo in odidejo.",
+      "skill": "muck"
+    },
+    {
+      "id": "r-muck-dasa",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kako se Neži izogne Daša?",
+      "options": [
+        "Reče, da je bolna.",
+        "Reče, da mora na stranišče.",
+        "Odide domov.",
+        "Gre k učiteljici."
+      ],
+      "answer": 1,
+      "solution": "Daša reče: »**Babe, na skret moram!**« (mora na stranišče).",
+      "skill": "muck"
+    },
+    {
+      "id": "r-muck-red",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kateri dogodek je PRVI v odlomku Kako postaneš samotni otok?",
+      "options": [
+        "Neža ostane sama.",
+        "Med odmorom se dekleta zberejo v avli.",
+        "Daša se Neži izogne z izgovorom.",
+        "Kiler se vrne v razred."
+      ],
+      "answer": 3,
+      "solution": "Najprej se **Kiler vrne v razred** in naloži referat. Sledijo: dekleta v avli, Daša se izogne, Neža ostane sama.",
+      "skill": "muck"
+    },
+    {
+      "id": "r-muck-dane",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Katera trditev je PRAVILNA za odlomek Blazno resno o šoli?",
+      "options": [
+        "Besedilo je razdeljeno na prizore.",
+        "Besedilo je prevedeno.",
+        "Dogajanje poteka en dan.",
+        "Knjiga je namenjena odraslim."
+      ],
+      "answer": 2,
+      "solution": "**Dogajanje poteka en dan.** Knjiga je za mladino, ni prevedena (avtorica je Slovenka) in ni razdeljena na prizore.",
+      "skill": "muck"
+    },
+    {
+      "id": "r-vojna",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Neža je vedela. Vojna! Začela se je vojna! Kaj pomeni podčrtani del?",
+      "options": [
+        "Začel se je spor med Nežo in Manco.",
+        "V mestu je izbruhnila vojna.",
+        "Začela se je ura zgodovine.",
+        "Začel se je odmor."
+      ],
+      "answer": 0,
+      "solution": "Začel se je **spor, prepir** med Nežo in Manco (ne prava vojna).",
+      "skill": "muck"
+    },
+    {
+      "id": "r-sliva",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kateri podatek kaže, da je učiteljica Sliva prijazna?",
+      "options": [
+        "Je učiteljica zgodovine.",
+        "Meni, da Kiler ni storil prav, ko je listek prebral na glas.",
+        "Kaznuje Nežo z referatom.",
+        "Se smeji Kilerjevi zgodbi."
+      ],
+      "answer": 1,
+      "solution": "**Meni, da Kiler ni storil prav, ko je listek prebral na glas.** To je podatek iz besedila. Spominja se tudi svojih pisemc in molči, ko se drugi smejijo.",
+      "skill": "muck-odnos"
+    },
+    {
+      "id": "r-kiler-odnos",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kakšen je Kilerjev odnos do učencev?",
+      "options": [
+        "prijazen in razumevajoč",
+        "nezainteresiran",
+        "posmehljiv in ponižujoč",
+        "prestrašen"
+      ],
+      "answer": 2,
+      "solution": "**Posmehljiv in ponižujoč**: listek prebere pred razredom, se norčuje in kaznuje.",
+      "skill": "muck-odnos"
+    },
+    {
+      "id": "r-ananas-lakota",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kako so mestni otroci reševali stisko z lakoto?",
+      "options": [
+        "Vse so si delili.",
+        "Delali so v tovarni.",
+        "Prosili so mornarje za službo.",
+        "Vsak je skrbel samo zase."
+      ],
+      "answer": 0,
+      "solution": "**Vse so si delili**: za stotinke so kupili kruh za tri, delili so melone, ki so padle v kanal.",
+      "skill": "magajna"
+    },
+    {
+      "id": "r-stenice",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Kaj je Marija Morela tisto jutro pregnalo iz postelje?",
+      "answer": "stenice",
+      "accept": [
+        "Stenice",
+        "stenica"
+      ],
+      "solution": "**Stenice** (zajedavci v postelji). Splazil se je s podstrešja že ob petih.",
+      "skill": "magajna"
+    },
+    {
+      "id": "r-zamorec",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kaj si je Marijo mislil o nosaču, ki mu je dal ananas?",
+      "options": [
+        "da je bogataš",
+        "da je tako dober ali pa je znorel",
+        "da je stražnik",
+        "da ga pozna"
+      ],
+      "answer": 1,
+      "solution": "Da je **tako dober ali pa je znorel**.",
+      "skill": "magajna"
+    },
+    {
+      "id": "r-polovica",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kaj Marijo naredi s podarjenim ananasom?",
+      "options": [
+        "Ga proda.",
+        "Ga nese materi.",
+        "Polovico poje, polovico prinese tovarišem.",
+        "Vsega poje sam."
+      ],
+      "answer": 2,
+      "solution": "**Polovico poje, drugo polovico z vso silo odtrga od ust in jo prinese tovarišem.** Pomisli, da ni prav, da ga poje sam.",
+      "skill": "magajna"
+    },
+    {
+      "id": "r-zakaj-kradli",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Zakaj so se otroci odločili, da branjevki izmaknejo ananas?",
+      "options": [
+        "Mislili so, da se ji ne bo poznalo, ker jih ima toliko.",
+        "Branjevka jim je dovolila.",
+        "Bili so jezni nanjo.",
+        "Ukazal jim je stric Jaka."
+      ],
+      "answer": 0,
+      "solution": "Mislili so, da se **branjevki ne bi nič poznalo, ker jih ima toliko**; Marijo in Peter sta tudi stavila.",
+      "skill": "magajna"
+    },
+    {
+      "id": "r-napaka",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Katera napaka je bila usodna za fante?",
+      "options": [
+        "Kradli so podnevi.",
+        "Kradli so pri stojnici.",
+        "Marijo je ananas pojedel.",
+        "Začeli so bežati."
+      ],
+      "answer": 3,
+      "solution": "**Začeli so bežati.** Ananas bi lahko skrili med kamne in ga zvečer pojedli, potem ga straža ne najde.",
+      "skill": "magajna"
+    },
+    {
+      "id": "r-zakaj-peter",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Zakaj je Peter Lovrin prevzel krivdo?",
+      "options": [
+        "Ker je res kradel.",
+        "Ker Marija doma tepejo vsak dan in je majhen.",
+        "Ker je hotel dobiti oranže.",
+        "Ker ga je stražnik prisilil."
+      ],
+      "answer": 1,
+      "solution": "Ker **Marija doma tepejo vsak dan**, na policiji pa bi ga pretepli do krvi; »tako majhen je ta prijateljček moj«.",
+      "skill": "prijateljstvo"
+    },
+    {
+      "id": "r-citat",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kateri citat najbolje opiše druščino prijateljev iz zgodbe Ananas?",
+      "options": [
+        "Vse veličine tega sveta niso vredne toliko kot en sam dober prijatelj.",
+        "Pravi prijatelj je tisti, ki pride, ko so vsi drugi odšli.",
+        "Denar je sveta vladar.",
+        "Vsak je svoje sreče kovač."
+      ],
+      "answer": 0,
+      "solution": "Najbolj se ujema: »**Vse veličine tega sveta niso vredne toliko kot en sam dober prijatelj.**« (Voltaire). Utemeljiš ga lahko tudi drugače (Mark Twain).",
+      "skill": "prijateljstvo"
+    },
+    {
+      "id": "r-bratovscina",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kaj imata skupnega Bratovščina Sinjega galeba in skupina fantov iz Ananasa?",
+      "options": [
+        "Sodelujejo zaradi osebnih koristi.",
+        "Cilj njihovega druženja je zabava.",
+        "Žrtvujejo se za prijatelja in so solidarni.",
+        "Hočejo popraviti pretekle napake."
+      ],
+      "answer": 2,
+      "solution": "**Žrtvujejo se za prijatelja, skrbijo drug za drugega in so solidarni.**",
+      "skill": "prijateljstvo"
+    },
+    {
+      "id": "r-palacio",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Kdo je R. J. Palacio?",
+      "options": [
+        "slovenska pisateljica in igralka",
+        "angleški učitelj",
+        "ameriški zdravnik",
+        "ameriška pisateljica in grafična oblikovalka"
+      ],
+      "answer": 3,
+      "solution": "**Ameriška pisateljica in grafična oblikovalka**, rojena 1963 v New Yorku. Čudo je njeno prvo delo.",
+      "skill": "palacio"
+    },
+    {
+      "id": "r-cudo-o-cem",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "O čem predvsem govori odlomek Izberi prijazno?",
+      "options": [
+        "o Augustovih občutkih na prvi šolski dan",
+        "o temeljnih pravilih za življenje, o katerih govorijo z g. Brownom",
+        "o vzdušju na šoli",
+        "o Augustovih novih sošolcih"
+      ],
+      "answer": 1,
+      "solution": "**O temeljnih pravilih za življenje (maksimah), o katerih se pogovarjajo z g. Brownom.**",
+      "skill": "palacio"
+    },
+    {
+      "id": "r-browne-okr",
+      "level": 2,
+      "kind": "text",
+      "prompt": "Gospod Browne = g. Browne. Napiši okrajšavo: gospa Browne",
+      "answer": "ga. Browne",
+      "accept": [
+        "ga.",
+        "ga. browne",
+        "ga Browne"
+      ],
+      "solution": "**ga. Browne**",
+      "skill": "palacio"
+    },
+    {
+      "id": "r-jack-vrsta",
+      "level": 2,
+      "kind": "choice",
+      "prompt": "Zabaven, bister, prijazen … Kako se vprašamo po teh besedah in v katero besedno vrsto spadajo?",
+      "options": [
+        "kakšen? – pridevnik",
+        "kdo? – samostalnik",
+        "kaj dela? – glagol",
+        "čigav? – zaimek"
+      ],
+      "answer": 0,
+      "solution": "**Kakšen? – pridevnik** (lastnostni).",
+      "skill": "palacio"
+    },
+    {
+      "id": "r-real-trditve",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Katera trditev velja za realistično pripoved?",
+      "options": [
+        "Zgodbo pripoveduje pravljično bitje.",
+        "Uporabljen je čudežni predmet.",
+        "Književni junaki so mladostniki.",
+        "Dogaja se v izmišljenem čarobnem svetu."
+      ],
+      "answer": 2,
+      "solution": "**Književni junaki so pogosto mladostniki** in dogajanje je verjetno. Pravljično bitje in čudežni predmet sta značilna za pravljico.",
+      "skill": "realisticna"
+    },
+    {
+      "id": "r-bivsa-pripoveduje",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Kdo je glavna oseba in pripovedovalec odlomka Bivša prijatelja?",
+      "options": [
+        "August",
+        "Jack",
+        "Summer",
+        "Julian"
+      ],
+      "answer": 1,
+      "solution": "**Jack** (prvoosebni pripovedovalec): »Veste, v šoli imam kup drugih prijateljev.«",
+      "skill": "cudo-odlomki"
+    },
+    {
+      "id": "r-kuga",
+      "level": 3,
+      "kind": "choice",
+      "prompt": "Ali igra s »kugo« vpliva na odnos med Augustom in Jackom?",
+      "options": [
+        "Da, pokaže, kako izločen je August.",
+        "Ne, na odnos ne vpliva.",
+        "Ne, za kugo nihče ne ve."
+      ],
+      "answer": 0,
+      "solution": "**Da.** Jack ugotovi, da se Augusta nihče ne dotakne in se nihče noče družiti z njim; ko se Jack odmakne od Augusta, ga drugi sprejmejo, a se zave, da se je rad družil z Augustom.",
+      "skill": "cudo-odlomki"
+    }
+  ],
+  "challenge": [
+    {
+      "id": "c-r-tri",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Naštej tri značilnosti, po katerih prepoznaš pripovedno besedilo, in tri, ki veljajo za realistično pripoved.",
+      "solution": "Pripovedno besedilo: **pripovedovalec, književne osebe, dogajalni čas in prostor, zgodba, proza**. Realistična pripoved: **realni prostor, verjetno dogajanje, junaki pogosto mladostniki, ni čudežnih bitij in predmetov**.",
+      "skill": "realisticna"
+    },
+    {
+      "id": "c-r-verjetno",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Ali je zgodba Blazno resno o šoli verjetna? Utemelji s tremi podatki iz besedila.",
+      "solution": "Da. 1) Zgodba se dogaja **v šoli** (OŠ Francke Kozamurnik). 2) Osebe so **učenci in učitelji**, kot jih poznamo. 3) **Listki med poukom**, zaljubljenost in izločanje iz družbe se dogajajo tudi danes (omenjeni so celo mobilni telefoni).",
+      "skill": "realisticna"
+    },
+    {
+      "id": "c-r-sliva3",
+      "level": 3,
+      "kind": "open",
+      "prompt": "S tremi podatki iz besedila utemelji, da je učiteljica Sliva prijazna.",
+      "solution": "1) Ko Kiler v zbornici pripoveduje o listku, **Sliva molči** (ne smeji se). 2) **Spominja se, da je tudi sama pisala listke** in kako jo je bilo strah. 3) Misli, da **Kiler ni storil prav**, ker je listek prebral na glas; razmišlja, kako naj to pove učencem, in predlaga dopisovanje med odmori.",
+      "skill": "muck-odnos"
+    },
+    {
+      "id": "c-r-ucitelja",
+      "level": 3,
+      "kind": "open",
+      "prompt": "V največ šestih povedih predstavi učitelja z OŠ Francke Kozamurnik: kakšen je odnos vsakega do učencev in kako ga pokaže.",
+      "solution": "Primer: Na šoli poučujeta Kiler in Sliva. **Kiler** je posmehljiv in ponižujoč. Nežin listek prebere pred razredom, se norčuje iz Žaneta in ju kaznuje z referatom. **Sliva** je prijazna in razumevajoča. Ko Kiler pripoveduje, molči in se spominja svojih listkov. Meni, da Kiler ni ravnal prav.",
+      "skill": "muck-odnos"
+    },
+    {
+      "id": "c-r-manca",
+      "level": 3,
+      "kind": "open",
+      "prompt": "V največ šestih povedih napiši: kdo je Manca, zakaj se njeno vedenje spremeni, kako se to kaže in ali je priljubljena.",
+      "solution": "Manca je **Žanetova bivša punca** in sošolka Neže. Ko jo **Žane zamenja z Nežo**, postane ljubosumna. Najprej Neži **napiše grozilni listek**, nato jo **pred dekleti izloči**, ko vse povabi na pico, Neže pa ne. Manca je **priljubljena**, saj ji dekleta sledijo: nobena se ne postavi na Nežino stran, Daša, Milica in Magda odidejo.",
+      "skill": "muck-odnos"
+    },
+    {
+      "id": "c-r-red",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Uredi dogodke (1–5): Med odmorom se dekleta zberejo v avli. Neža in Žane dobita posebno nalogo. Neža ostane sama. Daša se Neži izogne z izgovorom. Kiler se vrne v razred.",
+      "solution": "1 **Kiler se vrne v razred.** 2 **Neža in Žane dobita posebno nalogo.** 3 **Dekleta se zberejo v avli.** 4 **Daša se izogne z izgovorom.** 5 **Neža ostane sama.**",
+      "skill": "muck"
+    },
+    {
+      "id": "c-r-junak",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Trditev »Peter Lovrin je junak« utemelji z dvema podatkoma iz besedila.",
+      "solution": "1) **Prevzame krivdo** za ukraden ananas, čeprav ga ni ukradel (»Ukradel sem jaz.«), ker ve, da Marija doma tepejo. 2) **Pretepejo ga** in mu zagrozijo s poboljševalnico, a **ne izda prijatelja** in tiho odide k tovarišem.",
+      "skill": "prijateljstvo"
+    },
+    {
+      "id": "c-r-marijo-boj",
+      "level": 3,
+      "kind": "open",
+      "prompt": "»V mladi duši se je vnel boj.« Kakšen boj se je vnel v Mariju in kako se je končal?",
+      "solution": "Boj med **lakoto/željo, da poje vse sam**, in **pravilom, da si vse delijo** s prijatelji. Marijo je zmagal: **z vso silo je odtrgal sad od ust** in drugo polovico prinesel tovarišem (»Ni prav, da ga pojem sam,« pomisli.).",
+      "skill": "prijateljstvo"
+    },
+    {
+      "id": "c-r-mati",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Zakaj Marijo ananasa ni nesel materi? Kaj izvemo o njegovem življenju doma?",
+      "solution": "Mati ga **vsak dan pretepe** in ga **mrzi** zaradi očeta (Marijo je nezakonski otrok). Pomisli, da ga mati samo tepe: ananas proda, on pa ne dobi niti lepe besede.",
+      "skill": "magajna"
+    },
+    {
+      "id": "c-r-stric",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Zakaj stric Jaka Racku pove zgodbo o ananasu? Kaj je sporočilo?",
+      "solution": "Racko pove, da sta sošolca razbila šipo in valila **krivdo drug na drugega**. Stric mu pokaže nasprotje: pravi prijatelj **prevzame krivdo nase** in se **žrtvuje** za drugega. »Krasti se ne sme in laž ima kratke noge«, a pomembno je razumeti **prijateljstvo in solidarnost**.",
+      "skill": "prijateljstvo"
+    },
+    {
+      "id": "c-r-ananas-red",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Uredi dogodke: Peter prevzame krivdo · Marijo dobi ananas od nosača · fantje zbežijo in jih ujame straža · Marijo ukrade ananas branjevki · Marijo prinese pol ananasa tovarišem.",
+      "solution": "1 Marijo **dobi ananas** od nosača. 2 **Prinese pol** tovarišem. 3 **Ukrade ananas** branjevki. 4 Fantje **zbežijo, straža jih ujame**. 5 **Peter prevzame krivdo**.",
+      "skill": "magajna"
+    },
+    {
+      "id": "c-r-maksima",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Septembrska maksima g. Browna se glasi KO MORAŠ IZBIRATI MED PRAVILNIM IN PRIJAZNIM, IZBERI PRIJAZNO. Razloži jo s svojimi besedami in napiši situacijo, v kateri ti lahko koristi.",
+      "solution": "Pomen: včasih imaš **prav**, a je **pomembneje biti prijazen** do drugega. Primer: sošolec pri igri naredi napako in se vsi smejijo; lahko ga popraviš pred vsemi (pravilno) ali mu pomagaš in ga potolažiš (prijazno). Izberi prijazno.",
+      "skill": "palacio"
+    },
+    {
+      "id": "c-r-browne",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Predstavi dve značajski lastnosti g. Browna in ju utemelji s podatkoma iz besedila. Odgovori v povedih.",
+      "solution": "Npr.: G. Browne je **zabaven/duhovit**: ko Jack reče, da so tu, da se naučijo angleščine, se pošali »O, ja, to tudi!«. Je **spodbuden in prijazen**: učencem da maksime za življenje in jim reče, naj si izmislijo svojo; učenci mu jih pošiljajo še leta pozneje.",
+      "skill": "palacio"
+    },
+    {
+      "id": "c-r-august-obcutki",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Kateri stavek pove Augustove občutke pri uri angleščine? Kakšni so ti občutki na začetku in na koncu odlomka?",
+      "solution": "Na začetku je **negotov in osamljen**: sede najbolj zadaj, ne pogleda kvišku, k njemu pride samo Jack. Na koncu: »**Ko sem prepisoval septembrsko maksimo gospoda Browna, me je nenadoma spreletelo, da mi bo šola všeč. Ne glede na vse.**« – je poln upanja.",
+      "skill": "palacio"
+    },
+    {
+      "id": "c-r-krvavi",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Zakaj se August v odlomku Krvavi krik razjoče in odide iz razreda?",
+      "solution": "Pod masko ga nihče ne prepozna, zato sliši, kaj sošolci v resnici mislijo. **Jack** (mumija), ki ga je imel za prijatelja, reče, da bi se **ubil**, če ima tak obraz kot August, in da se z njim **druži samo, ker ga je prosil ravnatelj**. August se počuti izdanega.",
+      "skill": "cudo-odlomki"
+    },
+    {
+      "id": "c-r-jack",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Kaj o Jacku izvemo v odlomku Bivša prijatelja? Ali se tvoje mnenje o njem spremeni glede na prvi odlomek?",
+      "solution": "Jack ne ve, zakaj ga August ignorira (ne ve, da je slišal njegove besede). Najprej je užaljen in pravi, da mu je vseeno. Nato prizna, da je **klapa popularnih dolgočasna** in da se je **pravzaprav rad družil z Augustom**. V 1. odlomku je bil zabaven in priljubljen; zdaj vidimo, da je naredil napako, a ima rad Augusta.",
+      "skill": "cudo-odlomki"
+    },
+    {
+      "id": "c-r-odlomki",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Pripiši dogodke odlomkom 1 (Izberi prijazno), 3 (Krvavi krik), 4 (Bivša prijatelja): Jacku ni jasno, zakaj se ga August izogiba. · Otroci se za noč čarovnic našemijo v maske. · August gre v peti razred in spozna Jacka, Charlotte in Juliana.",
+      "solution": "Odlomek 1: **August gre v peti razred in spozna sošolce.** Odlomek 3: **otroci se za noč čarovnic našemijo.** Odlomek 4: **Jacku ni jasno, zakaj se ga August izogiba.**",
+      "skill": "cudo-odlomki"
+    },
+    {
+      "id": "c-r-august-sprememba",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Kaj o Augustu izveš iz besedila? Napiši: zakaj se njegovo navdušenje spremeni, kako se to kaže in ali je v družbi priljubljen.",
+      "solution": "Navdušenje se spremeni, ker na noč čarovnic **sliši Jacka, ki o njem grdo govori**. To se kaže tako, da **odide v solzah**, nato **Jacka ignorira**. V družbi **ni priljubljen**: sošolci se mu izogibajo, za hrbtom se igrajo »kugo«, nihče ne govori z njim razen Summer.",
+      "skill": "cudo-odlomki"
+    },
+    {
+      "id": "c-r-primerjaj",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Primerjaj Nežo (Blazno resno o šoli) in Augusta (Čudo): v čem sta si podobna?",
+      "solution": "Oba **ostaneta sama** in sta **izločena iz družbe**: Nežo izloči Manca in dekleta odidejo, Augusta pa izdá Jack in sošolci se mu izogibajo. Oba boli, da se jima obrne **prijatelj** (Daša, Jack). Obe zgodbi sta **realistični pripovedi** o odnosih v šoli.",
+      "skill": "utemelji"
+    },
+    {
+      "id": "c-r-spis",
+      "level": 3,
+      "kind": "open",
+      "prompt": "Napiši kratek spis (do 8 povedi) z naslovom Srečanje z Marijem Morelom: kako ga srečaš, kako vzpostavita stik, kaj ti pove o svojem življenju in kako ga potolažiš. Razdeli na odstavke.",
+      "solution": "Preveri: **naslov**, **3 odstavki** (uvod: kje/kako ga srečaš · jedro: Marijo pripoveduje o Trstu, materi, ki ga tepe, prijateljih, ananasu in Petru · zaključek: kako ga potolažiš), **podatki iz zgodbe so pravilni**, **velika začetnica, vejice pred ker/da/ki/ko**. Starš oceni 0–4 točke.",
+      "skill": "utemelji"
+    }
+  ],
+  "parent": {
+    "school_method": "Slovenščina 6, berilo (iRokus), str. 144–161: realistična pripoved. Desa Muck: Blazno resno o šoli (Srce v zmečkani kroglici papirja, Kako postaneš samotni otok), Bogomir Magajna: Ananas, R. J. Palacio: Čudo (Izberi prijazno, Krvavi krik, Bivša prijatelja). Na testu: vprašanja izbirnega tipa, DA/NE, vrstni red dogodkov, glavne in stranske osebe ter odgovori, ki jih je treba UTEMELJITI s podatki iz besedila, in krajše zaokroženo besedilo.",
+    "typical_mistakes": [
+      "»Zgodbo pripoveduje pisateljica« → pripoveduje pripovedovalec.",
+      "Utemeljitev brez podatkov iz besedila (»ker razume otroke«).",
+      "Usodna napaka fantov ni kraja, ampak to, da so začeli bežati.",
+      "Kratki odgovori brez cele povedi (v zvezku npr. »Zato ker …« brez osebka).",
+      "Zamenja, kdo pripoveduje: August (1., 3. odlomek), Jack (4. odlomek)."
+    ],
+    "car_questions": [
+      {
+        "q": "Kaj je realistična pripoved? Trije avtorji z deli?",
+        "a": "Posnema resnično življenje. Desa Muck – Blazno resno o šoli, Magajna – Ananas, Palacio – Čudo (tudi Suhodolčan – Košarkar naj bo)."
+      },
+      {
+        "q": "Kdo sta Kiler in Sliva?",
+        "a": "Kiler – posmehljiv učitelj zgodovine; Sliva – prijazna, razumevajoča učiteljica."
+      },
+      {
+        "q": "Kako Manca izloči Nežo?",
+        "a": "Vse povabi na pico, Neže pa ne; dekleta odidejo."
+      },
+      {
+        "q": "Kaj Marijo naredi s prvim ananasom?",
+        "a": "Polovico poje, polovico prinese tovarišem."
+      },
+      {
+        "q": "Zakaj je Peter Lovrin junak?",
+        "a": "Prevzame krivdo, ker Marija doma tepejo; pretepejo ga, a ne izda prijatelja."
+      },
+      {
+        "q": "Kaj je maksima? Septembrska maksima?",
+        "a": "Življenjsko vodilo. Ko moraš izbirati med pravilnim in prijaznim, izberi prijazno."
+      },
+      {
+        "q": "Zakaj se August razjoče na noč čarovnic?",
+        "a": "Sliši Jacka reči, da se ubije, če ima tak obraz kot on, in da se z njim druži, ker ga je prosil ravnatelj."
+      },
+      {
+        "q": "Kaj Jack ugotovi na koncu?",
+        "a": "Da je klapa popularnih dolgočasna in da se je rad družil z Augustom."
+      }
+    ],
+    "tips": [
+      "Erik naj vam vsako zgodbo obnovi v 5 povedih brez berila. Če ne gre, naj odlomek še enkrat prebere (str. 144–161).",
+      "Odprte naloge v Ligi prvakov naj napiše na papir; preverite jih z rešitvijo v aplikaciji in jih ocenite.",
+      "Pri »utemelji« zahtevajte vsaj dva konkretna dogodka iz zgodbe, ne mnenja."
+    ]
+  },
+  "oral": [
+    {
+      "id": "o-r-real",
+      "skill": "realisticna",
+      "question": "Kaj je realistična pripoved? Naštej značilnosti in tri primere.",
+      "key_points": [
+        "posnema realno življenje, bi bilo lahko resnično",
+        "realni prostor, verjetno dogajanje, mladostniki, brez čudežev",
+        "Muck – Blazno resno o šoli, Magajna – Ananas, Palacio – Čudo"
+      ],
+      "model_answer": "Realistična pripoved je pripoved, ki posnema dogodke iz realnega življenja. Osebe, dogodki in kraji so lahko resnični. Dogaja se v realnem prostoru, dogajanje je verjetno, junaki so pogosto mladostniki in ni čudežnih bitij ali predmetov. Primeri so Blazno resno o šoli Dese Muck, Ananas Bogomirja Magajne in Čudo R. J. Palacio."
+    },
+    {
+      "id": "o-r-muck",
+      "skill": "muck",
+      "question": "Predstavi avtorico Deso Muck in obnovi odlomek Srce v zmečkani kroglici papirja.",
+      "key_points": [
+        "rojena 1955 v Ljubljani, pisateljica, igralka …",
+        "Kiler prestreže Nežin listek in ga prebere",
+        "Žane: To vas nič ne briga",
+        "Sliva v zbornici molči, ne strinja se"
+      ],
+      "model_answer": "Desa Muck je slovenska pisateljica, dramatičarka, scenaristka in igralka, rojena leta 1955 v Ljubljani. V odlomku Neža med poukom dobi listek od Žaneta. Učitelj zgodovine Kiler ji ga vzame in ga dramatično prebere pred razredom. Žane mu odgovori, da ga to nič ne briga. Kiler to v zbornici pripoveduje kolegom, učiteljica Sliva pa molči, ker se spominja svojih listkov in meni, da Kiler ni ravnal prav."
+    },
+    {
+      "id": "o-r-otok",
+      "skill": "muck",
+      "question": "Obnovi odlomek Kako postaneš samotni otok. Zakaj ostane Neža sama?",
+      "key_points": [
+        "Kiler kaznuje z referatom o šolstvu v 19. stoletju",
+        "Manca časti pico, Neže ne povabi",
+        "Daša in druga dekleta se izgovorijo in odidejo",
+        "Neža ostane sama, začne se vojna"
+      ],
+      "model_answer": "Kiler se vrne v razred in Neži in Žanetu za kazen naloži referat Slovensko šolstvo v 19. stoletju. Med odmorom se dekleta zberejo v avli. Manca časti pico, nato pa reče, da Neža ni povabljena. Dekleta molčijo, Daša se izgovori, da mora na stranišče, in za njo odidejo še ostale. Neža ostane sama, ker je Manca ljubosumna, saj jo je Žane zamenjal z Nežo."
+    },
+    {
+      "id": "o-r-ucitelja",
+      "skill": "muck-odnos",
+      "question": "Primerjaj učitelja Kilerja in učiteljico Slivo.",
+      "key_points": [
+        "Kiler: posmehljiv, ponižujoč, kaznuje",
+        "dokaz: prebere listek na glas, se norčuje",
+        "Sliva: prijazna, razumevajoča",
+        "dokaz: molči, spominja se listkov, Kiler ni ravnal prav"
+      ],
+      "model_answer": "Kiler je posmehljiv in ponižujoč. Nežin listek prebere pred celim razredom, se norčuje iz Žaneta in ju kaznuje z referatom, potem pa se s tem še hvali v zbornici. Sliva je prijazna in razumevajoča. Ko Kiler pripoveduje, molči, spominja se svojih listkov iz šole in meni, da Kiler ni ravnal prav."
+    },
+    {
+      "id": "o-r-magajna",
+      "skill": "magajna",
+      "question": "Predstavi Bogomirja Magajno in obnovi zgodbo Ananas.",
+      "key_points": [
+        "1904–1963, pisatelj, zdravnik, urednik; Racko in Lija",
+        "revni otroci v Trstu si vse delijo",
+        "Marijo dobi ananas, pol prinese prijateljem",
+        "ukradejo ananas, Peter prevzame krivdo"
+      ],
+      "model_answer": "Bogomir Magajna je bil slovenski pisatelj, zdravnik in urednik, rojen 1904 v Gornjih Vremah. Zgodba Ananas je iz zbirke Racko in Lija. V Trstu se na trgu zbirajo revni otroci, ki si vse delijo. Marijo Morel dobi od nosača ananas, polovico poje, polovico prinese prijateljem. Nato branjevki ukrade ananas, fantje zbežijo in straža jih ujame. Peter Lovrin reče, da je kradel on, ker ve, da Marija doma tepejo. Petra pretepejo, prijatelji pa mu priberačijo tri oranže."
+    },
+    {
+      "id": "o-r-junak",
+      "skill": "prijateljstvo",
+      "question": "Zakaj je Peter Lovrin junak? Kaj pomeni solidarnost v tej zgodbi?",
+      "key_points": [
+        "prevzame krivdo namesto Marija",
+        "Marija doma tepejo vsak dan",
+        "pretepen, ne izda, tiho odide",
+        "solidarnost: si pomagajo, delijo, se žrtvujejo"
+      ],
+      "model_answer": "Peter Lovrin je junak, ker prevzame krivdo za ukraden ananas namesto Marija. Ve, da Marija doma vsak dan tepejo in da je majhen. Na policiji ga pretepejo, a ne izda prijatelja in tiho odide. Solidarnost pomeni, da si pomagajo: vse si delijo, nihče ne izda Marija, Peter pa se zanj žrtvuje."
+    },
+    {
+      "id": "o-r-boj",
+      "skill": "prijateljstvo",
+      "question": "Kakšen boj se vname v Mariju, ko poje polovico ananasa?",
+      "key_points": [
+        "lakota in želja po vsem ananasu",
+        "pravilo: vse si delimo",
+        "odtrga sad od ust in ga prinese tovarišem"
+      ],
+      "model_answer": "V Mariju se vname boj med lakoto, ker je ananas najslajši sad na svetu, in pravilom, da si prijatelji vse delijo. Zmaga prijateljstvo: z vso silo odtrga sad od ust in si reče, da ni prav, da ga poje sam. Drugo polovico prinese tovarišem."
+    },
+    {
+      "id": "o-r-palacio",
+      "skill": "palacio",
+      "question": "Predstavi R. J. Palacio in roman Čudo. Kdo je August?",
+      "key_points": [
+        "ameriška pisateljica, grafična oblikovalka, 1963 New York",
+        "Čudo je njeno prvo delo, mladinski roman",
+        "August: deformiran obraz, operacije, do 5. razreda doma",
+        "navdih: sin je zajokal ob otroku s sindromom"
+      ],
+      "model_answer": "R. J. Palacio je ameriška pisateljica in grafična oblikovalka, rojena 1963 v New Yorku. Čudo je njeno prvo delo, mladinski roman o Augustu Pullmanu. August se je rodil s hudo deformacijo obraza in do desetega leta prestal veliko operacij. Do petega razreda ga je učila mama, potem pa je šel v šolo. Navdih je dobila, ko je njen sin zajokal ob pogledu na otroka z redko napako obraza."
+    },
+    {
+      "id": "o-r-maksima",
+      "skill": "palacio",
+      "question": "Kaj je maksima in kakšna je septembrska maksima g. Browna? Kaj pomeni?",
+      "key_points": [
+        "maksima = življenjsko vodilo, slogan",
+        "Ko moraš izbirati med pravilnim in prijaznim, izberi prijazno.",
+        "najpomembnejše: kdo smo, poznaj samega sebe"
+      ],
+      "model_answer": "Maksima je življenjsko vodilo ali slogan, pravilo o resnično pomembnih stvareh. Septembrska maksima g. Browna se glasi: Ko moraš izbirati med pravilnim in prijaznim, izberi prijazno. Pomeni, da je včasih bolj pomembno biti prijazen do drugih kot imeti prav. G. Browne pravi, da je najpomembnejše vprašanje, kdo smo."
+    },
+    {
+      "id": "o-r-jack",
+      "skill": "cudo-odlomki",
+      "question": "Kaj se zgodi med Augustom in Jackom? Kdo pripoveduje kateri odlomek?",
+      "key_points": [
+        "na noč čarovnic August v kostumu sliši Jacka",
+        "Jack: bi se ubil, druži se ker ga je prosil ravnatelj",
+        "August ga ignorira, Jack ne ve zakaj",
+        "pripovedovalca: August (1, 3), Jack (4)"
+      ],
+      "model_answer": "Na noč čarovnic je August preoblečen v Krvavi krik, zato ga nihče ne prepozna. Sliši, kako Jack reče, da se ubije, če ima tak obraz kot on, in da se z njim druži samo, ker ga je prosil ravnatelj. August v solzah odide in Jacka začne ignorirati. Jack ne ve zakaj. Prvi in tretji odlomek pripoveduje August, četrtega pa Jack."
+    },
+    {
+      "id": "o-r-primerjava",
+      "skill": "utemelji",
+      "question": "Primerjaj vse tri zgodbe: kaj imajo skupnega?",
+      "key_points": [
+        "vse so realistične pripovedi",
+        "glavni junaki so otroci in mladostniki",
+        "govorijo o prijateljstvu in izločanju",
+        "sporočilo: kako ravnamo drug z drugim"
+      ],
+      "model_answer": "Vse tri zgodbe so realistične pripovedi, ki se bi lahko res zgodile, glavni junaki pa so otroci ali mladostniki. Vse govorijo o prijateljstvu in odnosih: Neža ostane sama, ker jo izloči Manca, August ostane sam, ker ga izda Jack, v Ananasu pa se Peter za prijatelja žrtvuje. Sporočilo je, da moramo biti drug do drugega prijazni in solidarni."
+    }
+  ]
+}
