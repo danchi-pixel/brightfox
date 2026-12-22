@@ -15,6 +15,7 @@ import { ErrorState, PageLoader, Segmented } from "@/components/ui/misc";
 import { errorMessage } from "@/lib/api";
 import { cn } from "@/lib/utils";
 import { goalList, qk, ucApi, type StudyPart, type StudySection, type Topic } from "../learning/api";
+import { levelsOf, loadExplain, saveExplain, sectionText, type Explain } from "../learning/explain";
 import { LangContext, useT } from "../learning/i18n";
 import { CAN_SPEAK, speak } from "../learning/speech";
 import { FullScreen, RichText, SubjectBubble } from "../learning/ui";
@@ -56,6 +57,9 @@ function Learn({ s, topic }: { s: ReturnType<typeof useTopicScreen>; topic: Topi
   const [known, setKnown] = useState<string[]>(saved?.known ?? []);
   const [ticked, setTicked] = useState<string[]>(saved?.ticked ?? []);
   const [foxyOpen, setFoxyOpen] = useState(false);
+  const levels = levelsOf(study.sections);
+  const [picked, setPicked] = useState<Explain>(() => loadExplain(s.lid));
+  const level = levels.includes(picked) ? picked : "text";
   const owl = s.owner && s.home?.tutor.configured && s.home.tutor.enabled && s.home.tutor.left_today > 0;
 
   const save = (nextKnown: string[], nextTicked: string[]) => {
@@ -88,8 +92,21 @@ function Learn({ s, topic }: { s: ReturnType<typeof useTopicScreen>; topic: Topi
 
       {tab === "notes" && (
         <>
+          {levels.length > 1 && (
+            <div className="flex flex-wrap items-center gap-2 print:hidden">
+              <span className="text-sm text-muted-foreground">{t("explainLabel")}</span>
+              <Segmented<Explain>
+                value={level}
+                onChange={(v) => {
+                  setPicked(v);
+                  if (s.owner) saveExplain(s.lid, v);
+                }}
+                options={levels.map((l) => ({ value: l, label: t(`explain_${l}`) }))}
+              />
+            </div>
+          )}
           {study.sections.map((sec, i) => (
-            <Section key={i} section={sec} english={english} />
+            <Section key={i} section={sec} level={level} english={english} />
           ))}
           <div className="flex flex-wrap gap-2 print:hidden">
             <Button variant="secondary" size="lg" onClick={() => window.print()}>
@@ -163,14 +180,15 @@ function Learn({ s, topic }: { s: ReturnType<typeof useTopicScreen>; topic: Topi
   );
 }
 
-function Section({ section, english }: { section: StudySection; english: boolean }) {
+function Section({ section, level, english }: { section: StudySection; level: Explain; english: boolean }) {
   const { t } = useT();
+  const text = sectionText(section, level);
   const say = section.table?.say ?? [];
   const canListen = english && CAN_SPEAK;
   return (
     <section className="space-y-3 rounded-2xl border border-border bg-card p-4 print:break-inside-avoid print:border-black/30">
       <h2 className="font-display text-xl">{section.title}</h2>
-      {section.text && <RichText text={section.text} className="leading-relaxed" />}
+      {text && <RichText text={text} className="leading-relaxed" />}
       {section.table && (
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-[15px]">

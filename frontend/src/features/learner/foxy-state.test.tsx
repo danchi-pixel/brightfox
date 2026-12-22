@@ -181,6 +181,28 @@ describe("Ask Foxy keeps the mounted exercise", () => {
     }
   });
 
+  it("switches how the notes explain and remembers it, without saving progress", async () => {
+    localStorage.clear();
+    topic.study!.sections = [{ title: "A", text: "Normal A", simple: "Simple A" }, { title: "B", text: "Only B" }];
+    const view = mount("/l/1/learn/scratch");
+    await screen.findByText("Normal A");
+    expect(screen.queryByRole("radio", { name: "In detail" })).toBeNull();
+    fireEvent.click(screen.getByRole("radio", { name: "Simply" }));
+    expect(screen.getByText("Simple A")).toBeTruthy();
+    expect(screen.getByText("Only B")).toBeTruthy();
+    expect(api.put).not.toHaveBeenCalled();
+    view.unmount();
+    mount("/l/1/learn/scratch");
+    await screen.findByText("Simple A");
+    localStorage.clear();
+  });
+
+  it("shows no switch when a topic has one explanation", async () => {
+    mount("/l/1/learn/scratch");
+    await screen.findByText("Scratch notes");
+    expect(screen.queryByRole("radio", { name: "Normal" })).toBeNull();
+  });
+
   it("standalone chat still gets its own address and closes to the classroom", async () => {
     mount("/l/1/chat/new?topic=scratch&task=current");
     const box = await screen.findByRole("textbox");

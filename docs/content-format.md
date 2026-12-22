@@ -210,12 +210,26 @@ Optional `"study"` block: the topic's own study page, opened from the set's row.
 * `sections`: 1–12, each with `title` (≤60) and optionally `text` (≤800), a `table` (`head` 2–4 columns,
   1–40 rows of the same length, cells ≤80 characters; `say` = the column numbers, from 0, that the row's
   🔊 button reads), `examples` (1–8 sentences ≤200, read aloud for English) and `watch_out` (1–6 typical
-  mistakes `{wrong, right, why}`, shown as "Pazi!").
+  mistakes `{wrong, right, why}`, shown as "Pazi!"). A section with a `text` may also have `simple` (≤600) and
+  `detailed` (≤1500): see "Explanation levels" below.
 * `cards`: 0–80 flashcards, `front` in Slovene, `back` in English (read aloud). The back is the card's id,
   so backs must be different (ignoring case). The child sorts them into "Znam" / "Še ne" and can flip
   the direction; parents see how many are known.
 
 Changing the study part is a change like any other: raise `version`.
+
+#### Explanation levels ("Preprosto", "Običajno", "Podrobno")
+
+`text` is the normal explanation and what a child sees first. With `simple` or `detailed` in any section, the
+notes get a switch; a section without the chosen level shows its `text`. The last choice is kept per learner
+on the device (`features/learning/explain.ts`), not on the server. Foxy reads only `text`.
+
+* `simple`: at most about 5 short sentences or lines, one idea, one everyday or football example. Explain a
+  school term the first time it's used.
+* `detailed`: the reason behind the rule, then the exceptions.
+* Every level states the same rule. `simple` may leave something out but never says anything false. Check each
+  one against the school book or Slovenski pravopis.
+* Write a level only where it helps. A section that is already easy keeps one text.
 
 ### Optional source-based learning bank (`lab`)
 

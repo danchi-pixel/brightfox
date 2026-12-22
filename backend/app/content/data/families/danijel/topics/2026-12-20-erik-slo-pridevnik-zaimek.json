@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-erik-slo-pridevnik-zaimek",
-  "version": 2,
+  "version": 3,
   "format": 2,
   "subject": "slovene",
   "grade": 6,
@@ -221,6 +221,7 @@
         "title": "Sklanjanje pridevnika",
         "skill": "pr-sklanjanje",
         "text": "Pridevnik zelo pogosto stoji pred samostalnikom in se z njim UJEMA v spolu, številu in sklonu. Če je samostalnik ženskega spola, ednine, v imenovalniku, je tudi pridevnik ženskega spola, ednine, v imenovalniku: današnja tekma, današnje tekme, današnji tekmi, današnjo tekmo, o današnji tekmi, z današnjo tekmo.",
+        "simple": "Pridevnik posnema samostalnik ob sebi. Ko se spremeni samostalnik, se spremeni tudi pridevnik.\n\n- Kaj je to? **rdeča čelada**\n- Česa ni? **rdeče čelade**\n- Kaj vidim? **rdečo čelado**\n- S čim kolesarim? **z rdečo čelado**",
         "table": {
           "head": [
             "sklon",
@@ -272,6 +273,7 @@
         "title": "Dajalnik ali mestnik",
         "skill": "pr-sklanjanje",
         "text": "Pri moškem in srednjem spolu ednine se dajalnik in mestnik pridevnika razlikujeta: DAJALNIK ima -EMU (komu? čemu?), MESTNIK ima -EM (o kom? o čem?, pri, v, na, po, ob). Dajalnik: Pomagal sem našemu trenerju. Sledimo novemu pravilu. Mestnik: Govorili smo o našem trenerju. V lanskem letu, v prvem poskusu, na dogovorjenem mestu.",
+        "simple": "Pri moškem in srednjem spolu v ednini poslušaj konec vprašalnice.\n\n- **Komu? Čemu?** se konča na **-mu**. Tudi pridevnik: pomagam **našemu** trenerju (dajalnik).\n- **O kom? V čem?** se konča na **-m**. Tudi pridevnik: govorim o **našem** trenerju, živim v **velikem** mestu (mestnik).",
         "table": {
           "head": [
             "dajalnik (-emu)",
@@ -312,6 +314,7 @@
         "title": "Stopnjevanje pridevnika",
         "skill": "pr-stopnje",
         "text": "Lastnostne pridevnike stopnjujemo, s tem izražamo postopno večanje ali manjšanje lastnosti. Osnovnik (hiter, uspešen, dober, zdrav), primernik (hitrejši, uspešnejši, boljši, bolj zdrav), presežnik (najhitrejši, najuspešnejši, najboljši, najbolj zdrav). Vrstnih in svojilnih pridevnikov ne stopnjujemo (višja šola je vrsta šole, ne bolj visoka šola).",
+        "simple": "Predstavljaj si tri igralce: prvi je hiter, drugi še hitrejši, tretji najhitrejši.\n\n- **hiter**: osnovnik\n- **hitrejši**: primernik\n- **najhitrejši**: presežnik\n\nNekateri pridevniki potrebujejo besedo bolj: zdrav, **bolj zdrav**, **najbolj zdrav**. Obojega skupaj ne uporabimo: hitrejši, ne »bolj hitrejši«.",
         "table": {
           "head": [
             "osnovnik",
@@ -426,6 +429,7 @@
         "title": "Sklanjanje zaimkov v ednini",
         "skill": "za-sklanjanje",
         "text": "V nekaterih sklonih lahko uporabimo dolgo ali kratko obliko. Dolgo izberemo, kadar želimo osebo poudariti (To MENE ne zanima.), kratko, kadar je ne (To ME ne zanima.). Za predlogom je vedno dolga oblika: brez njega, o meni.",
+        "simple": "Osebni zaimek ima včasih dolgo in kratko obliko.\n\n- Kratka je običajna: Vidim **te**. Podam **mu** žogo.\n- Dolga poudari osebo: Vidim **tebe**, ne njega.\n- Za predlogom uporabi dolgo: brez **njega**, pri **meni**.",
         "table": {
           "head": [
             "sklon",
@@ -477,6 +481,7 @@
         "title": "Sklanjanje v dvojini in množini",
         "skill": "za-sklanjanje",
         "text": "Dvojina in množina imata svoje oblike. Za dve osebi uporabljamo dvojino: o njiju, z njima, pri vaju, nama.",
+        "simple": "Najprej preštej osebe.\n\n- Dve osebi (dvojina): **midva**, **vidva**, **onadva**.\n- Tri ali več (množina): **mi**, **vi**, **oni**.\n\nRazlika je majhna, zato pazi: z **njima** (dve osebi), z **njimi** (tri ali več). O **njiju** (dve), o **njih** (tri ali več).",
         "table": {
           "head": [
             "sklon",

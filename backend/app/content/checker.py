@@ -248,9 +248,14 @@ def _check_study(c: _Checker, st: Any, w: str, skills: set[str]) -> None:
         sections = []
     for i, sec in enumerate(sections):
         sw = f"{w}.sections[{i}]"
-        c.only(sec, {"title", "text", "table", "examples", "watch_out", "skill"}, sw)
+        c.only(sec, {"title", "text", "simple", "detailed", "table", "examples", "watch_out", "skill"}, sw)
         c.text(sec, "title", sw, limit=60)
         c.text(sec, "text", sw, optional=True, limit=800)
+        # Other ways to explain the same section; "text" stays the normal one, shown when a level is missing.
+        c.text(sec, "simple", sw, optional=True, limit=600)
+        c.text(sec, "detailed", sw, optional=True, limit=1500)
+        if ("simple" in sec or "detailed" in sec) and "text" not in sec:
+            c.bad(sw, "\"simple\" and \"detailed\" need a \"text\" (the normal explanation)")
         c.skill(sec, sw, skills)
         if "examples" in sec:
             c.texts(sec, "examples", sw, 1, 8, 200)

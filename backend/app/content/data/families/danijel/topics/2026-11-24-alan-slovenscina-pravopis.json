@@ -1,6 +1,6 @@
 {
   "id": "2026-11-24-alan-slovenscina-pravopis",
-  "version": 1,
+  "version": 2,
   "format": 2,
   "subject": "slovene",
   "grade": 4,
@@ -57,6 +57,7 @@
       {
         "title": "Velika začetnica",
         "text": "Z veliko začetnico pišemo prvo besedo povedi, osebna imena, imena držav in krajev ter imena pripadnikov narodov. Z veliko pišemo tudi svojilne pridevnike iz osebnih imen na -ov, -ev in -in.",
+        "simple": "Z veliko začetnico začnemo poved. Z veliko pišemo tudi imena:\n\n- ljudi: **Nina**, **Miha**\n- krajev in držav: **Celje**, **Slovenija**\n- pripadnikov narodov: **Grk**, **Španka**\n\nBeseda iz imena osebe ohrani veliko začetnico: **Ninin** šal.",
         "skill": "zacetnice",
         "examples": [
           "V petek gre Nina v Celje.",
@@ -67,6 +68,7 @@
       {
         "title": "Mala začetnica in prazniki",
         "text": "Dneve, mesece in jezike sredi povedi pišemo z malo začetnico. Tako pišemo tudi praznik božič. V imenu Prešernov dan ostane Prešernov z veliko, ker pridevnik izhaja iz priimka. Na začetku povedi velja pravilo o veliki začetnici.",
+        "simple": "Sredi povedi pišemo z malo začetnico:\n\n- dneve: **petek**\n- mesece: **december**\n- jezike: **slovenščina**\n- praznik **božič**\n\n**Prešernov** dan ima veliko začetnico, ker je beseda nastala iz priimka Prešeren.",
         "skill": "zacetnice",
         "examples": [
           "V ponedeljek ponavljamo slovenščino.",
@@ -83,6 +85,7 @@
       {
         "title": "Država, pripadnik, pripadnica, jezik",
         "text": "Državo in pripadnika ali pripadnico naroda pišemo z veliko začetnico. Jezik pišemo z malo. Pri Avstriji je v tej preglednici jezik nemščina.",
+        "simple": "Na tekmi igra **Španija**. V ekipi sta **Španec** in **Španka**. Govorita **španščino**.\n\n- Država: velika začetnica.\n- Človek (Španec, Španka): velika začetnica.\n- Jezik: mala začetnica.",
         "skill": "narodi",
         "table": {
           "head": [
@@ -128,6 +131,8 @@
       {
         "title": "Čigav? Čigava? Čigavo?",
         "text": "Svojilni pridevnik pove, komu kaj pripada. Oblika se ujema z besedo ob njem: čigav šal, čigava kapa, čigavo kolo. Pri osebnih imenih ohrani veliko začetnico.",
+        "simple": "Svojilni pridevnik pove, **čigava** je stvar.\n\n- Čigav šal? **Ninin** šal.\n- Čigava kapa? **Ninina** kapa.\n- Čigavo kolo? **Ninino** kolo.\n\nIme Nina ima veliko začetnico. Tudi beseda **Ninin** jo ima.",
+        "detailed": "Svojilni pridevnik nastane iz samostalnika in pove, komu kaj pripada.\n\n- Iz moških imen ga tvorimo z **-ov**: Marko → Markov, Luka → Lukov.\n- Za črkami c, č, š, ž in j je **-ev**: Andrej → Andrejev, Aleš → Alešev.\n- Iz ženskih imen na -a ga tvorimo z **-in**: Nina → Ninin.\n\nKončnica se ujema z besedo ob njem: Ninin šal, Ninina kapa, Ninino kolo.\n\nPridevnik iz osebnega imena ima veliko začetnico (**Markov** šal). Pridevnik iz občnega imena, na primer iz besede sosed, ima malo (**sosedov** šal).",
         "skill": "svojilni",
         "table": {
           "head": [
@@ -173,6 +178,8 @@
       {
         "title": "Pazi: Miha in lisica",
         "text": "Miha → Mihov, Mihova, Mihovo. Končni -a pri moškem imenu Miha ne pomeni, da tvorimo Mihin. Lisica je občno ime živali, zato pišemo lisičin z malo začetnico, kadar ni na začetku povedi.",
+        "simple": "**Miha** je moško ime. Zato rečemo **Mihov** šal, ne Mihin.\n\n**Lisica** je žival, ne ime osebe. Zato pišemo **lisičin** brlog z malo začetnico.",
+        "detailed": "Imeni Miha in Nina se končata na -a, pridevnika pa nista enaka. Odloča spol imena, ne zadnja črka.\n\n- Moški imeni: Miha → **Mihov**, Luka → **Lukov**.\n- Ženski imeni: Nina → **Ninin**, Eva → **Evin**.\n\nLisica je občno ime živali, zato pišemo **lisičin** z malo začetnico. Pri tem se c spremeni v č. Če ima lisica v zgodbi svoje ime, na primer Zvitka, je to lastno ime: **Zvitkin** brlog.\n\nNa začetku povedi pišemo vsako besedo z veliko: Lisičin brlog je pod hribom.",
         "skill": "svojilni",
         "watch_out": [
           {

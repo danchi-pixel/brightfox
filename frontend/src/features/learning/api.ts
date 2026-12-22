@@ -37,6 +37,9 @@ export interface Task {
 export interface StudySection {
   title: string;
   text?: string;
+  /** The same section explained more simply / in more depth; "text" is shown when one is missing. */
+  simple?: string;
+  detailed?: string;
   table?: { head: string[]; rows: string[][]; say?: number[] };
   examples?: string[];
   watch_out?: { wrong: string; right: string; why?: string }[];

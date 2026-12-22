@@ -123,3 +123,21 @@ def test_broken_topic_is_refused(tmp_path):
     _edit(data, f"global/topics/{PRIMER}.json", lambda s: s.update(version=0))
     msg = _problems(data)
     assert "\"answer\" must be the number of the right option" in msg and "\"version\"" in msg
+
+
+def test_explanation_levels(tmp_path):
+    data = _copy(tmp_path)
+    sec = {"title": "Ulomek", "text": "Števec in imenovalec.", "simple": "Pica na štiri kose.", "detailed": "Imenovalec pove več."}
+    _edit(data, f"global/topics/{PRIMER}.json", lambda s: s.update(study={"sections": [dict(sec)]}))
+    assert load(data).topics[PRIMER]["study"]["sections"][0]["simple"] == "Pica na štiri kose."
+    _edit(data, f"global/topics/{PRIMER}.json", lambda s: s["study"]["sections"][0].update(simple="Si pripravljen?"))
+    assert "gendered" in _problems(data)
+    _edit(data, f"global/topics/{PRIMER}.json", lambda s: s["study"]["sections"][0].update(simple="x" * 601))
+    assert "too long" in _problems(data)
+
+    def no_text(s):
+        s["study"]["sections"][0].update(simple="Pica.")
+        del s["study"]["sections"][0]["text"]
+
+    _edit(data, f"global/topics/{PRIMER}.json", no_text)
+    assert "need a \"text\"" in _problems(data)
