@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-erik-slo-mock-2",
-  "version": 1,
+  "version": 2,
   "subject": "slovene",
   "grade": 6,
   "title": "Poskusni test 2: slovenščina (jezik in književnost)",
@@ -353,10 +353,7 @@
           "kind": "text",
           "prompt": "Čigav je zvezek? Nik → ___ zvezek",
           "answer": "Nikov",
-          "accept": [
-            "nikov"
-          ],
-          "solution": "**Nikov** zvezek."
+          "solution": "**Nikov** zvezek (velika začetnica, ker je iz osebnega imena)."
         },
         {
           "id": "d4",

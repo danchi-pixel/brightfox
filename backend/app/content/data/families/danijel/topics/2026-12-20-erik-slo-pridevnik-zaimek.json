@@ -1,6 +1,6 @@
 {
   "id": "2026-12-20-erik-slo-pridevnik-zaimek",
-  "version": 1,
+  "version": 2,
   "format": 2,
   "subject": "slovene",
   "grade": 6,
@@ -86,7 +86,7 @@
       {
         "id": "g-tvorjenje",
         "skill": "pr-tvorjenje",
-        "text": "Iz imen in krajev tvorim svojilne in vrstne pridevnike z malo začetnico."
+        "text": "Iz osebnih imen tvorim svojilne pridevnike z veliko začetnico (Nikov), iz krajev vrstne z malo (tržaški)."
       },
       {
         "id": "g-sklanjanje",
@@ -164,7 +164,7 @@
       {
         "title": "Svojilni pridevniki iz imen",
         "skill": "pr-tvorjenje",
-        "text": "Svojilne pridevnike tvorimo iz imen oseb in živali. Iz moških imen s -ov/-ev (Aleš → Alešev, Niko → Nikov, Nik → Nikov, sošolec → sošolčev, pisec → piščev, oče → očetov), iz ženskih z -in (mama → mamin, učiteljica → učiteljičin, babica → babičin, Lara → Larin, Eva → Evin). Pišemo jih z MALO začetnico, čeprav so iz imena: Nikov spis, Evin oče.",
+        "text": "Svojilne pridevnike tvorimo iz imen oseb in živali. Iz moških imen s -ov/-ev (Aleš → Alešev, Niko → Nikov, Nik → Nikov, sošolec → sošolčev, pisec → piščev, oče → očetov), iz ženskih z -in (mama → mamin, učiteljica → učiteljičin, babica → babičin, Lara → Larin, Eva → Evin). Iz osebnih imen jih pišemo z VELIKO začetnico: Nikov spis, Evin oče. Iz drugih besed jih pišemo z malo: mamin, sošolčev.",
         "examples": [
           "vabilo: Aleševo, učiteljičino, sošolčevo, Nikovo, piščevo",
           "Ogledovala sva si babičine fotografije (ne: fotografije od babice).",
@@ -1685,7 +1685,7 @@
     }
   ],
   "parent": {
-    "school_method": "Slovenščina 6, delovni zvezek (iRokus), str. 32–49: pridevnik (lastnostni/vrstni/svojilni, vprašalnice, tvorjenje iz imen in krajev z malo začetnico, sklanjanje in ujemanje, dajalnik -emu proti mestniku -em, stopnjevanje) in osebni zaimek (oseba, število, sklanjanje, dolga/kratka oblika, zanj/ponj/vanj). Na testu: podčrtaj in določi vrsto, tvori pridevnik, postavi v pravo obliko, stopnjuj, nadomesti z zaimkom, popravi napako.",
+    "school_method": "Slovenščina 6, delovni zvezek (iRokus), str. 32–49: pridevnik (lastnostni/vrstni/svojilni, vprašalnice, tvorjenje iz osebnih imen z veliko začetnico (Nikov) in iz krajev z malo (tržaški), sklanjanje in ujemanje, dajalnik -emu proti mestniku -em, stopnjevanje) in osebni zaimek (oseba, število, sklanjanje, dolga/kratka oblika, zanj/ponj/vanj). Na testu: podčrtaj in določi vrsto, tvori pridevnik, postavi v pravo obliko, stopnjuj, nadomesti z zaimkom, popravi napako.",
     "typical_mistakes": [
       "bolj hitrejši → hitrejši (dvojno stopnjevanje).",
       "v velikemu mestu → v velikem mestu (mestnik -em, dajalnik -emu).",
@@ -1755,9 +1755,9 @@
         "moški -ov/-ev: Nikov, sošolčev",
         "ženski -in: mamin, učiteljičin",
         "kraji: tržaški, koprski, kranjski",
-        "vedno mala začetnica"
+        "iz osebnih imen velika začetnica (Nikov), iz krajev in drugih besed mala (tržaški, mamin)"
       ],
-      "model_answer": "Svojilne pridevnike tvorimo iz moških imen z -ov ali -ev, na primer Nikov in sošolčev, iz ženskih pa z -in, na primer mamin in učiteljičin. Iz krajev tvorimo vrstne pridevnike, na primer Trst – tržaški, Koper – koprski, Kranj – kranjski. Vse pišemo z malo začetnico."
+      "model_answer": "Svojilne pridevnike tvorimo iz moških imen z -ov ali -ev, na primer Nikov in sošolčev, iz ženskih pa z -in, na primer mamin in učiteljičin. Iz krajev tvorimo vrstne pridevnike, na primer Trst – tržaški, Koper – koprski, Kranj – kranjski. Svojilne pridevnike iz osebnih imen pišemo z veliko začetnico (Nikov), druge svojilne (mamin) in vrstne iz krajev (tržaški) pa z malo."
     },
     {
       "id": "o-pr-ujemanje",
